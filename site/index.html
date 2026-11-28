@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IWWF Europe Wakeboard Council | Wakeboard Europe</title>
+<meta name="description" content="Official website of the IWWF Europe Wakeboard Council (Wakeboard Europe): boat wakeboard competitions, results, rankings and rules in Europe.">
+<meta name="robots" content="noindex">
+<style>
+/* ===== Design tokens (Wakeboard Europe Logobook 2026) ===== */
+:root{
+  --we-blue:#0047BB;        /* PANTONE 2728 C */
+  --we-blue-dark:#00307F;   /* hover / footer depth (UI tint, not a logo colour) */
+  --we-red:#F93822;         /* PANTONE Bright Red C */
+  --ink:#1A1A2E;
+  --ink-muted:#5A6275;
+  --line:#DDE3EE;
+  --bg:#FFFFFF;
+  --bg-soft:#F4F6FA;
+  --bg-blue-soft:#EEF3FB;
+  --font:"Avenir Next","Avenir","Nunito Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --radius:10px;
+  --wrap:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);font-weight:400;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--we-blue)}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 1.5rem}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--we-red);outline-offset:2px}
+
+/* Speed line — the red tow line from the logo, used as divider */
+.speedline{height:3px;border:0;background:linear-gradient(90deg,var(--we-red) 0%,var(--we-red) 35%,rgba(249,56,34,0) 100%);border-radius:2px}
+
+/* Headings: Bold Italic, echoing the logotype */
+.h-display{font-weight:700;font-style:italic;text-transform:uppercase;letter-spacing:.01em;line-height:1.05}
+.section{padding:4rem 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:2rem;flex-wrap:wrap}
+.section-title{font-size:2rem;color:var(--we-blue)}
+.section-title + .speedline{width:140px;margin-top:.6rem}
+.section-link{font-weight:700;text-decoration:none;font-size:.95rem}
+.section-link:hover{text-decoration:underline}
+.tag-sample{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);background:var(--bg-soft);border:1px dashed var(--line);border-radius:4px;padding:.1rem .45rem;margin-left:.5rem;vertical-align:middle}
+
+/* ===== Draft banner (council review) ===== */
+.draft-bar{background:var(--ink);color:#fff;font-size:.82rem;text-align:center;padding:.45rem 1rem}
+.draft-bar strong{color:#fff}
+
+/* ===== Header ===== */
+/* Co-branding: IWWF first (primary), Wakeboard Europe second.
+   IWWF logo: white background only, never altered, min. 3.5 cm ≈ 132 px wide (IWWF guidelines p.8–9).
+   The SVG keeps the official file's built-in white margin as clear space. */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.brand-inner{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-top:.5rem;padding-bottom:.5rem}
+.brand{display:flex;align-items:center;gap:1.25rem;flex-shrink:0;text-decoration:none}
+.logo-iwwf{width:156px;height:auto}
+.brand-sep{width:1px;height:56px;background:var(--line)}
+.logo-we{height:40px;width:auto}                 /* ≈124px wide, above WE 70px minimum */
+.brand-name{margin-right:auto;padding-left:.5rem;line-height:1.3}
+.brand-name strong{display:block;font-size:1rem;font-weight:700;color:var(--we-blue)}
+.brand-name span{font-size:.85rem;color:var(--ink-muted)}
+.nav-bar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 3px rgba(26,26,46,.05)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:56px}
+.main-nav ul{display:flex;gap:1.6rem;list-style:none}
+.main-nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem;padding:.4rem 0;position:relative}
+.main-nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:0;background:var(--we-red);transition:width .25s}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+.header-tools{display:flex;align-items:center;gap:.9rem}
+.lang{font-size:.85rem;font-weight:700;color:var(--ink-muted);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:.2rem .45rem}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:.45rem .6rem;font:700 .85rem var(--font);color:var(--ink);cursor:pointer}
+
+/* Dropdowns (About, Sponsors) */
+.main-nav .has-sub{position:relative}
+.main-nav .has-sub > a{padding-right:1rem}
+.main-nav .has-sub > a::before{content:"";position:absolute;right:0;top:50%;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
+.main-nav .sub{display:none;position:absolute;top:calc(100% + 10px);left:-1rem;min-width:230px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--we-red);border-radius:0 0 8px 8px;box-shadow:0 14px 30px rgba(26,26,46,.12);padding:.5rem 0;flex-direction:column;gap:0;z-index:60}
+.main-nav .sub::before{content:"";position:absolute;left:0;right:0;top:-13px;height:13px}  /* hover bridge */
+.main-nav .has-sub:hover > .sub,.main-nav .has-sub:focus-within > .sub{display:flex}
+.main-nav .sub a{display:block;padding:.5rem 1rem;font-size:.9rem;white-space:nowrap}
+.main-nav .sub a::after{display:none}
+.main-nav .sub a:hover,.main-nav .sub a:focus-visible{background:var(--bg-blue-soft);color:var(--we-blue)}
+.main-nav .sub .sub{display:flex;position:static;border:0;box-shadow:none;padding:0;min-width:0}   /* Documents → Rules, shown indented */
+.main-nav .sub .sub a{padding-left:2rem;font-weight:400}
+.main-nav .sub .sub a::before{content:"– ";color:var(--we-red)}
+
+/* ===== Buttons ===== */
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font);font-weight:700;text-decoration:none;border-radius:6px;padding:.8rem 1.4rem;font-size:1rem;border:2px solid transparent;transition:background .2s,color .2s,transform .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--we-blue);color:#fff}
+.btn-primary:hover{background:var(--we-blue-dark)}
+.btn-outline{border-color:var(--we-blue);color:var(--we-blue);background:#fff}
+.btn-outline:hover{background:var(--bg-blue-soft)}
+/* Red CTA: white on #F93822 is 3.7:1 → only with large bold text (≥19px) */
+.btn-cta{background:var(--we-red);color:#fff;font-size:1.2rem;font-style:italic;text-transform:uppercase;letter-spacing:.02em;padding:.85rem 1.6rem}
+.btn-cta:hover{background:#E02E18}
+.btn-sm{padding:.5rem 1rem;font-size:.9rem}
+
+/* ===== Hero ===== */
+.hero{position:relative;background:linear-gradient(180deg,#BFE3F7 0%,#DDF0FB 70%,#fff 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:520px;gap:2rem}
+.hero-text{padding:3.5rem 0;position:relative;z-index:2}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:1rem}
+.hero h1{font-size:clamp(2.4rem,5vw,4.2rem);color:var(--we-blue);margin-bottom:1rem}
+.hero h1 .accent{color:var(--we-red)}
+.hero .speedline{width:220px;margin:0 0 1.4rem}
+.hero p.lead{font-size:1.15rem;color:var(--ink);max-width:34rem;margin-bottom:2rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.hero-media{position:relative;align-self:stretch;margin-right:calc((100vw - min(100vw,var(--wrap)))/-2 - 1.5rem)}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 40%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+
+/* Next event strip under hero */
+.next-event{background:var(--we-blue);color:#fff}
+.next-event .wrap{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;padding-top:1rem;padding-bottom:1rem}
+.next-label{font-weight:700;font-style:italic;text-transform:uppercase;font-size:.9rem;letter-spacing:.06em;border-left:4px solid var(--we-red);padding-left:.7rem}
+.next-name{font-weight:700;font-size:1.05rem}
+.next-meta{opacity:.9;font-size:.95rem}
+.next-event a{color:#fff;font-weight:700;margin-left:auto}
+
+/* ===== Audience entry points ===== */
+.audiences{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.aud-card{border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s;display:flex;flex-direction:column;gap:.5rem}
+.aud-card:hover{border-color:var(--we-blue);box-shadow:0 10px 26px rgba(0,71,187,.12);transform:translateY(-3px)}
+.aud-card h3{font-size:1.15rem;font-weight:700;font-style:italic;text-transform:uppercase;color:var(--we-blue)}
+.aud-card p{font-size:.93rem;color:var(--ink-muted)}
+.aud-card .more{margin-top:auto;font-weight:700;color:var(--we-blue);font-size:.9rem}
+
+/* ===== Events ===== */
+.events{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.event{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,border-color .2s}
+.event:hover{border-color:var(--we-blue);box-shadow:0 10px 26px rgba(0,71,187,.12)}
+.event-top{display:flex;gap:1rem;padding:1.4rem 1.4rem 0}
+.date{flex-shrink:0;width:64px;text-align:center;background:var(--we-blue);color:#fff;border-radius:8px;padding:.5rem 0;line-height:1.1}
+.date .d{font-size:1.5rem;font-weight:700;font-style:italic;display:block}
+.date .m{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.event h3{font-size:1.1rem;font-weight:700;line-height:1.3}
+.event .series{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:.25rem}
+.event-body{padding:1rem 1.4rem 1.4rem;display:flex;flex-direction:column;gap:1rem;flex:1}
+.event-meta{font-size:.92rem;color:var(--ink-muted)}
+.event-actions{margin-top:auto;display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* ===== Results & ranking ===== */
+.results-bg{background:var(--bg-soft)}
+.rank-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.panel h3{font-size:1rem;font-weight:700;font-style:italic;text-transform:uppercase;color:var(--we-blue);margin-bottom:1rem;display:flex;justify-content:space-between;align-items:baseline}
+.panel h3 small{font-style:normal;text-transform:none;font-weight:400;color:var(--ink-muted);font-size:.8rem}
+table.rank{width:100%;border-collapse:collapse;font-size:.92rem}
+table.rank th{text-align:left;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);font-weight:700;padding:0 0 .5rem}
+table.rank td{padding:.6rem 0;border-top:1px solid var(--line)}
+table.rank .pos{width:2rem;font-weight:700;font-style:italic;color:var(--we-blue)}
+table.rank tr:first-of-type .pos,table.rank tbody tr:first-child .pos{color:var(--we-red)}
+table.rank .nat{width:3rem;color:var(--ink-muted);font-size:.8rem;font-weight:700}
+table.rank .pts{text-align:right;font-weight:700}
+.rank-grid-2{grid-template-columns:1fr 1fr}
+.rank-grid-1{grid-template-columns:1fr;margin-top:1.5rem}
+table.rank .wr{width:3.5rem;text-align:right;color:var(--ink-muted);font-size:.8rem}
+table.rank td a{color:var(--ink);text-decoration:none}
+table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
+.rank-updated{font-size:.85rem;color:var(--ink-muted);margin:0 0 1.25rem;padding-left:.75rem;border-left:3px solid var(--we-red)}
+.rank-updated a{color:var(--we-blue);font-weight:700}
+.rank-more{margin-top:1rem}
+.rank-more summary{cursor:pointer;font-weight:700;color:var(--we-blue);font-size:.9rem;padding:.5rem 0}
+.rank-more table.rank tbody tr:first-child .pos{color:var(--we-blue)}
+.result-item{padding:.75rem 0;border-top:1px solid var(--line)}
+.result-item:first-of-type{border-top:0;padding-top:0}
+.result-item strong{display:block;font-size:.98rem}
+.result-item span{font-size:.85rem;color:var(--ink-muted)}
+.source-note{font-size:.82rem;color:var(--ink-muted);margin-top:1.25rem}
+
+/* ===== News ===== */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.news{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .2s,box-shadow .2s}
+.news:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(26,26,46,.12)}
+.news-img{aspect-ratio:16/9;background:linear-gradient(135deg,#BFE3F7,#7FB8E6);position:relative;display:flex;align-items:flex-end;padding:.8rem}
+.news-img span{font-size:.75rem;font-weight:700;color:var(--we-blue);background:rgba(255,255,255,.85);border-radius:4px;padding:.15rem .5rem}
+.news-body{padding:1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.news-cat{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--we-blue);border-left:3px solid var(--we-red);padding-left:.5rem}
+.news h3{font-size:1.08rem;font-weight:700;line-height:1.35}
+.news p{font-size:.92rem;color:var(--ink-muted)}
+.news time{font-size:.82rem;color:var(--ink-muted)}
+
+
+/* ===== About ===== */
+.about-intro{max-width:46rem;color:var(--ink-muted);font-size:1.05rem;margin:-0.5rem 0 2.5rem}
+.sub-title{font-size:1.25rem;font-weight:700;font-style:italic;text-transform:uppercase;color:var(--ink);margin-bottom:1.25rem;display:flex;align-items:center;gap:.6rem}
+.sub-title::before{content:"";width:4px;height:1.1em;background:var(--we-red);border-radius:2px}
+.about-block{margin-bottom:3rem;scroll-margin-top:96px}
+.about-block:last-child{margin-bottom:0}
+.council{display:grid;grid-template-columns:repeat(5,1fr);gap:1.25rem}
+.member{text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1rem;background:#fff}
+.avatar{width:84px;height:84px;border-radius:50%;margin:0 auto .9rem;background:var(--bg-blue-soft);border:2px solid var(--we-blue);display:grid;place-items:center;font-weight:700;font-style:italic;color:var(--we-blue);font-size:1.4rem}
+.member strong{display:block;font-size:1rem}
+.member .role{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--we-blue);margin:.2rem 0}
+.member .nat{font-size:.85rem;color:var(--ink-muted)}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative;gap:1rem}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:linear-gradient(90deg,rgba(249,56,34,.15),var(--we-red))}
+.timeline li{position:relative;padding-top:2.2rem}
+.timeline li::before{content:"";position:absolute;top:3px;left:0;width:19px;height:19px;border-radius:50%;background:#fff;border:3px solid var(--we-blue)}
+.timeline .yr{font-size:1.6rem;font-weight:700;font-style:italic;color:var(--we-blue);line-height:1}
+.timeline .ev{font-weight:700;margin:.35rem 0 .15rem;font-size:.95rem}
+.timeline .ven{font-size:.85rem;color:var(--ink-muted)}
+.timeline a{font-size:.85rem;font-weight:700;text-decoration:none}
+.docs{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.doc{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;padding:1rem 1.25rem;border-top:1px solid var(--line);scroll-margin-top:96px}
+.doc:first-child{border-top:0}
+.doc .ftype{min-width:3.4rem;text-align:center;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--we-blue);border-radius:4px;padding:.25rem .45rem}
+.doc strong{display:block}
+.doc span{font-size:.85rem;color:var(--ink-muted)}
+.doc.is-rules{background:var(--bg-blue-soft);border-left:4px solid var(--we-red)}
+.doc .chip{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--we-blue);border:1px solid var(--we-blue);border-radius:999px;padding:.05rem .5rem;margin-left:.5rem;vertical-align:middle}
+
+/* ===== Sponsors ===== */
+.featured-partner{display:grid;grid-template-columns:1fr 1.3fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;margin-bottom:2.5rem;scroll-margin-top:96px}
+.fp-logo{background:var(--bg-soft);display:grid;place-items:center;min-height:220px;padding:2rem;border-right:1px solid var(--line)}
+.logo-slot{border:2px dashed #B8C2D6;border-radius:8px;padding:1.5rem 2rem;text-align:center;color:var(--ink-muted);font-size:.85rem}
+.logo-slot b{display:block;font-size:1.3rem;color:var(--ink);letter-spacing:.04em}
+.fp-text{padding:2rem 2.25rem;display:flex;flex-direction:column;gap:.75rem;justify-content:center}
+.fp-label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.fp-text h3{font-size:1.8rem;font-weight:700;font-style:italic;text-transform:uppercase;color:var(--we-blue);line-height:1.1}
+.fp-text p{color:var(--ink-muted)}
+.partners{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;scroll-margin-top:96px}
+.partner{aspect-ratio:3/2;border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;place-items:center;color:#9AA3B5;font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.partner.become{border:2px dashed var(--we-blue);color:var(--we-blue);text-decoration:none;text-transform:none;letter-spacing:0;font-size:.95rem;text-align:center;padding:1rem}
+.partner.become:hover{background:var(--bg-blue-soft)}
+
+/* ===== Footer ===== */
+.site-footer{background:var(--we-blue);color:#fff;margin-top:2rem}
+.footer-top{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;padding:2.5rem 0}
+.footer-brand{grid-column:1/-1;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.25)}
+/* IWWF logo may sit on a colour only inside a white shape (IWWF guidelines p.9 "OK") */
+.footer-logos{background:#fff;border-radius:10px;padding:.5rem 1.25rem;display:flex;align-items:center;gap:1.25rem}
+.footer-logos .logo-iwwf{width:140px}
+.footer-logos .logo-we{height:36px}
+.footer-brand p{font-size:.92rem;opacity:.92;max-width:26rem;margin-right:auto}
+.footer-brand p strong{display:block;font-size:1.05rem;opacity:1}
+.social{display:flex;flex-direction:column;gap:.4rem}
+.social span{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-style:italic}
+.social div{display:flex;gap:1rem;flex-wrap:wrap}
+.site-footer h4{font-size:.85rem;font-weight:700;font-style:italic;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.9rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.92}
+.site-footer a:hover{opacity:1;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.25);padding:1.2rem 0;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-bottom nav a{margin-left:1.2rem}
+
+/* ===== Responsive ===== */
+@media (max-width:1080px){
+  .main-nav ul{gap:1.1rem}
+  .main-nav a{font-size:.85rem}
+  .audiences{grid-template-columns:repeat(2,1fr)}
+  .council{grid-template-columns:repeat(3,1fr)}
+  .partners{grid-template-columns:repeat(3,1fr)}
+  .footer-top{grid-template-columns:repeat(2,1fr)}
+  .brand-name{display:none}
+}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.5rem 1rem}
+  .main-nav li{border-top:1px solid var(--line)}
+  .main-nav a{display:block;padding:.85rem 0;font-size:1rem}
+  .main-nav{max-height:calc(100vh - 56px);overflow-y:auto}
+  .header-tools{width:100%;justify-content:space-between}
+  .logo-we{height:32px}
+  .brand{gap:.9rem}
+  .brand-sep{height:44px}
+  .main-nav .sub{display:flex;position:static;border:0;border-radius:0;box-shadow:none;padding:0 0 .5rem;min-width:0}
+  .main-nav .sub li{border-top:0}
+  .main-nav .sub a{padding:.5rem 0 .5rem 1rem;font-size:.95rem;white-space:normal}
+  .main-nav .sub .sub a{padding-left:2rem}
+  .main-nav .has-sub > a::before{display:none}
+  .timeline{grid-template-columns:1fr;gap:1.25rem;padding-left:2rem}
+  .timeline::before{left:8px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,rgba(249,56,34,.15),var(--we-red))}
+  .timeline li{padding-top:0}
+  .timeline li::before{left:-2rem;top:2px}
+  .featured-partner{grid-template-columns:1fr}
+  .fp-logo{border-right:0;border-bottom:1px solid var(--line);min-height:160px}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-media{height:300px;order:-1;margin:0 -1.5rem}
+  .hero-media img{-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+  .hero-text{padding:1rem 0 3rem}
+  .events,.news-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .section{padding:3rem 0}
+  .section-title{font-size:1.6rem}
+  .audiences,.rank-grid{grid-template-columns:1fr}
+  .council,.partners{grid-template-columns:1fr 1fr}
+  .doc{grid-template-columns:auto 1fr}
+  .doc .btn{grid-column:1/-1;justify-content:center}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .next-event a{margin-left:0}
+  .brand-inner .lang{display:none}
+  .brand-sep{display:none}
+  .logo-we{height:28px}
+  .footer-logos{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="draft-bar" role="note"><strong>Draft v4 for Council review</strong> · New: live European ranking (Open Men, Open Ladies) from IWWF EMS, updated daily · Names, events and partners elsewhere are sample content</div>
+
+<header class="site-header">
+  <div class="wrap brand-inner">
+    <a class="brand" href="#" aria-label="IWWF Europe Wakeboard Council — home">
+      <img class="logo-iwwf" src="assets/iwwf-europe-wakeboard.svg" alt="IWWF Europe Wakeboard">
+      <span class="brand-sep" aria-hidden="true"></span>
+      <img class="logo-we" src="assets/logo-color.svg" alt="Wakeboard Europe">
+    </a>
+    <div class="brand-name"><strong>IWWF Europe Wakeboard Council</strong><span>Official website</span></div>
+    <a class="lang" href="#" title="Language">EN</a>
+  </div>
+</header>
+
+<div class="nav-bar">
+  <div class="wrap header-inner">
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#competitions">Competitions</a></li>
+        <li><a href="#results">Results &amp; Ranking</a></li>
+        <li><a href="#news">Media</a></li>
+        <li class="has-sub"><a href="#about">About</a>
+          <ul class="sub">
+            <li><a href="#council">Council members</a></li>
+            <li><a href="#history">History of events</a></li>
+            <li class="has-sub-inline"><a href="#documents">Documents</a>
+              <ul class="sub"><li><a href="#rules">Rules</a></li></ul>
+            </li>
+          </ul>
+        </li>
+        <li class="has-sub"><a href="#sponsors">Sponsors</a>
+          <ul class="sub">
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#malibu">Malibu Boats</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <a class="btn btn-primary btn-sm" href="#register">Register</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">IWWF Europe Wakeboard Council</p>
+        <h1 id="hero-title" class="h-display">Ride behind<br>the boat. <span class="accent">Compete</span><br>across Europe.</h1>
+        <hr class="speedline">
+        <p class="lead">Competition calendar, results, European ranking and the boat wakeboard rulebook — in one place for riders, organisers and officials.</p>
+        <div class="hero-actions" id="register">
+          <a class="btn btn-cta" href="#" title="Opens IWWF EMS">Register for a competition</a>
+          <a class="btn btn-outline" href="#competitions">View calendar</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-rider.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="next-event" aria-label="Next event">
+    <div class="wrap">
+      <span class="next-label">Next event</span>
+      <span class="next-name">E&amp;A Boat Wakeboard Championships 2027</span>
+      <span class="next-meta">Sample venue · Dates TBC</span>
+      <a href="#competitions">Event details →</a>
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="aud-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="aud-title" class="section-title h-display">Start here</h2><hr class="speedline"></div>
+      </div>
+      <div class="audiences">
+        <a class="aud-card" href="#competitions">
+          <h3>Riders</h3>
+          <p>Find a competition, enter through EMS, check your ranking and download the rules.</p>
+          <span class="more">Calendar &amp; entry →</span>
+        </a>
+        <a class="aud-card" href="#documents">
+          <h3>Organisers &amp; federations</h3>
+          <p>How to sanction and run an event: boat, water-body and documentation requirements.</p>
+          <span class="more">Organiser guide →</span>
+        </a>
+        <a class="aud-card" href="#rules">
+          <h3>Judges &amp; officials</h3>
+          <p>Judging regulations, education and how to become a boat wakeboard official.</p>
+          <span class="more">Officials →</span>
+        </a>
+        <a class="aud-card" href="#news">
+          <h3>Media &amp; fans</h3>
+          <p>News, video, livestreams and press material from every stop of the season.</p>
+          <span class="more">Media →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="competitions" aria-labelledby="ev-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="ev-title" class="section-title h-display">Upcoming competitions <span class="tag-sample">Sample</span></h2><hr class="speedline"></div>
+        <a class="section-link" href="#">Full calendar &amp; iCal →</a>
+      </div>
+      <div class="events">
+        <article class="event">
+          <div class="event-top">
+            <div class="date"><span class="d">TBC</span><span class="m">2027</span></div>
+            <div><p class="series">Pro Tour Cup</p><h3>Pro Tour Cup — Stop 1</h3></div>
+          </div>
+          <div class="event-body">
+            <p class="event-meta">Venue to be announced · Open, Junior, Masters</p>
+            <div class="event-actions"><a class="btn btn-primary btn-sm" href="#">Enter via EMS</a><a class="btn btn-outline btn-sm" href="#">Details</a></div>
+          </div>
+        </article>
+        <article class="event">
+          <div class="event-top">
+            <div class="date"><span class="d">TBC</span><span class="m">2027</span></div>
+            <div><p class="series">Championship</p><h3>Mediterranean Wakeboard Championships</h3></div>
+          </div>
+          <div class="event-body">
+            <p class="event-meta">Venue to be announced · All divisions</p>
+            <div class="event-actions"><a class="btn btn-primary btn-sm" href="#">Enter via EMS</a><a class="btn btn-outline btn-sm" href="#">Details</a></div>
+          </div>
+        </article>
+        <article class="event">
+          <div class="event-top">
+            <div class="date"><span class="d">TBC</span><span class="m">2027</span></div>
+            <div><p class="series">Championship</p><h3>E&amp;A Boat Wakeboard Championships</h3></div>
+          </div>
+          <div class="event-body">
+            <p class="event-meta">Venue to be announced · Wakeboard &amp; Wakeskate</p>
+            <div class="event-actions"><a class="btn btn-primary btn-sm" href="#">Enter via EMS</a><a class="btn btn-outline btn-sm" href="#">Details</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section results-bg" id="results" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="res-title" class="section-title h-display">Results &amp; ranking</h2><hr class="speedline"></div>
+        <a class="section-link" href="#">Rider search →</a>
+      </div>
+      <!-- EMS-RANKING:START -->
+<p class="rank-updated">IWWF Wakeboard Boat ranking list, November 2026 · Confederation Europe · updated daily from <a href="https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8" rel="noopener" target="_blank">IWWF EMS</a> · last update 28 Nov 2026, 18:32 UTC</p>
+<div class="rank-grid rank-grid-2">
+<div class="panel">
+<h3>Open Men <small>European ranking · Top 10</small></h3>
+<table class="rank"><thead><tr><th>EU</th><th>Rider</th><th>Fed</th><th class="wr">World</th><th class="pts">Pts</th></tr></thead><tbody>
+<tr><td class="pos">1</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6b54d16a-eb33-42f5-b081-b65b5c05bd00&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Fendrich Wanley</a></td><td class="nat">GER</td><td class="wr">4</td><td class="pts">1795</td></tr>
+<tr><td class="pos">2</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1b882ad8-f830-4e4a-9b5a-6e27d5a4454d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Chiarelli Filippo</a></td><td class="nat">ITA</td><td class="wr">6</td><td class="pts">1664</td></tr>
+<tr><td class="pos">3</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=79af30ab-e09f-4f9a-b163-81a02920ac45&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Ullsperger Tino</a></td><td class="nat">GER</td><td class="wr">7</td><td class="pts">1620</td></tr>
+<tr><td class="pos">4</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ed9fa6ad-d860-46f6-a532-ea153df599c2&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CADOUX Maxime</a></td><td class="nat">FRA</td><td class="wr">9</td><td class="pts">1592</td></tr>
+<tr><td class="pos">5</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2d07a25-9c04-45f8-be73-7679da2498b4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Del Fiandra Mattia</a></td><td class="nat">ITA</td><td class="wr">11</td><td class="pts">1364</td></tr>
+<tr><td class="pos">6</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=490c60df-3d96-4430-a0da-575365514a01&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Comollo Stefano James</a></td><td class="nat">ITA</td><td class="wr">15</td><td class="pts">1188</td></tr>
+<tr><td class="pos">7</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fc74b71b-ccae-437b-9527-127567edb9b0&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Roch Lionel</a></td><td class="nat">SUI</td><td class="wr">18</td><td class="pts">1092</td></tr>
+<tr><td class="pos">8</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=10b1646b-de33-4d8c-a7c6-8d8e5f692f5e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Humphries Joseph</a></td><td class="nat">GBR</td><td class="wr">19</td><td class="pts">1016</td></tr>
+<tr><td class="pos">9</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=08c2a950-020a-4ed4-a908-ee49cb5ec31e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Juritsch Nico</a></td><td class="nat">AUT</td><td class="wr">20</td><td class="pts">952</td></tr>
+<tr><td class="pos">10</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d97f105d-5c1c-4196-8e62-21a9fb44e244&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Piffaretti Massimiliano</a></td><td class="nat">ITA</td><td class="wr">25</td><td class="pts">845</td></tr>
+</tbody></table>
+<details class="rank-more"><summary>Show all 146 riders</summary>
+<table class="rank"><thead><tr><th>EU</th><th>Rider</th><th>Fed</th><th class="wr">World</th><th class="pts">Pts</th></tr></thead><tbody>
+<tr><td class="pos">11</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c25bbd6-7351-42a9-af91-3454262163c3&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Polacchini Mattia</a></td><td class="nat">ITA</td><td class="wr">26</td><td class="pts">820</td></tr>
+<tr><td class="pos">12</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddcd0478-90cd-47f8-a137-c660565d8965&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Murbach Valentin</a></td><td class="nat">SUI</td><td class="wr">27</td><td class="pts">808</td></tr>
+<tr><td class="pos">13</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8619f7b3-9875-4d46-bfed-07a0429b6f9f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kassin Ben</a></td><td class="nat">GER</td><td class="wr">29</td><td class="pts">749</td></tr>
+<tr><td class="pos">14</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b675063-917b-46f4-a79e-4bc08f668e40&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Dimopoulos Spiros</a></td><td class="nat">GRE</td><td class="wr">30</td><td class="pts">724</td></tr>
+<tr><td class="pos">15</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=685babbc-396d-4a2c-9a08-609da6a7610e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Williams Jake</a></td><td class="nat">GBR</td><td class="wr">36</td><td class="pts">674</td></tr>
+<tr><td class="pos">16</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16f2245c-2615-4300-97d1-4e045948bb18&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">METTON Ange</a></td><td class="nat">FRA</td><td class="wr">37</td><td class="pts">671</td></tr>
+<tr><td class="pos">17</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=032ddabe-8ae5-49fb-9728-f7f232603344&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kidd Luca</a></td><td class="nat">GBR</td><td class="wr">42</td><td class="pts">636</td></tr>
+<tr><td class="pos">18</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d916f367-5a40-4450-ba14-43e7316bb50e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">VOROBYEV PETER</a></td><td class="nat">ESP</td><td class="wr">45</td><td class="pts">608</td></tr>
+<tr><td class="pos">19</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe79bf93-2268-467f-8892-ce16cfef1ec1&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Huser Jamie</a></td><td class="nat">SUI</td><td class="wr">47</td><td class="pts">592</td></tr>
+<tr><td class="pos">20</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e246f1fb-4105-474c-8f33-5ee1c31a3990&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Parich Benjamin</a></td><td class="nat">AUT</td><td class="wr">48</td><td class="pts">588</td></tr>
+<tr><td class="pos">21</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4aff8aa8-e671-4124-8e2a-e2725c81e825&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Brunner Florian</a></td><td class="nat">AUT</td><td class="wr">50</td><td class="pts">580</td></tr>
+<tr><td class="pos">22</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa314a8-ae77-4a31-aa02-27f25fdeee5a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Baier Luc</a></td><td class="nat">SUI</td><td class="wr">51</td><td class="pts">576</td></tr>
+<tr><td class="pos">23</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=27333cc0-61c9-4362-8b35-7f9e329d75ac&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Karpf Moritz</a></td><td class="nat">AUT</td><td class="wr">52</td><td class="pts">561</td></tr>
+<tr><td class="pos">24</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fcc038c1-c39a-471c-85d2-eed0db16cc5c&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BENZIDANE Patrick</a></td><td class="nat">FRA</td><td class="wr">54</td><td class="pts">554</td></tr>
+<tr><td class="pos">25</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=da17c13c-55fb-4e12-90ca-7c94344b2c0a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CAÑIZARES CERCAS MARIO</a></td><td class="nat">ESP</td><td class="wr">55</td><td class="pts">542</td></tr>
+<tr><td class="pos">26</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=38e7671c-c2f7-4d6f-8fff-f6e37f390f6d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Williams Morgan</a></td><td class="nat">GBR</td><td class="wr">56</td><td class="pts">540</td></tr>
+<tr><td class="pos">27</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=71bc7874-9db8-41d5-97a4-b95e2f544732&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Smith Callum</a></td><td class="nat">GBR</td><td class="wr">57</td><td class="pts">534</td></tr>
+<tr><td class="pos">28</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=171bc4cd-05b8-457f-a274-8e356fdf092e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Darby Nathan</a></td><td class="nat">GBR</td><td class="wr">58</td><td class="pts">523</td></tr>
+<tr><td class="pos">29</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad142a68-10bb-4217-9260-57e5065afd91&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Martin Nieto Hugo</a></td><td class="nat">ESP</td><td class="wr">60</td><td class="pts">508</td></tr>
+<tr><td class="pos">30</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=63760405-4a1d-43ef-9908-dac484ec71b7&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Karpf Felix</a></td><td class="nat">AUT</td><td class="wr">61</td><td class="pts">507</td></tr>
+<tr><td class="pos">31</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86205532-408a-443c-b408-62e46a93f247&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">IMBACH Baptiste</a></td><td class="nat">FRA</td><td class="wr">63</td><td class="pts">488</td></tr>
+<tr><td class="pos">32</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc63f361-9dec-46b4-849d-b8beba6a9251&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Cianci Benjamin</a></td><td class="nat">SUI</td><td class="wr">66</td><td class="pts">453</td></tr>
+<tr><td class="pos">33</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=460cf32d-8f2c-4a36-87cd-c06d1d054b67&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Jan Noe</a></td><td class="nat">SUI</td><td class="wr">67</td><td class="pts">450</td></tr>
+<tr><td class="pos">34</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=91688efa-cfc3-4ef7-8acc-66e3164a9c73&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Chatzisavvas Charalambos</a></td><td class="nat">GRE</td><td class="wr">68</td><td class="pts">449</td></tr>
+<tr><td class="pos">35</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=774f9d2d-ccf6-4202-be0a-3374245bafff&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">DUROCHAT Thibaut</a></td><td class="nat">FRA</td><td class="wr">69</td><td class="pts">438</td></tr>
+<tr><td class="pos">36</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b55f8891-5b49-4b7b-9bf1-1e47377d89af&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BERVAS Yan</a></td><td class="nat">FRA</td><td class="wr">74</td><td class="pts">406</td></tr>
+<tr><td class="pos">37</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d0526ed-1aae-4116-9082-d7b524e8d850&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">LAGEL Thibault</a></td><td class="nat">FRA</td><td class="wr">77</td><td class="pts">388</td></tr>
+<tr><td class="pos">38</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=33d8f7e5-68bb-433d-abc4-a98592d86f79&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Loder Oliver</a></td><td class="nat">GBR</td><td class="wr">82</td><td class="pts">362</td></tr>
+<tr><td class="pos">39</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86854836-e03d-46aa-8455-b4c45e8721a4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Haller Joaquim</a></td><td class="nat">SUI</td><td class="wr">86</td><td class="pts">341</td></tr>
+<tr><td class="pos">40</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=316f4324-e957-4067-860d-46ed85da905f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Ieshchenko-Petrov Mykola</a></td><td class="nat">UKR</td><td class="wr">87</td><td class="pts">339</td></tr>
+<tr><td class="pos">41</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=62f8a117-93ec-4c55-81e3-cc8992937ee0&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">ROUX Maxime</a></td><td class="nat">FRA</td><td class="wr">89</td><td class="pts">330</td></tr>
+<tr><td class="pos">42</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9306bbcb-b675-444f-b4a7-039eab351a52&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Beaton Travis</a></td><td class="nat">GBR</td><td class="wr">92</td><td class="pts">301</td></tr>
+<tr><td class="pos">43</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5ed42c3c-6c65-4289-83cb-eb0bb595a156&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Mayerhofer Hubertus</a></td><td class="nat">AUT</td><td class="wr">94</td><td class="pts">294</td></tr>
+<tr><td class="pos">44</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc9923da-0991-4af2-bb78-910e96c37805&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Elliott Jody</a></td><td class="nat">GBR</td><td class="wr">96</td><td class="pts">277</td></tr>
+<tr><td class="pos">45</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68020056-59a0-4814-a484-335a7280f9b7&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">TSAFOS IOANNIS - ALEXANDROS</a></td><td class="nat">GRE</td><td class="wr">101</td><td class="pts">264</td></tr>
+<tr><td class="pos">46</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c84385c6-0756-4047-ba42-259ec9a9e0c5&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">ESTEBAN GALLEGO ADRIAN</a></td><td class="nat">ESP</td><td class="wr">102</td><td class="pts">260</td></tr>
+<tr><td class="pos">47</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c66c037e-9524-4edc-a40c-b52efbe6fb01&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">ARTILES BARBER AYTHAMY</a></td><td class="nat">ESP</td><td class="wr">104</td><td class="pts">253</td></tr>
+<tr><td class="pos">48</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88fd5781-2a37-4d83-94e3-48b163e0ee75&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">UZEL TANGUY</a></td><td class="nat">ESP</td><td class="wr">105</td><td class="pts">252</td></tr>
+<tr><td class="pos">49</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=562a31e3-f25e-45f8-80be-8a04d1a08523&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BAUZA BARBERA MATEU</a></td><td class="nat">ESP</td><td class="wr">107</td><td class="pts">248</td></tr>
+<tr><td class="pos">50</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=92088a35-592c-42b6-9baa-52f17515fe77&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">FREESE MORITZ</a></td><td class="nat">ESP</td><td class="wr">111</td><td class="pts">226</td></tr>
+<tr><td class="pos">51</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a04499d4-0c27-48e1-962e-cbaf08546451&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Fore Jerome</a></td><td class="nat">SUI</td><td class="wr">113</td><td class="pts">225</td></tr>
+<tr><td class="pos">52</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c22568c1-c8b0-415f-bdbd-854681fa0972&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Asendorf Lukas</a></td><td class="nat">GER</td><td class="wr">115</td><td class="pts">220</td></tr>
+<tr><td class="pos">53</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe77b289-703b-4d40-aad7-40abe8145e43&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Dürrschmidt Martin</a></td><td class="nat">AUT</td><td class="wr">117</td><td class="pts">219</td></tr>
+<tr><td class="pos">54</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fbce6e7e-9c64-4d46-9059-5dab4ae3f82f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Nebiolo Vietti Pietro</a></td><td class="nat">ITA</td><td class="wr">119</td><td class="pts">210</td></tr>
+<tr><td class="pos">55</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4426e5ed-22ac-4963-8b14-841a66184308&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Wise Mitch</a></td><td class="nat">GBR</td><td class="wr">125</td><td class="pts">192</td></tr>
+<tr><td class="pos">56</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=136747f0-ffca-42b4-bceb-c6a1808a51b4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">LEVERT Hugo</a></td><td class="nat">FRA</td><td class="wr">126</td><td class="pts">192</td></tr>
+<tr><td class="pos">57</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e9a805e7-4fdf-4c3f-8d6f-9cda1762aa81&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Pistiolas Christoforos</a></td><td class="nat">GRE</td><td class="wr">127</td><td class="pts">192</td></tr>
+<tr><td class="pos">58</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2a0dfa75-b08c-4ac6-a1e2-62fd377e3393&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">PANTIGNY Lilyan</a></td><td class="nat">FRA</td><td class="wr">128</td><td class="pts">190</td></tr>
+<tr><td class="pos">59</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bb5f89c-8f3d-450f-a1cf-889fcc8a3e80&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Morreale Giovanni Marco</a></td><td class="nat">ITA</td><td class="wr">133</td><td class="pts">180</td></tr>
+<tr><td class="pos">60</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9eb231b6-e660-4dae-81dd-56d80ad9b521&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Debontridder Mathys</a></td><td class="nat">BEL</td><td class="wr">140</td><td class="pts">168</td></tr>
+<tr><td class="pos">61</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88eb4140-478a-414a-adee-71c2fb7cb8aa&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">LEBEAU Vincent</a></td><td class="nat">FRA</td><td class="wr">141</td><td class="pts">168</td></tr>
+<tr><td class="pos">62</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=be16525f-47c1-4dbd-bdaf-4b9164065255&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BRONNER Damien</a></td><td class="nat">FRA</td><td class="wr">143</td><td class="pts">164</td></tr>
+<tr><td class="pos">63</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e577dd70-ee80-4c61-bc0e-895df96a99a8&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">ALEKSANDER Noa</a></td><td class="nat">FRA</td><td class="wr">147</td><td class="pts">160</td></tr>
+<tr><td class="pos">64</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f47859f5-e000-4e16-ab9a-9b30c911e952&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Tsigkos Anastasios</a></td><td class="nat">GRE</td><td class="wr">149</td><td class="pts">156</td></tr>
+<tr><td class="pos">65</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d86b7b31-d7d1-4c7f-b770-11f0bf3b45a3&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">MARTIN Romain</a></td><td class="nat">FRA</td><td class="wr">151</td><td class="pts">156</td></tr>
+<tr><td class="pos">66</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a6ed64e5-fcd1-4f92-a2f5-7d675ec74201&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Donze Vincent</a></td><td class="nat">SUI</td><td class="wr">159</td><td class="pts">142</td></tr>
+<tr><td class="pos">67</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=51d05777-919b-47f3-85ea-c060f30eb754&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Rotini Tommaso</a></td><td class="nat">ITA</td><td class="wr">160</td><td class="pts">140</td></tr>
+<tr><td class="pos">68</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c7dc7cd-831d-4147-b37a-393e739583ff&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">De Heer Patrick</a></td><td class="nat">NED</td><td class="wr">161</td><td class="pts">140</td></tr>
+<tr><td class="pos">69</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=24081025-9a61-4dbc-a504-6d9dff842db1&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Angenault Dorado Sergio</a></td><td class="nat">ESP</td><td class="wr">163</td><td class="pts">138</td></tr>
+<tr><td class="pos">70</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4bff0f9d-94ba-4c75-a51c-08995a00847f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Blundell Edd</a></td><td class="nat">GBR</td><td class="wr">170</td><td class="pts">132</td></tr>
+<tr><td class="pos">71</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=97ffa970-2a97-4dc7-95dc-e2c4ca416afb&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BERCHTOLD Vivien</a></td><td class="nat">FRA</td><td class="wr">173</td><td class="pts">130</td></tr>
+<tr><td class="pos">72</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5e503401-0f7c-413c-9c8f-769f9baec951&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CHAUVET Esteban</a></td><td class="nat">FRA</td><td class="wr">177</td><td class="pts">126</td></tr>
+<tr><td class="pos">73</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b4c06bf1-ce87-4856-b103-f19fe52cb30c&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lammens Arthur</a></td><td class="nat">BEL</td><td class="wr">180</td><td class="pts">120</td></tr>
+<tr><td class="pos">74</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7367677-2900-4c08-ad92-d8fd7d2381c6&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Brown Louie</a></td><td class="nat">GBR</td><td class="wr">181</td><td class="pts">120</td></tr>
+<tr><td class="pos">75</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f80724a9-72e8-4295-9335-bd55b79f10e4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Digard Etienne</a></td><td class="nat">GBR</td><td class="wr">186</td><td class="pts">118</td></tr>
+<tr><td class="pos">76</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=67b7d77a-bdb1-4b8f-b5cc-6cd95eb9c818&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">JACOB Célestin</a></td><td class="nat">FRA</td><td class="wr">189</td><td class="pts">114</td></tr>
+<tr><td class="pos">77</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4fbabe96-9f07-4d26-a8b7-6bca0a466d7b&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CASTALAN Guillaume</a></td><td class="nat">FRA</td><td class="wr">193</td><td class="pts">110</td></tr>
+<tr><td class="pos">78</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a4776bf2-3aec-4b28-acfd-9aab0ecba3ee&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Barbieri Eric</a></td><td class="nat">ITA</td><td class="wr">194</td><td class="pts">110</td></tr>
+<tr><td class="pos">79</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dbff848d-0766-4149-9755-f64a066de0af&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Nemeth Sascha</a></td><td class="nat">SUI</td><td class="wr">195</td><td class="pts">110</td></tr>
+<tr><td class="pos">80</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4520acde-13dd-4fa4-80dd-eca847d70947&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Reibenschuh Tim</a></td><td class="nat">SUI</td><td class="wr">196</td><td class="pts">108</td></tr>
+<tr><td class="pos">81</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d83fd0cc-07b1-4015-bdf3-4ba200317195&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Hofer David</a></td><td class="nat">AUT</td><td class="wr">197</td><td class="pts">108</td></tr>
+<tr><td class="pos">82</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a44520dc-6e83-4aed-91a0-e75cb191837f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Fox Ryan</a></td><td class="nat">GBR</td><td class="wr">202</td><td class="pts">104</td></tr>
+<tr><td class="pos">83</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0cacea69-b000-4bda-84eb-7bcae1a7baeb&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Brienza Samuele</a></td><td class="nat">ITA</td><td class="wr">204</td><td class="pts">100</td></tr>
+<tr><td class="pos">84</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8bee3599-f5b6-4769-a74f-138b2de7bf7d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CEBALLOS PARADEDA ULISES</a></td><td class="nat">ESP</td><td class="wr">206</td><td class="pts">97</td></tr>
+<tr><td class="pos">85</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cb8590a4-5371-42ef-ae90-c16f14d695c6&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Maddens Viktor</a></td><td class="nat">BEL</td><td class="wr">207</td><td class="pts">96</td></tr>
+<tr><td class="pos">86</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cc823903-61c2-42c3-b1fb-acc3e98e3133&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Stone Westley</a></td><td class="nat">GBR</td><td class="wr">218</td><td class="pts">80</td></tr>
+<tr><td class="pos">87</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bfc04c3-94cd-4aa4-a7d3-44c3f8955a73&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Michalopoulos Konstantinos</a></td><td class="nat">GRE</td><td class="wr">222</td><td class="pts">80</td></tr>
+<tr><td class="pos">88</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=eef78022-b4ad-491c-ac18-18f7ac0b1d3a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Gauthier Leonet</a></td><td class="nat">BEL</td><td class="wr">223</td><td class="pts">78</td></tr>
+<tr><td class="pos">89</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ac7c812d-3153-4d9c-8a8a-3bb8d7ab0b37&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Paolucci Alex</a></td><td class="nat">ITA</td><td class="wr">235</td><td class="pts">70</td></tr>
+<tr><td class="pos">90</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e73a4b43-6942-4d84-8231-ee7ac974f0ff&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">TORRES FERNANDEZ JAIME</a></td><td class="nat">ESP</td><td class="wr">237</td><td class="pts">66</td></tr>
+<tr><td class="pos">91</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0ad2835e-7266-461f-9a3e-264b9cf41ee8&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Aldehoff Dennis</a></td><td class="nat">GER</td><td class="wr">238</td><td class="pts">66</td></tr>
+<tr><td class="pos">92</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ebbe3b1d-e073-43ca-a125-0f7f0bcc0f35&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lammens Henri</a></td><td class="nat">BEL</td><td class="wr">239</td><td class="pts">66</td></tr>
+<tr><td class="pos">93</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c8544e07-0bc2-4bf1-a749-62b3e90a990a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Tsirozidis Dimitrios</a></td><td class="nat">GRE</td><td class="wr">244</td><td class="pts">66</td></tr>
+<tr><td class="pos">94</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9585d64d-8e48-465d-b171-4ea1f3e87544&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lees Scott</a></td><td class="nat">GBR</td><td class="wr">246</td><td class="pts">65</td></tr>
+<tr><td class="pos">95</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=294b1133-1d51-4a89-97a5-3327c9e72896&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lammens Jules</a></td><td class="nat">BEL</td><td class="wr">248</td><td class="pts">64</td></tr>
+<tr><td class="pos">96</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7d3054f9-a9f3-4e7a-86b5-7533ab748563&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Prior Frederick</a></td><td class="nat">GBR</td><td class="wr">249</td><td class="pts">60</td></tr>
+<tr><td class="pos">97</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e66c2b6e-935b-4e2a-bd53-73bffe0e4224&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kapusniak Filip</a></td><td class="nat">POL</td><td class="wr">250</td><td class="pts">60</td></tr>
+<tr><td class="pos">98</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=21424504-e04f-48a0-8a90-ac0e9c0f4477&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Bonvalet Arno</a></td><td class="nat">SUI</td><td class="wr">251</td><td class="pts">60</td></tr>
+<tr><td class="pos">99</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d7a4357-c9d1-4790-96eb-14643b633c1e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Steiner Leonardo</a></td><td class="nat">ITA</td><td class="wr">252</td><td class="pts">60</td></tr>
+<tr><td class="pos">100</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a2575cf2-4eae-46a7-b4dd-81f2af932ea4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kozhukhar Andriy</a></td><td class="nat">UKR</td><td class="wr">255</td><td class="pts">60</td></tr>
+<tr><td class="pos">101</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=580db1d9-820f-47eb-ae6c-3da8d97c2f43&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">MESLET Piero</a></td><td class="nat">FRA</td><td class="wr">263</td><td class="pts">57</td></tr>
+<tr><td class="pos">102</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=deac84c7-3580-418a-9f89-77fdf2a70be3&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Mixsa Jonathan</a></td><td class="nat">GER</td><td class="wr">264</td><td class="pts">54</td></tr>
+<tr><td class="pos">103</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=14841640-647b-4095-ad51-87876ea2696f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Jirardet Alex</a></td><td class="nat">SUI</td><td class="wr">267</td><td class="pts">54</td></tr>
+<tr><td class="pos">104</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=abd3349f-45d4-4cc6-83ab-9415b99aa5bb&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Geiger Philipp</a></td><td class="nat">GER</td><td class="wr">270</td><td class="pts">52</td></tr>
+<tr><td class="pos">105</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e6d5865b-5032-4aec-9ba3-e37df8ba5311&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lafontaine Achille</a></td><td class="nat">BEL</td><td class="wr">271</td><td class="pts">52</td></tr>
+<tr><td class="pos">106</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28358133-4a22-4fcf-ad4c-2de0b794ab9e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lainez Exposito Ruben</a></td><td class="nat">ESP</td><td class="wr">275</td><td class="pts">48</td></tr>
+<tr><td class="pos">107</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b106b74a-5e94-4c76-a81c-502b11bc2023&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Chadt Daniel</a></td><td class="nat">AUT</td><td class="wr">277</td><td class="pts">48</td></tr>
+<tr><td class="pos">108</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d08b11e-de31-4d89-97a9-aa5951a3d8c6&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kucherenko Kostiantyn</a></td><td class="nat">UKR</td><td class="wr">280</td><td class="pts">48</td></tr>
+<tr><td class="pos">109</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=53a86a6b-6af9-4753-b3b9-5ce695252d0d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">ROTH Stanislas</a></td><td class="nat">FRA</td><td class="wr">287</td><td class="pts">42</td></tr>
+<tr><td class="pos">110</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c1a9cb9e-0f1d-4c98-a54f-f46fe8227e5d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Looseley Matt</a></td><td class="nat">GBR</td><td class="wr">292</td><td class="pts">40</td></tr>
+<tr><td class="pos">111</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6d2f3708-b35b-4f99-9961-81bb09492efd&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">PAGET Axel</a></td><td class="nat">FRA</td><td class="wr">295</td><td class="pts">39</td></tr>
+<tr><td class="pos">112</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f8cf5a56-f45f-4842-9e6f-854b676f4b27&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">SALLE Marc-Antoine</a></td><td class="nat">FRA</td><td class="wr">300</td><td class="pts">39</td></tr>
+<tr><td class="pos">113</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28472bf8-485b-4acf-93d4-33d41cfcb520&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Moskalevskyi Mykola</a></td><td class="nat">UKR</td><td class="wr">302</td><td class="pts">39</td></tr>
+<tr><td class="pos">114</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=54540fd2-891b-4ba6-8e93-0a486d8cc443&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">SOKPOLI Joel</a></td><td class="nat">FRA</td><td class="wr">306</td><td class="pts">36</td></tr>
+<tr><td class="pos">115</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad676882-0a7d-41c6-b972-259d8b9129f6&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Sewell Neil</a></td><td class="nat">GBR</td><td class="wr">308</td><td class="pts">34</td></tr>
+<tr><td class="pos">116</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68dffa51-778e-46a6-ad7b-e30d13539861&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Stewart Brodie</a></td><td class="nat">IRL</td><td class="wr">309</td><td class="pts">34</td></tr>
+<tr><td class="pos">117</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80ef6e23-854b-4337-8122-e1b5ad394b18&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Smith Miles</a></td><td class="nat">GBR</td><td class="wr">310</td><td class="pts">33</td></tr>
+<tr><td class="pos">118</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7dab856e-1f5f-4ef2-8a23-74ccea22a0a0&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kuzmin Ivan</a></td><td class="nat">IWF</td><td class="wr">311</td><td class="pts">33</td></tr>
+<tr><td class="pos">119</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b2c5999e-0f58-4fcc-9edd-5f78d49812fe&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Negrin Max</a></td><td class="nat">AUT</td><td class="wr">314</td><td class="pts">33</td></tr>
+<tr><td class="pos">120</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a3d7e3ee-0c45-4825-8c5b-64a34ea95f70&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">NICOLAS Mathis</a></td><td class="nat">FRA</td><td class="wr">318</td><td class="pts">33</td></tr>
+<tr><td class="pos">121</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a078e337-3032-4a54-96dc-02f55e63ee73&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CHARPENTIER Pierrick</a></td><td class="nat">FRA</td><td class="wr">319</td><td class="pts">33</td></tr>
+<tr><td class="pos">122</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d3e1e1f-e26a-4269-913d-d209f495ed22&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BOGEAT Tom</a></td><td class="nat">FRA</td><td class="wr">325</td><td class="pts">30</td></tr>
+<tr><td class="pos">123</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=828633a6-f959-469e-ac20-3cf46a1d3ee4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Frei Marco</a></td><td class="nat">SUI</td><td class="wr">326</td><td class="pts">30</td></tr>
+<tr><td class="pos">124</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c912e707-9563-4486-8040-cb72a16d368a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">COUCHET Clément</a></td><td class="nat">FRA</td><td class="wr">327</td><td class="pts">30</td></tr>
+<tr><td class="pos">125</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04a018c-d686-4378-b063-5ef1b1e800f8&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Cameron Ross</a></td><td class="nat">GBR</td><td class="wr">331</td><td class="pts">28</td></tr>
+<tr><td class="pos">126</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=36288bf5-4237-4840-a9a3-5b5011a65595&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Saares Sebastian</a></td><td class="nat">FIN</td><td class="wr">334</td><td class="pts">27</td></tr>
+<tr><td class="pos">127</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=00b4d429-b8eb-4d08-9fc0-58acadc8c77d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BORDAS Hugo</a></td><td class="nat">FRA</td><td class="wr">337</td><td class="pts">27</td></tr>
+<tr><td class="pos">128</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2775188-8cf8-4d0a-bbb8-5416527de981&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">CORNE Ewen</a></td><td class="nat">FRA</td><td class="wr">340</td><td class="pts">27</td></tr>
+<tr><td class="pos">129</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=69d365af-4041-4c40-ac39-11a084f054ba&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Reakes Martyn</a></td><td class="nat">GBR</td><td class="wr">342</td><td class="pts">26</td></tr>
+<tr><td class="pos">130</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a8e95caf-08df-41ff-b820-bb2815eb1a83&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Bouwhuis Mark</a></td><td class="nat">NED</td><td class="wr">349</td><td class="pts">24</td></tr>
+<tr><td class="pos">131</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7b243a8-658a-4a6a-9a00-7d98290733a9&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Fellows David</a></td><td class="nat">GBR</td><td class="wr">355</td><td class="pts">22</td></tr>
+<tr><td class="pos">132</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f9410b87-7103-49fc-bc5c-76dd5aaa9c13&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Trinchi Andrea</a></td><td class="nat">ITA</td><td class="wr">367</td><td class="pts">18</td></tr>
+<tr><td class="pos">133</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=56185023-f424-42f3-bee8-3ff39f0a643e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kitzmüller Ingo</a></td><td class="nat">AUT</td><td class="wr">369</td><td class="pts">18</td></tr>
+<tr><td class="pos">134</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=07b1e7c1-a335-4b1f-b92d-329cc0c87ecf&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">McCarthy Dylan</a></td><td class="nat">GBR</td><td class="wr">370</td><td class="pts">18</td></tr>
+<tr><td class="pos">135</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3ff6cd43-0d16-42c4-9157-69fc048fd5f4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Christou Ioannis</a></td><td class="nat">GRE</td><td class="wr">388</td><td class="pts">10</td></tr>
+<tr><td class="pos">136</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1593057c-252f-4a30-9e44-dc19dbaf7c52&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kontos Stavros</a></td><td class="nat">GRE</td><td class="wr">402</td><td class="pts">7</td></tr>
+<tr><td class="pos">137</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ae96646d-e250-4b6b-961d-760d2ae05cca&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Baltzoglou Loukas</a></td><td class="nat">GRE</td><td class="wr">402</td><td class="pts">7</td></tr>
+<tr><td class="pos">138</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=94ec8826-01a2-4e50-8d7d-3a281a04fdbe&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kagelaris Nikolaos</a></td><td class="nat">GRE</td><td class="wr">402</td><td class="pts">7</td></tr>
+<tr><td class="pos">139</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=933af393-01af-4d79-b3d1-3e1950e7a3fd&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Omarzabal Andrea</a></td><td class="nat">ITA</td><td class="wr">422</td><td class="pts">4</td></tr>
+<tr><td class="pos">140</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1602eed1-9580-4190-9e02-cc3490b7aec9&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Pistiolas Rafail</a></td><td class="nat">GRE</td><td class="wr">487</td><td class="pts">1</td></tr>
+<tr><td class="pos">141</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=99613d94-1dd1-4c60-a8cd-8ba1a9d8f3c9&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">PIERRAKOS Panagiotis</a></td><td class="nat">GRE</td><td class="wr">506</td><td class="pts">0</td></tr>
+<tr><td class="pos">142</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a52c2f4-128f-4b2c-b103-fbb3dc3e9970&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">LAKOUTSIS Nikolaos</a></td><td class="nat">GRE</td><td class="wr">507</td><td class="pts">0</td></tr>
+<tr><td class="pos">143</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a51fac3-1f30-40af-9b55-cb7f478c4fc5&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kannas Konstantinos</a></td><td class="nat">GRE</td><td class="wr">508</td><td class="pts">0</td></tr>
+<tr><td class="pos">144</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16c9da34-2cc3-45e3-aff1-5a1a975b6414&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lakoutsis Vasileios</a></td><td class="nat">GRE</td><td class="wr">509</td><td class="pts">0</td></tr>
+<tr><td class="pos">145</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3abbad09-53d1-4599-a5bc-b2f74ddbf898&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kouroumpalis Marinos</a></td><td class="nat">GRE</td><td class="wr">509</td><td class="pts">0</td></tr>
+<tr><td class="pos">146</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ce5781f3-22df-4d16-8b3c-e3c75635ae8a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Christodoulou Christos</a></td><td class="nat">GRE</td><td class="wr">509</td><td class="pts">0</td></tr>
+</tbody></table>
+</details>
+</div>
+<div class="panel">
+<h3>Open Ladies <small>European ranking · Top 10</small></h3>
+<table class="rank"><thead><tr><th>EU</th><th>Rider</th><th>Fed</th><th class="wr">World</th><th class="pts">Pts</th></tr></thead><tbody>
+<tr><td class="pos">1</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=556f6271-f4dd-4c41-9195-7999baaef2ff&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Virag Alice</a></td><td class="nat">ITA</td><td class="wr">2</td><td class="pts">2370</td></tr>
+<tr><td class="pos">2</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8a5ba941-d866-48a2-9f30-35926ff208f8&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Virag Chiara</a></td><td class="nat">ITA</td><td class="wr">5</td><td class="pts">2052</td></tr>
+<tr><td class="pos">3</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=077b5bee-68b4-4400-92b6-67219b8a3162&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">MEIJER Sanne</a></td><td class="nat">NED</td><td class="wr">6</td><td class="pts">1794</td></tr>
+<tr><td class="pos">4</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=871662a4-10cb-4bb3-9830-4816706dbd80&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Prelorentzou Iris</a></td><td class="nat">SUI</td><td class="wr">10</td><td class="pts">1360</td></tr>
+<tr><td class="pos">5</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa35b18-58cf-4629-91f4-02d508b2f32d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Andreopoulou Aikaterini</a></td><td class="nat">GRE</td><td class="wr">11</td><td class="pts">1344</td></tr>
+<tr><td class="pos">6</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c0327f3-20e2-4446-8b42-3fb1f62865f7&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Piana Alizé</a></td><td class="nat">ITA</td><td class="wr">12</td><td class="pts">1334</td></tr>
+<tr><td class="pos">7</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c1cdea1-255d-4f29-bb03-4eb8671d49be&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Riemer Emily</a></td><td class="nat">GER</td><td class="wr">14</td><td class="pts">1176</td></tr>
+<tr><td class="pos">8</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a84d009c-972f-41a8-bbc1-064b8610c428&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">TAMARAL TORRES NOAH</a></td><td class="nat">ESP</td><td class="wr">15</td><td class="pts">1156</td></tr>
+<tr><td class="pos">9</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=691116ff-4d00-491e-b305-d42bf7bfcb83&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Castelli Giulia</a></td><td class="nat">ITA</td><td class="wr">17</td><td class="pts">1026</td></tr>
+<tr><td class="pos">10</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c11bf5e1-2350-4a26-9ad2-894aa7d1f157&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Salmina Mara</a></td><td class="nat">AUT</td><td class="wr">21</td><td class="pts">840</td></tr>
+</tbody></table>
+<details class="rank-more"><summary>Show all 62 riders</summary>
+<table class="rank"><thead><tr><th>EU</th><th>Rider</th><th>Fed</th><th class="wr">World</th><th class="pts">Pts</th></tr></thead><tbody>
+<tr><td class="pos">11</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=de9e4816-adb8-4dbd-b279-326d1315afdf&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">O&#x27;Dwyer Ruby</a></td><td class="nat">GBR</td><td class="wr">24</td><td class="pts">770</td></tr>
+<tr><td class="pos">12</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=479ce3ae-111e-4be1-84e9-8ece1fd95889&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Millward Charlotte</a></td><td class="nat">GBR</td><td class="wr">25</td><td class="pts">768</td></tr>
+<tr><td class="pos">13</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4eea676a-2377-4479-a637-b2bd74b05be2&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Cassart Luna</a></td><td class="nat">BEL</td><td class="wr">29</td><td class="pts">669</td></tr>
+<tr><td class="pos">14</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=680c67d3-5bb2-4f90-bf13-a8b998bc8171&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BERTHELIN AZZOLA Ema</a></td><td class="nat">FRA</td><td class="wr">33</td><td class="pts">540</td></tr>
+<tr><td class="pos">15</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddedc2ac-f9cd-4b05-9f13-a1cdd7989cde&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Parteder Alexandra</a></td><td class="nat">AUT</td><td class="wr">34</td><td class="pts">534</td></tr>
+<tr><td class="pos">16</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=02f46c5c-a9dc-45c8-b1be-72abba5a386d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lanz Tanja</a></td><td class="nat">SUI</td><td class="wr">37</td><td class="pts">474</td></tr>
+<tr><td class="pos">17</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=bd5a8215-c718-4f01-8bf3-b4fd8f5243cc&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">PICOT Daphnée</a></td><td class="nat">FRA</td><td class="wr">38</td><td class="pts">470</td></tr>
+<tr><td class="pos">18</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e94a8576-ee77-4b3d-ac77-fec69e5ae2a4&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Ramirez Castano Angie Liceth</a></td><td class="nat">ITA</td><td class="wr">39</td><td class="pts">460</td></tr>
+<tr><td class="pos">19</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b961ddd4-4629-4964-84af-d5d935db1e43&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">VIRARD Eve</a></td><td class="nat">FRA</td><td class="wr">41</td><td class="pts">457</td></tr>
+<tr><td class="pos">20</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c49902cd-e5bd-481b-b8f1-1937e0904ed9&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">BOUFFIER Jazz</a></td><td class="nat">FRA</td><td class="wr">42</td><td class="pts">438</td></tr>
+<tr><td class="pos">21</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=93696728-72e3-4a37-b1aa-9e6aa5634672&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Pontrandolfo Valentina</a></td><td class="nat">ITA</td><td class="wr">46</td><td class="pts">380</td></tr>
+<tr><td class="pos">22</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cac589d9-9408-4b33-bdc4-2e9952d65453&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Parfenova Alena</a></td><td class="nat">ITA</td><td class="wr">51</td><td class="pts">310</td></tr>
+<tr><td class="pos">23</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=df587c44-ddc5-460d-b837-1ab6ab04818f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Rey Blazquez Lidia</a></td><td class="nat">ESP</td><td class="wr">53</td><td class="pts">288</td></tr>
+<tr><td class="pos">24</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2a5fa91-d6b5-4f83-a4bf-b1b6e6063a52&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Teirlinck Jenny</a></td><td class="nat">BEL</td><td class="wr">56</td><td class="pts">272</td></tr>
+<tr><td class="pos">25</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0f450317-d954-4c01-a5a2-cd2def83f251&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Schmidt Dela</a></td><td class="nat">GER</td><td class="wr">58</td><td class="pts">260</td></tr>
+<tr><td class="pos">26</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=73153b27-9a90-45f8-897d-74410549f433&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lutolf Deborah</a></td><td class="nat">SUI</td><td class="wr">60</td><td class="pts">256</td></tr>
+<tr><td class="pos">27</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b10c88b7-e488-4c21-9188-76f2f9d4fb2d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Vintzilaiou Sofia Varvara</a></td><td class="nat">GRE</td><td class="wr">61</td><td class="pts">247</td></tr>
+<tr><td class="pos">28</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04765b7-c703-4446-a050-4592cfe984eb&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">PRIEDE VIMBELA ICIAR</a></td><td class="nat">ESP</td><td class="wr">63</td><td class="pts">234</td></tr>
+<tr><td class="pos">29</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cf027f85-50f2-44c7-8b32-50a7fa545893&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Gauss Hannah</a></td><td class="nat">GER</td><td class="wr">71</td><td class="pts">208</td></tr>
+<tr><td class="pos">30</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d9179e3d-d011-4d88-b1d4-3ba45aad4df0&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Ryan Ellen</a></td><td class="nat">ESP</td><td class="wr">81</td><td class="pts">180</td></tr>
+<tr><td class="pos">31</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a64e9480-b8b6-4503-947b-13abc898d9ea&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">SCHILLINGER Margaux</a></td><td class="nat">FRA</td><td class="wr">86</td><td class="pts">174</td></tr>
+<tr><td class="pos">32</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8069ca77-6fc9-4783-a9cb-68ae466ddb1a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Krippl Pavla</a></td><td class="nat">AUT</td><td class="wr">87</td><td class="pts">168</td></tr>
+<tr><td class="pos">33</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e7461abf-f72b-46e3-8bd2-69c47fa51e9e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kennard-Kettle Francesca</a></td><td class="nat">GBR</td><td class="wr">103</td><td class="pts">132</td></tr>
+<tr><td class="pos">34</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d8bd9919-143a-488c-8311-e2e14fd5024b&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">DUGO FEIXAS SOFIA</a></td><td class="nat">ESP</td><td class="wr">104</td><td class="pts">132</td></tr>
+<tr><td class="pos">35</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5c44c0eb-a928-475f-b7a2-91cffcea0be5&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Dolinina Varvara</a></td><td class="nat">UKR</td><td class="wr">106</td><td class="pts">132</td></tr>
+<tr><td class="pos">36</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=72661640-005d-4aca-aa9d-77a95a4a96d3&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Buschenreithner Nina</a></td><td class="nat">AUT</td><td class="wr">107</td><td class="pts">130</td></tr>
+<tr><td class="pos">37</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4ce3fff2-2f5f-4147-babd-d8ee369f57b3&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">JEGOU Sun Mee</a></td><td class="nat">FRA</td><td class="wr">109</td><td class="pts">130</td></tr>
+<tr><td class="pos">38</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fff05068-6fe7-4c6b-802d-5970f6a16f84&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Wachter Julia</a></td><td class="nat">AUT</td><td class="wr">110</td><td class="pts">130</td></tr>
+<tr><td class="pos">39</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=84eb7d8a-75de-4514-8e86-95b5f6d97686&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lock Melissa</a></td><td class="nat">GBR</td><td class="wr">111</td><td class="pts">130</td></tr>
+<tr><td class="pos">40</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=45e2951c-3982-4e66-b359-fa4917f77b5e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kloppmann Alexandra</a></td><td class="nat">GER</td><td class="wr">117</td><td class="pts">110</td></tr>
+<tr><td class="pos">41</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e4ea1e8-2715-4740-9630-1ff1237fc60d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Peñafiel De Blas Lucia</a></td><td class="nat">ESP</td><td class="wr">119</td><td class="pts">108</td></tr>
+<tr><td class="pos">42</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fd1a2af5-ace2-4928-abb1-f3cd9db5b85e&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Wagner-Nagl Marlene</a></td><td class="nat">AUT</td><td class="wr">131</td><td class="pts">90</td></tr>
+<tr><td class="pos">43</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=85f14289-0fd5-41e4-99bc-2e9bae155438&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Lukic Jelena</a></td><td class="nat">GER</td><td class="wr">134</td><td class="pts">84</td></tr>
+<tr><td class="pos">44</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5a376803-65c2-4d41-a86a-f6c5f7bb8610&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Heindl Katharina</a></td><td class="nat">AUT</td><td class="wr">135</td><td class="pts">84</td></tr>
+<tr><td class="pos">45</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8efa942d-6d4c-401d-b1fe-2c0a73c861cb&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Klammer Julia</a></td><td class="nat">AUT</td><td class="wr">139</td><td class="pts">78</td></tr>
+<tr><td class="pos">46</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5edef672-4c22-40d3-8cea-6b94f982fce0&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Joris Julia</a></td><td class="nat">BEL</td><td class="wr">140</td><td class="pts">78</td></tr>
+<tr><td class="pos">47</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a5ba1053-c796-4a1f-9b98-5de7976de9df&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Breu Sandra</a></td><td class="nat">AUT</td><td class="wr">141</td><td class="pts">78</td></tr>
+<tr><td class="pos">48</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d409dd38-bf55-4c0c-9900-4ac4d08c7255&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kushkovskaya Anna-Maria</a></td><td class="nat">IWF</td><td class="wr">145</td><td class="pts">72</td></tr>
+<tr><td class="pos">49</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e788fd10-4608-4c9c-adf5-d229fd19cd08&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Buschenreithner Hanna</a></td><td class="nat">AUT</td><td class="wr">147</td><td class="pts">70</td></tr>
+<tr><td class="pos">50</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1cc9519e-5e7d-49a5-9753-d5b3cca9adae&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Maene Lentel</a></td><td class="nat">BEL</td><td class="wr">149</td><td class="pts">66</td></tr>
+<tr><td class="pos">51</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e1b1111-bb17-484f-99ce-a621bcdecd50&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kokkoni Elisavet</a></td><td class="nat">GRE</td><td class="wr">151</td><td class="pts">66</td></tr>
+<tr><td class="pos">52</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=703d157d-58d3-48fe-bc63-3efb08001642&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Bock Celina</a></td><td class="nat">AUT</td><td class="wr">155</td><td class="pts">55</td></tr>
+<tr><td class="pos">53</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a36cb427-9248-4c00-b70a-e75e27e3a87d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kruze Alise</a></td><td class="nat">LAT</td><td class="wr">160</td><td class="pts">48</td></tr>
+<tr><td class="pos">54</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b70db86-8f56-4eeb-beea-ce31a8603d5c&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Deegan Aisling</a></td><td class="nat">IRL</td><td class="wr">160</td><td class="pts">48</td></tr>
+<tr><td class="pos">55</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d3465226-b713-4a94-a25f-1c493829935b&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Pyvovarenko Zlata</a></td><td class="nat">UKR</td><td class="wr">163</td><td class="pts">48</td></tr>
+<tr><td class="pos">56</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2d725a8-14ba-4b15-902d-aecd9305961d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Gratkowska Barbara</a></td><td class="nat">POL</td><td class="wr">168</td><td class="pts">45</td></tr>
+<tr><td class="pos">57</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2c1da850-3634-4dc5-8b76-7f3e0f03749c&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Williams Isabella</a></td><td class="nat">GBR</td><td class="wr">169</td><td class="pts">44</td></tr>
+<tr><td class="pos">58</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80a135e6-7d91-444e-b39e-e8fcc1ee356f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Ziakou Sophia</a></td><td class="nat">GRE</td><td class="wr">184</td><td class="pts">34</td></tr>
+<tr><td class="pos">59</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d7c4a751-d8cd-4380-adfd-f510fcb5ba7a&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Bulgakova Varvara</a></td><td class="nat">UKR</td><td class="wr">195</td><td class="pts">26</td></tr>
+<tr><td class="pos">60</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=148803c7-4fc9-47b6-bd2f-c842bac0922d&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Konstantidaki Georgia</a></td><td class="nat">GRE</td><td class="wr">206</td><td class="pts">14</td></tr>
+<tr><td class="pos">61</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=09c972ec-a252-4cc6-86b7-c8fb4c7d1ebe&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Kampouroglou Vasiliki</a></td><td class="nat">GRE</td><td class="wr">214</td><td class="pts">6</td></tr>
+<tr><td class="pos">62</td><td><a href="https://ems.iwwf.sport/RankingList/ScoringDetails?Id=95f13acb-1b91-4159-86c7-85f984abfd8f&amp;RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7" rel="noopener" target="_blank">Drakopoulou Flora</a></td><td class="nat">GRE</td><td class="wr">215</td><td class="pts">5</td></tr>
+</tbody></table>
+</details>
+</div>
+</div>
+<!-- EMS-RANKING:END -->
+      <div class="rank-grid rank-grid-1">
+        <div class="panel">
+          <h3>Latest results <span class="tag-sample">Sample</span></h3>
+          <div class="result-item"><strong>Event name 2026</strong><span>Venue · Results PDF · Full results on iwwfed-ea.org</span></div>
+          <div class="result-item"><strong>Event name 2026</strong><span>Venue · Results PDF · Full results on iwwfed-ea.org</span></div>
+          <div class="result-item"><strong>Event name 2026</strong><span>Venue · Results PDF · Full results on iwwfed-ea.org</span></div>
+        </div>
+      </div>
+      <p class="source-note">Ranking: IWWF EMS, Confederation Europe only, updated automatically every day. Results: iwwfed-ea.org. The data stays with IWWF; this site displays and links it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="news-title" class="section-title h-display">Latest news <span class="tag-sample">Sample</span></h2><hr class="speedline"></div>
+        <a class="section-link" href="#">All news →</a>
+      </div>
+      <div class="news-grid">
+        <a class="news" href="#">
+          <div class="news-img"><span>Photo from organiser</span></div>
+          <div class="news-body">
+            <span class="news-cat">Championships</span>
+            <h3>Season review: the 2026 boat wakeboard season in numbers</h3>
+            <p>Short excerpt of the article, two lines at most, written by the Council media officer.</p>
+            <time datetime="2026-11-01">1 Nov 2026</time>
+          </div>
+        </a>
+        <a class="news" href="#">
+          <div class="news-img"><span>Photo from organiser</span></div>
+          <div class="news-body">
+            <span class="news-cat">Rules</span>
+            <h3>Rulebook 2027: summary of changes</h3>
+            <p>What changes for riders and judges from the new season, with a link to the versioned rulebook.</p>
+            <time datetime="2026-10-15">15 Oct 2026</time>
+          </div>
+        </a>
+        <a class="news" href="#">
+          <div class="news-img"><span>Photo from organiser</span></div>
+          <div class="news-body">
+            <span class="news-cat">Officials</span>
+            <h3>Judges seminar: registration open</h3>
+            <p>Education for new and current boat wakeboard officials across Europe.</p>
+            <time datetime="2026-10-02">2 Oct 2026</time>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section results-bg" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="about-title" class="section-title h-display">About</h2><hr class="speedline"></div>
+      </div>
+      <p class="about-intro">The IWWF Europe Wakeboard Council governs boat wakeboard in Europe within the International Waterski &amp; Wakeboard Federation. It sanctions competitions, keeps the rules and trains judges and officials. Online and on social media we are Wakeboard Europe.</p>
+
+      <div class="about-block" id="council">
+        <h3 class="sub-title">Council members <span class="tag-sample">Sample</span></h3>
+        <div class="council">
+          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">President</p><p class="nat">Country</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Vice-President</p><p class="nat">Country</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Secretary</p><p class="nat">Country</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Member</p><p class="nat">Country</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Member</p><p class="nat">Country</p></div>
+        </div>
+      </div>
+
+      <div class="about-block" id="history">
+        <h3 class="sub-title">History of events <span class="tag-sample">Sample</span></h3>
+        <ol class="timeline">
+          <li><div class="yr">2022</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
+          <li><div class="yr">2023</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
+          <li><div class="yr">2024</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
+          <li><div class="yr">2025</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
+          <li><div class="yr">2026</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
+        </ol>
+      </div>
+
+      <div class="about-block" id="documents">
+        <h3 class="sub-title">Documents</h3>
+        <div class="docs">
+          <div class="doc is-rules" id="rules">
+            <span class="ftype">PDF</span>
+            <div><strong>IWWF Wakeboard Boat Rules 2026 <span class="chip">Rules</span></strong><span>Official rulebook published by IWWF · iwwf.sport</span></div>
+            <a class="btn btn-primary btn-sm" href="https://iwwf.sport/wp-content/uploads/2026/03/2026-IWWF-Wakeboard-Boat-Rules-FINAL.pdf" rel="noopener">Download</a>
+          </div>
+          <div class="doc">
+            <span class="ftype">PDF</span>
+            <div><strong>Judge &amp; Official guide</strong><span>Judging criteria, scoring and education path</span></div>
+            <a class="btn btn-outline btn-sm" href="#">Download</a>
+          </div>
+          <div class="doc">
+            <span class="ftype">PDF</span>
+            <div><strong>Organiser &amp; water-body requirements</strong><span>Boat, course, safety and event documentation</span></div>
+            <a class="btn btn-outline btn-sm" href="#">Download</a>
+          </div>
+          <div class="doc">
+            <span class="ftype">ARCH</span>
+            <div><strong>Bulletins archive</strong><span>Event bulletins and Council decisions by season</span></div>
+            <a class="btn btn-outline btn-sm" href="#">Open</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sponsors" aria-labelledby="sp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="sp-title" class="section-title h-display">Sponsors</h2><hr class="speedline"></div>
+        <a class="section-link" href="#">Become a partner →</a>
+      </div>
+
+      <article class="featured-partner" id="malibu" aria-labelledby="malibu-title">
+        <div class="fp-logo"><div class="logo-slot"><b>MALIBU BOATS</b>Partner logo, supplied by Malibu Boats</div></div>
+        <div class="fp-text">
+          <p class="fp-label">Featured partner</p>
+          <h3 id="malibu-title">Malibu Boats</h3>
+          <p>Partner description and the role in IWWF Europe Wakeboard events, as agreed with Malibu Boats.</p>
+          <div><a class="btn btn-outline btn-sm" href="https://www.malibuboats.com" rel="noopener">Visit malibuboats.com</a></div>
+        </div>
+      </article>
+
+      <h3 class="sub-title" id="partners-title">Partners <span class="tag-sample">Sample</span></h3>
+      <div class="partners" id="partners">
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <div class="partner">Partner logo</div>
+        <a class="partner become" href="#">Become a partner →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <div class="footer-logos">
+        <img class="logo-iwwf" src="assets/iwwf-europe-wakeboard.svg" alt="IWWF Europe Wakeboard">
+        <img class="logo-we" src="assets/logo-color.svg" alt="Wakeboard Europe">
+      </div>
+      <p><strong>IWWF Europe Wakeboard Council</strong>Boat wakeboard in Europe, within the International Waterski &amp; Wakeboard Federation.</p>
+      <div class="social">
+        <span>Follow Wakeboard Europe</span>
+        <div><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a></div>
+      </div>
+    </div>
+    <div>
+      <h4>Competitions</h4>
+      <ul><li><a href="#">Calendar</a></li><li><a href="#">Pro Tour Cup</a></li><li><a href="#">E&amp;A Championships</a></li><li><a href="#">Mediterranean Championships</a></li><li><a href="#">National competitions</a></li></ul>
+    </div>
+    <div>
+      <h4>Results &amp; Ranking</h4>
+      <ul><li><a href="#">Latest results</a></li><li><a href="#">European ranking</a></li><li><a href="#">Rider search</a></li></ul>
+    </div>
+    <div>
+      <h4>About</h4>
+      <ul><li><a href="#council">Council members</a></li><li><a href="#history">History of events</a></li><li><a href="#documents">Documents</a></li><li><a href="#rules">Rules</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Sponsors</h4>
+      <ul><li><a href="#partners">Partners</a></li><li><a href="#malibu">Malibu Boats</a></li><li><a href="#">Become a partner</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 IWWF Europe Wakeboard Council · Wakeboard Europe</span>
+    <nav aria-label="Legal"><a href="#">Imprint</a><a href="#">Privacy</a><a href="#">Cookies</a><a href="#">Accessibility</a></nav>
+  </div>
+</footer>
+
+<script>
+  const t=document.querySelector('.menu-toggle'),n=document.getElementById('main-nav');
+  t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+  n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded',false)}));
+</script>
+</body>
+</html>
