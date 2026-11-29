@@ -190,7 +190,13 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
 .sub-title::before{content:"";width:4px;height:1.1em;background:var(--we-red);border-radius:2px}
 .about-block{margin-bottom:3rem;scroll-margin-top:96px}
 .about-block:last-child{margin-bottom:0}
-.council{display:grid;grid-template-columns:repeat(5,1fr);gap:1.25rem}
+.council{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem}
+.council .member{flex:0 0 calc((100% - 3*1.25rem)/4)}
+.member.is-chair{border-color:var(--we-blue);box-shadow:inset 0 4px 0 var(--we-red)}
+.member.is-chair .role{color:var(--we-red)}
+.member .nat{display:flex;align-items:center;justify-content:center;gap:.4rem}
+.member .nat img{border:1px solid var(--line);border-radius:2px}
+.member .org{font-weight:700;color:var(--we-blue);letter-spacing:.04em}
 .member{text-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1rem;background:#fff}
 .avatar{width:84px;height:84px;border-radius:50%;margin:0 auto .9rem;background:var(--bg-blue-soft);border:2px solid var(--we-blue);display:grid;place-items:center;font-weight:700;font-style:italic;color:var(--we-blue);font-size:1.4rem}
 .member strong{display:block;font-size:1rem}
@@ -270,7 +276,7 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
   .main-nav ul{gap:1.1rem}
   .main-nav a{font-size:.85rem}
   .audiences{grid-template-columns:repeat(2,1fr)}
-  .council{grid-template-columns:repeat(3,1fr)}
+  .council .member{flex-basis:calc((100% - 2*1.25rem)/3)}
   .partners{grid-template-columns:repeat(3,1fr)}
   .footer-top{grid-template-columns:repeat(2,1fr)}
   .brand-name{display:none}
@@ -309,7 +315,8 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
   .section{padding:3rem 0}
   .section-title{font-size:1.6rem}
   .audiences,.rank-grid{grid-template-columns:1fr}
-  .council,.partners{grid-template-columns:1fr 1fr}
+  .partners{grid-template-columns:1fr 1fr}
+  .council .member{flex-basis:calc((100% - 1.25rem)/2)}
   .doc{grid-template-columns:auto 1fr}
   .doc .btn{grid-column:1/-1;justify-content:center}
   .hero-actions .btn{width:100%;justify-content:center}
@@ -325,7 +332,7 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
 </head>
 <body>
 
-<div class="draft-bar" role="note"><strong>Draft v5 for Council review</strong> · New: History of European Championships with podiums from IWWF EMS · Names, events and partners elsewhere are sample content · <a class="draft-feedback" href="https://github.com/A1exph/iwwf-europe-wakeboard-draft/issues/new" target="_blank" rel="noopener">Leave feedback</a></div>
+<div class="draft-bar" role="note"><strong>Draft v6 for Council review</strong> · New: real Council members (About → Council members) · Events, news and partners are sample content · <a class="draft-feedback" href="https://github.com/A1exph/iwwf-europe-wakeboard-draft/issues/new" target="_blank" rel="noopener">Leave feedback</a></div>
 
 <header class="site-header">
   <div class="wrap brand-inner">
@@ -476,7 +483,7 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
         <a class="section-link" href="#">Rider search →</a>
       </div>
       <!-- EMS-RANKING:START -->
-<p class="rank-updated">IWWF Wakeboard Boat ranking list, November 2026 · Confederation Europe · updated daily from <a href="https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8" rel="noopener" target="_blank">IWWF EMS</a> · last update 29 Nov 2026, 18:12 UTC</p>
+<p class="rank-updated">IWWF Wakeboard Boat ranking list, November 2026 · Confederation Europe · updated daily from <a href="https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8" rel="noopener" target="_blank">IWWF EMS</a> · last update 29 Nov 2026, 18:35 UTC</p>
 <div class="rank-grid rank-grid-2">
 <div class="panel">
 <h3>Open Men <small>European ranking · Top 10</small></h3>
@@ -765,14 +772,17 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
       <p class="about-intro">The IWWF Europe Wakeboard Council governs boat wakeboard in Europe within the International Waterski &amp; Wakeboard Federation. It sanctions competitions, keeps the rules and trains judges and officials. Online and on social media we are Wakeboard Europe.</p>
 
       <div class="about-block" id="council">
-        <h3 class="sub-title">Council members <span class="tag-sample">Sample</span></h3>
+        <h3 class="sub-title">Council members</h3>
         <div class="council">
-          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">President</p><p class="nat">Country</p></div>
-          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Vice-President</p><p class="nat">Country</p></div>
-          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Secretary</p><p class="nat">Country</p></div>
-          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Member</p><p class="nat">Country</p></div>
-          <div class="member"><div class="avatar" aria-hidden="true">NS</div><strong>Name Surname</strong><p class="role">Member</p><p class="nat">Country</p></div>
+          <div class="member is-chair"><div class="avatar" aria-hidden="true">NE</div><strong>Nuno Eça</strong><p class="role">Chairperson</p><p class="nat"><img src="assets/flags/POR.png" alt="" width="24" height="16">Portugal</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">LJ</div><strong>Linda Johnston</strong><p class="role">Council Member</p><p class="nat"><img src="assets/flags/IRL.png" alt="" width="24" height="16">Ireland</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">CH</div><strong>Colin Hart</strong><p class="role">Council Member</p><p class="nat"><img src="assets/flags/GBR.png" alt="" width="24" height="16">Great Britain</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">SD</div><strong>Stefano Duranti</strong><p class="role">Council Member</p><p class="nat"><img src="assets/flags/MON.png" alt="" width="24" height="16">Monaco</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">TD</div><strong>Theodosis Dimopoulos</strong><p class="role">Council Member</p><p class="nat"><img src="assets/flags/GRE.png" alt="" width="24" height="16">Greece</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">AF</div><strong>Aleksei Filippov</strong><p class="role">Council Member</p><p class="nat">IWWF Representative</p></div>
+          <div class="member"><div class="avatar" aria-hidden="true">WF</div><strong>Wanley Fendrich</strong><p class="role">Athlete Representative</p><p class="nat"><img src="assets/flags/GER.png" alt="" width="24" height="16">Germany</p></div>
         </div>
+        <p class="source-note">7 members · photos to be added</p>
       </div>
 
       <div class="about-block" id="history">
