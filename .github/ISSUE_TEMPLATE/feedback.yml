@@ -1,0 +1,35 @@
+name: Website feedback
+description: Comment on the website draft (one topic per comment)
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Where on the page is it?
+      options:
+        - Header / logos / menu
+        - Hero (top banner)
+        - Start here
+        - Upcoming competitions
+        - Results & ranking
+        - Latest results
+        - Latest news
+        - About (council members, history, documents, rules)
+        - Sponsors
+        - Footer
+        - Whole website / general
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: What is wrong or missing, and what do you suggest instead? You can drag screenshots into this box.
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Your name and federation (optional)

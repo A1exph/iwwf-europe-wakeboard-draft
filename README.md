@@ -4,6 +4,8 @@ Draft of the IWWF Europe Wakeboard Council website (Wakeboard Europe), shared fo
 Sample content is marked **Sample**. The page is hidden from search engines (noindex).
 
 ## How to give feedback
+See the **[review guide](REVIEW_GUIDE.md)**: what is on the website and how to leave a comment.
+
 - Open **Issues → New issue**, describe the section and the change you want. Screenshots are welcome.
 - Or edit a file directly on GitHub (pencil icon) and propose the change; it will be reviewed before publishing.
 
