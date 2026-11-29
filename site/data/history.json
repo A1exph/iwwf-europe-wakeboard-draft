@@ -1,0 +1,268 @@
+{
+ "source": "https://ems.iwwf.sport/Calendar",
+ "filters": {
+  "discipline": "Wakeboard Boat",
+  "confederation": "Europe",
+  "homologation": "5 STAR",
+  "type": "Confederation Championships",
+  "start_date": "10/11/2021"
+ },
+ "updated": "2026-11-29T12:59:03+00:00",
+ "events": [
+  {
+   "year": 2022,
+   "dates": "8-13 Aug 2022",
+   "start": "2022-08-07",
+   "name": "IWWF Europe and Africa Wakeboard Boat Championships",
+   "code": "22EURO06",
+   "site": "Sport- und Erholungsanlage Fühlinger See",
+   "country": "GER",
+   "country_name": "Germany",
+   "ems_url": "https://ems.iwwf.sport/Competitions/Details?Id=e5513830-bd85-4ab9-8250-cb956e1a55b6",
+   "men": [
+    {
+     "place": 1,
+     "name": "Massimiliano PIFFARETTI",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018113"
+    },
+    {
+     "place": 2,
+     "name": "Guy FIRER",
+     "fed": "ISR",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ISR092001172"
+    },
+    {
+     "place": 3,
+     "name": "Maxime ROUX",
+     "fed": "FRA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/FRA252016525"
+    }
+   ],
+   "women": [
+    {
+     "place": 1,
+     "name": "Chiara VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018122"
+    },
+    {
+     "place": 2,
+     "name": "Alice VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018123"
+    },
+    {
+     "place": 3,
+     "name": "Varvara DOLININA",
+     "fed": "UKR",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/UKR982023715"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "dates": "30 Oct - 4 Nov 2023",
+   "start": "2023-10-29",
+   "name": "IWWF E&A Wakeboard Boat Championships powered by Malibu",
+   "code": "23EURO14",
+   "site": "Lago Poma",
+   "country": "ITA",
+   "country_name": "Italy",
+   "ems_url": "https://ems.iwwf.sport/Competitions/Details?Id=de009a12-8223-4a87-a672-ac92a3a1269d",
+   "men": [
+    {
+     "place": 1,
+     "name": "Massimiliano PIFFARETTI",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018113"
+    },
+    {
+     "place": 2,
+     "name": "Stefano James COMOLLO",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018095"
+    },
+    {
+     "place": 3,
+     "name": "Maxime CADOUX",
+     "fed": "FRA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/FRA982023712"
+    }
+   ],
+   "women": [
+    {
+     "place": 1,
+     "name": "Alice VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018123"
+    },
+    {
+     "place": 2,
+     "name": "Aikaterini ANDREOPOULOU",
+     "fed": "GRE",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/GRE982018504"
+    },
+    {
+     "place": 3,
+     "name": "Luna CASSART",
+     "fed": "BEL",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/BEL982009945"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "dates": "26-31 Aug 2024",
+   "start": "2024-08-25",
+   "name": "IWWF E&A Wakeboard Boat Championships 2024, Powered by Malibu",
+   "code": "24EURO10",
+   "site": "Club Nautique de Toutainville",
+   "country": "FRA",
+   "country_name": "France",
+   "ems_url": "https://ems.iwwf.sport/Competitions/Details?Id=129ba810-b814-487b-bf82-2581ae29504f",
+   "men": [
+    {
+     "place": 1,
+     "name": "Maxime ROUX",
+     "fed": "FRA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/FRA252016525"
+    },
+    {
+     "place": 2,
+     "name": "Jamie HUSER",
+     "fed": "SUI",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/SUI982014677"
+    },
+    {
+     "place": 3,
+     "name": "Stefano James COMOLLO",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018095"
+    }
+   ],
+   "women": [
+    {
+     "place": 1,
+     "name": "Sanne MEIJER",
+     "fed": "NED",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/NED982019934"
+    },
+    {
+     "place": 2,
+     "name": "Alice VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018123"
+    },
+    {
+     "place": 3,
+     "name": "Chiara VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018122"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "dates": "15-18 Oct 2025",
+   "start": "2025-10-14",
+   "name": "IWWF E&A Wakeboard Boat Championships 2025, powered by Malibu",
+   "code": "25EURO15",
+   "site": "delta del ebro",
+   "country": "ESP",
+   "country_name": "Spain",
+   "ems_url": "https://ems.iwwf.sport/Competitions/Details?Id=3686485d-0430-4e40-94c4-143d161856ec",
+   "men": [
+    {
+     "place": 1,
+     "name": "Stefano James COMOLLO",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018095"
+    },
+    {
+     "place": 2,
+     "name": "Federico DAL LAGO",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018098"
+    },
+    {
+     "place": 3,
+     "name": "Filippo CHIARELLI",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018093"
+    }
+   ],
+   "women": [
+    {
+     "place": 1,
+     "name": "Alice VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018123"
+    },
+    {
+     "place": 2,
+     "name": "Giulia CASTELLI",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018092"
+    },
+    {
+     "place": 3,
+     "name": "Chiara VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018122"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "dates": "15-18 Jul 2026",
+   "start": "2026-07-14",
+   "name": "IWWF E&A Wakeboard Boat Championships 2026, powered by Malibu",
+   "code": "26EURO08",
+   "site": "Polifitos lake, Wakeboard",
+   "country": "GRE",
+   "country_name": "Greece",
+   "ems_url": "https://ems.iwwf.sport/Competitions/Details?Id=b706b6ce-fb27-4e15-8aa0-a8b67aa95f3a",
+   "men": [
+    {
+     "place": 1,
+     "name": "Filippo CHIARELLI",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018093"
+    },
+    {
+     "place": 2,
+     "name": "Wanley FENDRICH",
+     "fed": "GER",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/GER982016353"
+    },
+    {
+     "place": 3,
+     "name": "Maxime CADOUX",
+     "fed": "FRA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/FRA982023712"
+    }
+   ],
+   "women": [
+    {
+     "place": 1,
+     "name": "Chiara VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018122"
+    },
+    {
+     "place": 2,
+     "name": "Alice VIRAG",
+     "fed": "ITA",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/ITA982018123"
+    },
+    {
+     "place": 3,
+     "name": "Sanne MEIJER",
+     "fed": "NED",
+     "profile": "https://ems.iwwf.sport/Athletes/Profile/NED982019934"
+    }
+   ]
+  }
+ ]
+}

@@ -37,14 +37,19 @@ jobs:
         continue-on-error: true
         run: python tools/update_ranking.py site
 
+      - name: Update championship history from IWWF EMS
+        id: history
+        continue-on-error: true
+        run: python tools/update_history.py site
+
       - name: Save updated ranking to the repository
-        if: steps.ranking.outcome == 'success'
+        if: steps.ranking.outcome == 'success' || steps.history.outcome == 'success'
         run: |
           git config user.name "ranking-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/index.html site/data/ranking.json
+          git add site/index.html site/data/
           if ! git diff --cached --quiet; then
-            git commit -m "Daily ranking update from IWWF EMS"
+            git commit -m "Daily update from IWWF EMS (ranking, history)"
             git pull --rebase origin main || { git rebase --abort; echo "::warning::Could not merge with newer commits; ranking is published but not saved to the repository."; exit 0; }
             git push || echo "::warning::Ranking is published but could not be saved to the repository."
           fi
@@ -56,8 +61,8 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
-      - name: Report ranking update failure
-        if: steps.ranking.outcome == 'failure'
+      - name: Report update failure
+        if: steps.ranking.outcome == 'failure' || steps.history.outcome == 'failure'
         run: |
-          echo "::error::Ranking update from IWWF EMS failed; the site shows the previous ranking."
+          echo "::error::Update from IWWF EMS failed (ranking: ${{ steps.ranking.outcome }}, history: ${{ steps.history.outcome }}); the site shows the previous data."
           exit 1

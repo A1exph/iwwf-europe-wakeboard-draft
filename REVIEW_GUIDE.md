@@ -2,7 +2,7 @@
 
 **Website draft:** https://a1exph.github.io/iwwf-europe-wakeboard-draft/
 
-This is a working draft (version 4) of the new website of the **IWWF Europe Wakeboard Council**.
+This is a working draft (version 5) of the new website of the **IWWF Europe Wakeboard Council**.
 Online and on social media we appear as **Wakeboard Europe**. The website covers boat wakeboard only.
 
 Please look through the page and tell us what to change: wording, structure, missing information, design, errors.
@@ -20,7 +20,7 @@ The draft is one long home page. The menu at the top jumps to each section.
 | Results & ranking | **European ranking, Open Men and Open Ladies.** It comes from IWWF EMS, Confederation Europe only, and updates automatically every day. Top 10 is shown; *Show all* opens the full list. Names link to the rider's EMS profile. | **Real, live data** |
 | Latest results | Recent events with results. | **Sample** |
 | Latest news | News cards. | **Sample** |
-| About | Council members, history of events, documents. Under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members and history are **sample**; rules link is real |
+| About | Council members, **history of European Championships since 2022** (dates, venue, podiums Open Men and Open Women, link to full results; updates automatically from IWWF EMS), documents. Under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members are **sample**; history and rules are **real** |
 | Sponsors | Malibu Boats as main partner, partner logos grid. | **Sample** |
 | Footer | Contacts, links, *Follow Wakeboard Europe* (social media). | Social links still to be added |
 
@@ -48,6 +48,6 @@ If you prefer not to use GitHub, reply to the email that brought you this link. 
 ## What happens next
 - Comments are collected and answered on GitHub.
 - Agreed changes go into the next version of the draft. The link stays the same.
-- The ranking is refreshed every day. Everything else changes only with a new version.
+- The ranking and the championship history are refreshed every day. Everything else changes only with a new version.
 
 Thank you for your help!

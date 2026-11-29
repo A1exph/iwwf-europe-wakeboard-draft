@@ -204,6 +204,20 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
 .timeline .ev{font-weight:700;margin:.35rem 0 .15rem;font-size:.95rem}
 .timeline .ven{font-size:.85rem;color:var(--ink-muted)}
 .timeline a{font-size:.85rem;font-weight:700;text-decoration:none}
+.timeline-ems{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.timeline-ems .ev{font-size:.88rem;line-height:1.35}
+.timeline-ems .ven{margin-bottom:.75rem}
+.pod{margin:0 0 .75rem}
+.pod-t{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:.25rem}
+.pod ol{list-style:none;padding:0;margin:0}
+.pod li{font-size:.85rem;line-height:1.5;padding:0}
+.pod li::before{display:none}
+.pod .pl{display:inline-block;width:1.1rem;font-weight:700;font-style:italic;color:var(--we-blue)}
+.pod li:first-child .pl{color:var(--we-red)}
+.timeline .pod a{font-weight:400;color:var(--ink);font-size:.85rem}
+.timeline .pod a:hover{color:var(--we-blue);text-decoration:underline}
+.pod .fd{font-size:.72rem;font-weight:700;color:var(--ink-muted)}
+.pod-none{font-size:.85rem;color:var(--ink-muted);margin-bottom:.75rem}
 .docs{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .doc{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;padding:1rem 1.25rem;border-top:1px solid var(--line);scroll-margin-top:96px}
 .doc:first-child{border-top:0}
@@ -307,7 +321,7 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
 </head>
 <body>
 
-<div class="draft-bar" role="note"><strong>Draft v4 for Council review</strong> · New: live European ranking (Open Men, Open Ladies) from IWWF EMS, updated daily · Names, events and partners elsewhere are sample content · <a class="draft-feedback" href="https://github.com/A1exph/iwwf-europe-wakeboard-draft/issues/new" target="_blank" rel="noopener">Leave feedback</a></div>
+<div class="draft-bar" role="note"><strong>Draft v5 for Council review</strong> · New: History of European Championships with podiums from IWWF EMS · Names, events and partners elsewhere are sample content · <a class="draft-feedback" href="https://github.com/A1exph/iwwf-europe-wakeboard-draft/issues/new" target="_blank" rel="noopener">Leave feedback</a></div>
 
 <header class="site-header">
   <div class="wrap brand-inner">
@@ -458,7 +472,7 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
         <a class="section-link" href="#">Rider search →</a>
       </div>
       <!-- EMS-RANKING:START -->
-<p class="rank-updated">IWWF Wakeboard Boat ranking list, November 2026 · Confederation Europe · updated daily from <a href="https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8" rel="noopener" target="_blank">IWWF EMS</a> · last update 29 Nov 2026, 12:25 UTC</p>
+<p class="rank-updated">IWWF Wakeboard Boat ranking list, November 2026 · Confederation Europe · updated daily from <a href="https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8" rel="noopener" target="_blank">IWWF EMS</a> · last update 29 Nov 2026, 12:58 UTC</p>
 <div class="rank-grid rank-grid-2">
 <div class="panel">
 <h3>Open Men <small>European ranking · Top 10</small></h3>
@@ -758,14 +772,17 @@ table.rank td a:hover{color:var(--we-blue);text-decoration:underline}
       </div>
 
       <div class="about-block" id="history">
-        <h3 class="sub-title">History of events <span class="tag-sample">Sample</span></h3>
-        <ol class="timeline">
-          <li><div class="yr">2022</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
-          <li><div class="yr">2023</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
-          <li><div class="yr">2024</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
-          <li><div class="yr">2025</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
-          <li><div class="yr">2026</div><p class="ev">E&amp;A Boat Wakeboard Championships</p><p class="ven">Venue, Country</p><a href="#">Results →</a></li>
-        </ol>
+        <h3 class="sub-title">History of events</h3>
+        <!-- EMS-HISTORY:START -->
+<p class="rank-updated">European Championships (IWWF 5 STAR, Confederation Europe) since 2021 · podiums Open Men and Open Women · from <a href="https://ems.iwwf.sport/Calendar" target="_blank" rel="noopener">IWWF EMS Calendar &amp; Results</a> · updated 29 Nov 2026</p>
+<ol class="timeline timeline-ems">
+<li><div class="yr">2022</div><p class="ev">IWWF Europe and Africa Wakeboard Boat Championships</p><p class="ven">8-13 Aug 2022 · Sport- und Erholungsanlage Fühlinger See, Germany</p><div class="pod"><p class="pod-t">Open Men</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018113" target="_blank" rel="noopener">Massimiliano PIFFARETTI</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ISR092001172" target="_blank" rel="noopener">Guy FIRER</a> <span class="fd">ISR</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/FRA252016525" target="_blank" rel="noopener">Maxime ROUX</a> <span class="fd">FRA</span></li></ol></div><div class="pod"><p class="pod-t">Open Women</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018122" target="_blank" rel="noopener">Chiara VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018123" target="_blank" rel="noopener">Alice VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/UKR982023715" target="_blank" rel="noopener">Varvara DOLININA</a> <span class="fd">UKR</span></li></ol></div><a href="https://ems.iwwf.sport/Competitions/Details?Id=e5513830-bd85-4ab9-8250-cb956e1a55b6" target="_blank" rel="noopener">Full results on EMS →</a></li>
+<li><div class="yr">2023</div><p class="ev">IWWF E&amp;A Wakeboard Boat Championships powered by Malibu</p><p class="ven">30 Oct - 4 Nov 2023 · Lago Poma, Italy</p><div class="pod"><p class="pod-t">Open Men</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018113" target="_blank" rel="noopener">Massimiliano PIFFARETTI</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018095" target="_blank" rel="noopener">Stefano James COMOLLO</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/FRA982023712" target="_blank" rel="noopener">Maxime CADOUX</a> <span class="fd">FRA</span></li></ol></div><div class="pod"><p class="pod-t">Open Women</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018123" target="_blank" rel="noopener">Alice VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/GRE982018504" target="_blank" rel="noopener">Aikaterini ANDREOPOULOU</a> <span class="fd">GRE</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/BEL982009945" target="_blank" rel="noopener">Luna CASSART</a> <span class="fd">BEL</span></li></ol></div><a href="https://ems.iwwf.sport/Competitions/Details?Id=de009a12-8223-4a87-a672-ac92a3a1269d" target="_blank" rel="noopener">Full results on EMS →</a></li>
+<li><div class="yr">2024</div><p class="ev">IWWF E&amp;A Wakeboard Boat Championships 2024, Powered by Malibu</p><p class="ven">26-31 Aug 2024 · Club Nautique de Toutainville, France</p><div class="pod"><p class="pod-t">Open Men</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/FRA252016525" target="_blank" rel="noopener">Maxime ROUX</a> <span class="fd">FRA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/SUI982014677" target="_blank" rel="noopener">Jamie HUSER</a> <span class="fd">SUI</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018095" target="_blank" rel="noopener">Stefano James COMOLLO</a> <span class="fd">ITA</span></li></ol></div><div class="pod"><p class="pod-t">Open Women</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/NED982019934" target="_blank" rel="noopener">Sanne MEIJER</a> <span class="fd">NED</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018123" target="_blank" rel="noopener">Alice VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018122" target="_blank" rel="noopener">Chiara VIRAG</a> <span class="fd">ITA</span></li></ol></div><a href="https://ems.iwwf.sport/Competitions/Details?Id=129ba810-b814-487b-bf82-2581ae29504f" target="_blank" rel="noopener">Full results on EMS →</a></li>
+<li><div class="yr">2025</div><p class="ev">IWWF E&amp;A Wakeboard Boat Championships 2025, powered by Malibu</p><p class="ven">15-18 Oct 2025 · delta del ebro, Spain</p><div class="pod"><p class="pod-t">Open Men</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018095" target="_blank" rel="noopener">Stefano James COMOLLO</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018098" target="_blank" rel="noopener">Federico DAL LAGO</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018093" target="_blank" rel="noopener">Filippo CHIARELLI</a> <span class="fd">ITA</span></li></ol></div><div class="pod"><p class="pod-t">Open Women</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018123" target="_blank" rel="noopener">Alice VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018092" target="_blank" rel="noopener">Giulia CASTELLI</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018122" target="_blank" rel="noopener">Chiara VIRAG</a> <span class="fd">ITA</span></li></ol></div><a href="https://ems.iwwf.sport/Competitions/Details?Id=3686485d-0430-4e40-94c4-143d161856ec" target="_blank" rel="noopener">Full results on EMS →</a></li>
+<li><div class="yr">2026</div><p class="ev">IWWF E&amp;A Wakeboard Boat Championships 2026, powered by Malibu</p><p class="ven">15-18 Jul 2026 · Polifitos lake, Wakeboard, Greece</p><div class="pod"><p class="pod-t">Open Men</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018093" target="_blank" rel="noopener">Filippo CHIARELLI</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/GER982016353" target="_blank" rel="noopener">Wanley FENDRICH</a> <span class="fd">GER</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/FRA982023712" target="_blank" rel="noopener">Maxime CADOUX</a> <span class="fd">FRA</span></li></ol></div><div class="pod"><p class="pod-t">Open Women</p><ol><li><span class="pl">1</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018122" target="_blank" rel="noopener">Chiara VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">2</span><a href="https://ems.iwwf.sport/Athletes/Profile/ITA982018123" target="_blank" rel="noopener">Alice VIRAG</a> <span class="fd">ITA</span></li><li><span class="pl">3</span><a href="https://ems.iwwf.sport/Athletes/Profile/NED982019934" target="_blank" rel="noopener">Sanne MEIJER</a> <span class="fd">NED</span></li></ol></div><a href="https://ems.iwwf.sport/Competitions/Details?Id=b706b6ce-fb27-4e15-8aa0-a8b67aa95f3a" target="_blank" rel="noopener">Full results on EMS →</a></li>
+</ol>
+<!-- EMS-HISTORY:END -->
       </div>
 
       <div class="about-block" id="documents">
