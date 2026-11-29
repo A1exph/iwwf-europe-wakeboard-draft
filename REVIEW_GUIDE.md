@@ -20,7 +20,7 @@ The draft is one long home page. The menu at the top jumps to each section.
 | Results & ranking | **European ranking, Open Men and Open Ladies.** It comes from IWWF EMS, Confederation Europe only, and updates automatically every day. Top 10 is shown; *Show all* opens the full list. Names link to the rider's EMS profile. | **Real, live data** |
 | Latest results | Recent events with results. | **Sample** |
 | Latest news | News cards. | **Sample** |
-| About | Council members, **history of European Championships since 2022** (dates, venue, podiums Open Men and Open Women, link to full results; updates automatically from IWWF EMS), documents. Under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members are **sample**; history and rules are **real** |
+| About | Council members, **history of European Championships 2022–2026** (year, championship, country with flag; click a card to open the results on IWWF EMS; updates automatically) and a *guess where the next championship will be* card, documents. Under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members are **sample**; history and rules are **real** |
 | Sponsors | Malibu Boats as main partner, partner logos grid. | **Sample** |
 | Footer | Contacts, links, *Follow Wakeboard Europe* (social media). | Social links still to be added |
 

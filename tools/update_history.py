@@ -133,28 +133,44 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
-def podium_html(label, rows):
-    if not rows:
-        return '<p class="pod-none">%s: results on EMS</p>' % esc(label)
-    items = "".join('<li><span class="pl">%d</span><a href="%s" target="_blank" rel="noopener">%s</a> <span class="fd">%s</span></li>'
-                    % (r["place"], esc(r["profile"] or "#"), esc(r["name"]), esc(r["fed"])) for r in rows)
-    return '<div class="pod"><p class="pod-t">%s</p><ol>%s</ol></div>' % (esc(label), items)
+SHOW_LAST = 5  # championships shown on the home page (newest last), plus the "guess" card for the next year
+
+
+def save_flags(vdir, codes):
+    """Flags are copied from EMS into assets/flags/ so the page does not depend on EMS."""
+    d = os.path.join(vdir, "assets", "flags")
+    os.makedirs(d, exist_ok=True)
+    o = opener()
+    for c in codes:
+        p = os.path.join(d, c + ".png")
+        if not os.path.exists(p):
+            png = o.open("%s/Content/Images/Flags/%s.png" % (BASE, c), timeout=60).read()
+            if not png.startswith(b"\x89PNG"):
+                raise RuntimeError("flag %s is not a PNG" % c)
+            open(p, "wb").write(png)
 
 
 def block_html(data):
+    events = data["events"][-SHOW_LAST:]
     lis = []
-    for e in data["events"]:
+    for e in events:
         lis.append(
-            '<li><div class="yr">%d</div><p class="ev">%s</p><p class="ven">%s · %s, %s</p>%s%s'
-            '<a href="%s" target="_blank" rel="noopener">Full results on EMS →</a></li>'
-            % (e["year"], esc(e["name"]), esc(e["dates"]), esc(e["site"]), esc(e["country_name"]),
-               podium_html("Open Men", e["men"]), podium_html("Open Women", e["women"]), esc(e["ems_url"])))
-    updated = datetime.fromisoformat(data["updated"]).strftime("%d %b %Y")
-    note = ('<p class="rank-updated">European Championships (IWWF 5 STAR, Confederation Europe) since 2021 · podiums Open Men and Open Women · '
-            'from <a href="%s/Calendar" target="_blank" rel="noopener">IWWF EMS Calendar &amp; Results</a> · updated %s</p>'
-            % (BASE, esc(updated)))
-    return ("<!-- EMS-HISTORY:START -->\n%s\n<ol class=\"timeline timeline-ems\">\n%s\n</ol>\n<!-- EMS-HISTORY:END -->"
-            % (note, "\n".join(lis)))
+            '<li><a class="champ" href="%s" target="_blank" rel="noopener" aria-label="%d %s, %s: results on IWWF EMS">'
+            '<span class="yr">%d</span><span class="ev">%s</span>'
+            '<span class="ctry"><img src="assets/flags/%s.png" alt="" width="30" height="20">%s</span>'
+            '<span class="go">Results →</span></a></li>'
+            % (esc(e["ems_url"]), e["year"], esc(e["name"]), esc(e["country_name"]),
+               e["year"], esc(e["name"]), esc(e["country"]), esc(e["country_name"])))
+    nxt = events[-1]["year"] + 1
+    lis.append(
+        '<li class="is-next"><a class="champ champ-q" href="#social">'
+        '<span class="yr">%d</span><span class="q" aria-hidden="true">?</span>'
+        '<span class="ev">Guess where the next European Championships will be!</span>'
+        '<span class="go">Follow Wakeboard Europe for the announcement →</span></a></li>' % nxt)
+    return ("<!-- EMS-HISTORY:START -->\n<ol class=\"timeline champs\">\n%s\n</ol>\n"
+            "<p class=\"source-note\">European Championships, IWWF 5 STAR, Confederation Europe · results from "
+            "<a href=\"%s/Calendar\" target=\"_blank\" rel=\"noopener\">IWWF EMS Calendar &amp; Results</a></p>\n"
+            "<!-- EMS-HISTORY:END -->" % ("\n".join(lis), BASE))
 
 
 def main():
@@ -167,6 +183,7 @@ def main():
     os.makedirs(os.path.join(vdir, "data"), exist_ok=True)
     with open(os.path.join(vdir, "data", "history.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    save_flags(vdir, sorted({e["country"] for e in data["events"][-SHOW_LAST:]}))
     block = block_html(data)
     for name in ("index.html", "published.html"):
         p = os.path.join(vdir, name)
