@@ -24,9 +24,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -43,10 +43,14 @@ jobs:
           git config user.name "ranking-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/index.html site/data/ranking.json
-          git diff --cached --quiet || (git commit -m "Daily ranking update from IWWF EMS" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily ranking update from IWWF EMS"
+            git pull --rebase origin main || { git rebase --abort; echo "::warning::Could not merge with newer commits; ranking is published but not saved to the repository."; exit 0; }
+            git push || echo "::warning::Ranking is published but could not be saved to the repository."
+          fi
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
       - id: deploy
