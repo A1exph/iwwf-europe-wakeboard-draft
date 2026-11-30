@@ -2,7 +2,7 @@
 
 **Website draft:** https://a1exph.github.io/iwwf-europe-wakeboard-draft/
 
-This is a working draft (version 5) of the new website of the **IWWF Europe Wakeboard Council**.
+This is a working draft (version 6) of the new website of the **IWWF Europe Wakeboard Council**.
 Online and on social media we appear as **Wakeboard Europe**. The website covers boat wakeboard only.
 
 Please look through the page and tell us what to change: wording, structure, missing information, design, errors.
@@ -20,7 +20,7 @@ The draft is one long home page. The menu at the top jumps to each section.
 | Results & ranking | **European ranking, Open Men and Open Ladies.** It comes from IWWF EMS, Confederation Europe only, and updates automatically every day. Top 10 is shown; *Show all* opens the full list. Names link to the rider's EMS profile. | **Real, live data** |
 | Latest results | Recent events with results. | **Sample** |
 | Latest news | News cards. | **Sample** |
-| About | Council members, **history of European Championships 2022–2026** (year, championship, country with flag; click a card to open the results on IWWF EMS; updates automatically) and a *guess where the next championship will be* card, documents. Under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members are **sample**; history and rules are **real** |
+| About | **Council members**: the 7 members of the IWWF Europe Wakeboard Council with their roles. **History of European Championships 2022–2026**: year, championship, country with flag; click a card to open the results on IWWF EMS; updates automatically. A *guess where the next championship will be* card. **Documents**: under *Rules* is the official IWWF Wakeboard Boat Rules 2026. | Members, history and rules are **real**; other documents are **sample** |
 | Sponsors | Malibu Boats as main partner, partner logos grid. | **Sample** |
 | Footer | Contacts, links, *Follow Wakeboard Europe* (social media). | Social links still to be added |
 
