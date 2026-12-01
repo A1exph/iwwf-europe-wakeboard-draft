@@ -1,12 +1,12 @@
 {
  "source": "https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8",
  "confederation": "Europe",
- "updated": "2026-11-30T16:23:52+00:00",
+ "updated": "2026-12-01T23:19:50+00:00",
  "categories": {
   "open-men": {
    "label": "Open Men",
    "season": "2026",
-   "month": "November",
+   "month": "December",
    "athletes": [
     {
      "eu_rank": 1,
@@ -15,7 +15,7 @@
      "fed": "GER",
      "yob": 2004,
      "points": 1795,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6b54d16a-eb33-42f5-b081-b65b5c05bd00&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6b54d16a-eb33-42f5-b081-b65b5c05bd00&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 2,
@@ -24,7 +24,7 @@
      "fed": "ITA",
      "yob": 2003,
      "points": 1664,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1b882ad8-f830-4e4a-9b5a-6e27d5a4454d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1b882ad8-f830-4e4a-9b5a-6e27d5a4454d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 3,
@@ -33,7 +33,7 @@
      "fed": "GER",
      "yob": 1999,
      "points": 1620,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=79af30ab-e09f-4f9a-b163-81a02920ac45&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=79af30ab-e09f-4f9a-b163-81a02920ac45&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 4,
@@ -42,7 +42,7 @@
      "fed": "FRA",
      "yob": 1999,
      "points": 1592,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ed9fa6ad-d860-46f6-a532-ea153df599c2&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ed9fa6ad-d860-46f6-a532-ea153df599c2&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 5,
@@ -51,7 +51,7 @@
      "fed": "ITA",
      "yob": 2006,
      "points": 1364,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2d07a25-9c04-45f8-be73-7679da2498b4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2d07a25-9c04-45f8-be73-7679da2498b4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 6,
@@ -60,7 +60,7 @@
      "fed": "ITA",
      "yob": 2006,
      "points": 1188,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=490c60df-3d96-4430-a0da-575365514a01&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=490c60df-3d96-4430-a0da-575365514a01&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 7,
@@ -69,7 +69,7 @@
      "fed": "SUI",
      "yob": 2001,
      "points": 1092,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fc74b71b-ccae-437b-9527-127567edb9b0&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fc74b71b-ccae-437b-9527-127567edb9b0&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 8,
@@ -78,7 +78,7 @@
      "fed": "GBR",
      "yob": 2004,
      "points": 1016,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=10b1646b-de33-4d8c-a7c6-8d8e5f692f5e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=10b1646b-de33-4d8c-a7c6-8d8e5f692f5e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 9,
@@ -87,7 +87,7 @@
      "fed": "AUT",
      "yob": 1995,
      "points": 952,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=08c2a950-020a-4ed4-a908-ee49cb5ec31e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=08c2a950-020a-4ed4-a908-ee49cb5ec31e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 10,
@@ -96,7 +96,7 @@
      "fed": "ITA",
      "yob": 1995,
      "points": 845,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d97f105d-5c1c-4196-8e62-21a9fb44e244&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d97f105d-5c1c-4196-8e62-21a9fb44e244&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 11,
@@ -105,7 +105,7 @@
      "fed": "ITA",
      "yob": 2000,
      "points": 820,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c25bbd6-7351-42a9-af91-3454262163c3&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c25bbd6-7351-42a9-af91-3454262163c3&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 12,
@@ -114,7 +114,7 @@
      "fed": "SUI",
      "yob": 2005,
      "points": 808,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddcd0478-90cd-47f8-a137-c660565d8965&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddcd0478-90cd-47f8-a137-c660565d8965&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 13,
@@ -123,7 +123,7 @@
      "fed": "GER",
      "yob": 1998,
      "points": 749,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8619f7b3-9875-4d46-bfed-07a0429b6f9f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8619f7b3-9875-4d46-bfed-07a0429b6f9f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 14,
@@ -132,7 +132,7 @@
      "fed": "GRE",
      "yob": 2005,
      "points": 724,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b675063-917b-46f4-a79e-4bc08f668e40&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b675063-917b-46f4-a79e-4bc08f668e40&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 15,
@@ -141,7 +141,7 @@
      "fed": "GBR",
      "yob": 2006,
      "points": 674,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=685babbc-396d-4a2c-9a08-609da6a7610e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=685babbc-396d-4a2c-9a08-609da6a7610e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 16,
@@ -150,7 +150,7 @@
      "fed": "FRA",
      "yob": 2007,
      "points": 671,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16f2245c-2615-4300-97d1-4e045948bb18&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16f2245c-2615-4300-97d1-4e045948bb18&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 17,
@@ -159,7 +159,7 @@
      "fed": "GBR",
      "yob": 2001,
      "points": 636,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=032ddabe-8ae5-49fb-9728-f7f232603344&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=032ddabe-8ae5-49fb-9728-f7f232603344&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 18,
@@ -168,7 +168,7 @@
      "fed": "ESP",
      "yob": 1997,
      "points": 608,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d916f367-5a40-4450-ba14-43e7316bb50e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d916f367-5a40-4450-ba14-43e7316bb50e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 19,
@@ -177,7 +177,7 @@
      "fed": "SUI",
      "yob": 2004,
      "points": 592,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe79bf93-2268-467f-8892-ce16cfef1ec1&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe79bf93-2268-467f-8892-ce16cfef1ec1&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 20,
@@ -186,7 +186,7 @@
      "fed": "AUT",
      "yob": 2007,
      "points": 588,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e246f1fb-4105-474c-8f33-5ee1c31a3990&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e246f1fb-4105-474c-8f33-5ee1c31a3990&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 21,
@@ -195,7 +195,7 @@
      "fed": "AUT",
      "yob": 1998,
      "points": 580,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4aff8aa8-e671-4124-8e2a-e2725c81e825&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4aff8aa8-e671-4124-8e2a-e2725c81e825&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 22,
@@ -204,7 +204,7 @@
      "fed": "SUI",
      "yob": 2005,
      "points": 576,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa314a8-ae77-4a31-aa02-27f25fdeee5a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa314a8-ae77-4a31-aa02-27f25fdeee5a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 23,
@@ -213,7 +213,7 @@
      "fed": "AUT",
      "yob": 2007,
      "points": 561,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=27333cc0-61c9-4362-8b35-7f9e329d75ac&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=27333cc0-61c9-4362-8b35-7f9e329d75ac&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 24,
@@ -222,7 +222,7 @@
      "fed": "FRA",
      "yob": 1998,
      "points": 554,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fcc038c1-c39a-471c-85d2-eed0db16cc5c&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fcc038c1-c39a-471c-85d2-eed0db16cc5c&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 25,
@@ -231,7 +231,7 @@
      "fed": "ESP",
      "yob": 1999,
      "points": 542,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=da17c13c-55fb-4e12-90ca-7c94344b2c0a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=da17c13c-55fb-4e12-90ca-7c94344b2c0a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 26,
@@ -240,7 +240,7 @@
      "fed": "GBR",
      "yob": 1999,
      "points": 540,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=38e7671c-c2f7-4d6f-8fff-f6e37f390f6d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=38e7671c-c2f7-4d6f-8fff-f6e37f390f6d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 27,
@@ -249,7 +249,7 @@
      "fed": "GBR",
      "yob": 1998,
      "points": 534,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=71bc7874-9db8-41d5-97a4-b95e2f544732&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=71bc7874-9db8-41d5-97a4-b95e2f544732&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 28,
@@ -258,7 +258,7 @@
      "fed": "GBR",
      "yob": 2002,
      "points": 523,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=171bc4cd-05b8-457f-a274-8e356fdf092e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=171bc4cd-05b8-457f-a274-8e356fdf092e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 29,
@@ -267,7 +267,7 @@
      "fed": "ESP",
      "yob": 2007,
      "points": 508,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad142a68-10bb-4217-9260-57e5065afd91&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad142a68-10bb-4217-9260-57e5065afd91&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 30,
@@ -276,7 +276,7 @@
      "fed": "AUT",
      "yob": 2007,
      "points": 507,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=63760405-4a1d-43ef-9908-dac484ec71b7&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=63760405-4a1d-43ef-9908-dac484ec71b7&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 31,
@@ -285,7 +285,7 @@
      "fed": "FRA",
      "yob": 2005,
      "points": 488,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86205532-408a-443c-b408-62e46a93f247&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86205532-408a-443c-b408-62e46a93f247&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 32,
@@ -294,7 +294,7 @@
      "fed": "SUI",
      "yob": 2007,
      "points": 453,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc63f361-9dec-46b4-849d-b8beba6a9251&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc63f361-9dec-46b4-849d-b8beba6a9251&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 33,
@@ -303,7 +303,7 @@
      "fed": "SUI",
      "yob": 2002,
      "points": 450,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=460cf32d-8f2c-4a36-87cd-c06d1d054b67&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=460cf32d-8f2c-4a36-87cd-c06d1d054b67&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 34,
@@ -312,7 +312,7 @@
      "fed": "GRE",
      "yob": 2004,
      "points": 449,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=91688efa-cfc3-4ef7-8acc-66e3164a9c73&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=91688efa-cfc3-4ef7-8acc-66e3164a9c73&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 35,
@@ -321,7 +321,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 438,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=774f9d2d-ccf6-4202-be0a-3374245bafff&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=774f9d2d-ccf6-4202-be0a-3374245bafff&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 36,
@@ -330,7 +330,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 406,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b55f8891-5b49-4b7b-9bf1-1e47377d89af&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b55f8891-5b49-4b7b-9bf1-1e47377d89af&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 37,
@@ -339,7 +339,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 388,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d0526ed-1aae-4116-9082-d7b524e8d850&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d0526ed-1aae-4116-9082-d7b524e8d850&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 38,
@@ -348,493 +348,493 @@
      "fed": "GBR",
      "yob": 2005,
      "points": 362,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=33d8f7e5-68bb-433d-abc4-a98592d86f79&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=33d8f7e5-68bb-433d-abc4-a98592d86f79&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 39,
-     "world_rank": 86,
+     "world_rank": 87,
      "name": "Haller Joaquim",
      "fed": "SUI",
      "yob": 1999,
      "points": 341,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86854836-e03d-46aa-8455-b4c45e8721a4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=86854836-e03d-46aa-8455-b4c45e8721a4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 40,
-     "world_rank": 87,
+     "world_rank": 88,
      "name": "Ieshchenko-Petrov Mykola",
      "fed": "UKR",
      "yob": 2005,
      "points": 339,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=316f4324-e957-4067-860d-46ed85da905f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=316f4324-e957-4067-860d-46ed85da905f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 41,
-     "world_rank": 89,
+     "world_rank": 91,
      "name": "ROUX Maxime",
      "fed": "FRA",
      "yob": 2004,
      "points": 330,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=62f8a117-93ec-4c55-81e3-cc8992937ee0&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=62f8a117-93ec-4c55-81e3-cc8992937ee0&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 42,
-     "world_rank": 92,
+     "world_rank": 94,
      "name": "Beaton Travis",
      "fed": "GBR",
      "yob": 2001,
      "points": 301,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9306bbcb-b675-444f-b4a7-039eab351a52&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9306bbcb-b675-444f-b4a7-039eab351a52&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 43,
-     "world_rank": 94,
+     "world_rank": 96,
      "name": "Mayerhofer Hubertus",
      "fed": "AUT",
      "yob": 2002,
      "points": 294,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5ed42c3c-6c65-4289-83cb-eb0bb595a156&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5ed42c3c-6c65-4289-83cb-eb0bb595a156&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 44,
-     "world_rank": 96,
+     "world_rank": 98,
      "name": "Elliott Jody",
      "fed": "GBR",
      "yob": 2000,
      "points": 277,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc9923da-0991-4af2-bb78-910e96c37805&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dc9923da-0991-4af2-bb78-910e96c37805&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 45,
-     "world_rank": 101,
+     "world_rank": 104,
      "name": "TSAFOS IOANNIS - ALEXANDROS",
      "fed": "GRE",
      "yob": 2006,
      "points": 264,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68020056-59a0-4814-a484-335a7280f9b7&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68020056-59a0-4814-a484-335a7280f9b7&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 46,
-     "world_rank": 102,
+     "world_rank": 105,
      "name": "ESTEBAN GALLEGO ADRIAN",
      "fed": "ESP",
      "yob": 2001,
      "points": 260,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c84385c6-0756-4047-ba42-259ec9a9e0c5&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c84385c6-0756-4047-ba42-259ec9a9e0c5&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 47,
-     "world_rank": 104,
+     "world_rank": 107,
      "name": "ARTILES BARBER AYTHAMY",
      "fed": "ESP",
      "yob": 2005,
      "points": 253,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c66c037e-9524-4edc-a40c-b52efbe6fb01&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c66c037e-9524-4edc-a40c-b52efbe6fb01&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 48,
-     "world_rank": 105,
+     "world_rank": 108,
      "name": "UZEL TANGUY",
      "fed": "ESP",
      "yob": 1998,
      "points": 252,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88fd5781-2a37-4d83-94e3-48b163e0ee75&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88fd5781-2a37-4d83-94e3-48b163e0ee75&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 49,
-     "world_rank": 107,
+     "world_rank": 110,
      "name": "BAUZA BARBERA MATEU",
      "fed": "ESP",
      "yob": 1990,
      "points": 248,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=562a31e3-f25e-45f8-80be-8a04d1a08523&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=562a31e3-f25e-45f8-80be-8a04d1a08523&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 50,
-     "world_rank": 111,
+     "world_rank": 114,
      "name": "FREESE MORITZ",
      "fed": "ESP",
      "yob": 2006,
      "points": 226,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=92088a35-592c-42b6-9baa-52f17515fe77&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=92088a35-592c-42b6-9baa-52f17515fe77&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 51,
-     "world_rank": 113,
+     "world_rank": 116,
      "name": "Fore Jerome",
      "fed": "SUI",
      "yob": 2003,
      "points": 225,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a04499d4-0c27-48e1-962e-cbaf08546451&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a04499d4-0c27-48e1-962e-cbaf08546451&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 52,
-     "world_rank": 115,
+     "world_rank": 117,
      "name": "Asendorf Lukas",
      "fed": "GER",
      "yob": 1997,
      "points": 220,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c22568c1-c8b0-415f-bdbd-854681fa0972&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c22568c1-c8b0-415f-bdbd-854681fa0972&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 53,
-     "world_rank": 117,
+     "world_rank": 119,
      "name": "Dürrschmidt Martin",
      "fed": "AUT",
      "yob": 2006,
      "points": 219,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe77b289-703b-4d40-aad7-40abe8145e43&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fe77b289-703b-4d40-aad7-40abe8145e43&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 54,
-     "world_rank": 119,
+     "world_rank": 121,
      "name": "Nebiolo Vietti Pietro",
      "fed": "ITA",
      "yob": 1989,
      "points": 210,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fbce6e7e-9c64-4d46-9059-5dab4ae3f82f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fbce6e7e-9c64-4d46-9059-5dab4ae3f82f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 55,
-     "world_rank": 125,
+     "world_rank": 127,
      "name": "Wise Mitch",
      "fed": "GBR",
      "yob": 2000,
      "points": 192,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4426e5ed-22ac-4963-8b14-841a66184308&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4426e5ed-22ac-4963-8b14-841a66184308&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 56,
-     "world_rank": 126,
+     "world_rank": 128,
      "name": "LEVERT Hugo",
      "fed": "FRA",
      "yob": 1999,
      "points": 192,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=136747f0-ffca-42b4-bceb-c6a1808a51b4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=136747f0-ffca-42b4-bceb-c6a1808a51b4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 57,
-     "world_rank": 127,
+     "world_rank": 129,
      "name": "Pistiolas Christoforos",
      "fed": "GRE",
      "yob": 2007,
      "points": 192,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e9a805e7-4fdf-4c3f-8d6f-9cda1762aa81&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e9a805e7-4fdf-4c3f-8d6f-9cda1762aa81&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 58,
-     "world_rank": 128,
+     "world_rank": 130,
      "name": "PANTIGNY Lilyan",
      "fed": "FRA",
      "yob": 1995,
      "points": 190,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2a0dfa75-b08c-4ac6-a1e2-62fd377e3393&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2a0dfa75-b08c-4ac6-a1e2-62fd377e3393&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 59,
-     "world_rank": 133,
+     "world_rank": 135,
      "name": "Morreale Giovanni Marco",
      "fed": "ITA",
      "yob": 1992,
      "points": 180,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bb5f89c-8f3d-450f-a1cf-889fcc8a3e80&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bb5f89c-8f3d-450f-a1cf-889fcc8a3e80&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 60,
-     "world_rank": 140,
+     "world_rank": 141,
      "name": "Debontridder Mathys",
      "fed": "BEL",
      "yob": 2006,
      "points": 168,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9eb231b6-e660-4dae-81dd-56d80ad9b521&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9eb231b6-e660-4dae-81dd-56d80ad9b521&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 61,
-     "world_rank": 141,
+     "world_rank": 142,
      "name": "LEBEAU Vincent",
      "fed": "FRA",
      "yob": 2003,
      "points": 168,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88eb4140-478a-414a-adee-71c2fb7cb8aa&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=88eb4140-478a-414a-adee-71c2fb7cb8aa&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 62,
-     "world_rank": 143,
+     "world_rank": 144,
      "name": "BRONNER Damien",
      "fed": "FRA",
      "yob": 2007,
      "points": 164,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=be16525f-47c1-4dbd-bdaf-4b9164065255&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=be16525f-47c1-4dbd-bdaf-4b9164065255&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 63,
-     "world_rank": 147,
+     "world_rank": 148,
      "name": "ALEKSANDER Noa",
      "fed": "FRA",
      "yob": 2012,
      "points": 160,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e577dd70-ee80-4c61-bc0e-895df96a99a8&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e577dd70-ee80-4c61-bc0e-895df96a99a8&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 64,
-     "world_rank": 149,
+     "world_rank": 150,
      "name": "Tsigkos Anastasios",
      "fed": "GRE",
      "yob": 1998,
      "points": 156,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f47859f5-e000-4e16-ab9a-9b30c911e952&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f47859f5-e000-4e16-ab9a-9b30c911e952&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 65,
-     "world_rank": 151,
+     "world_rank": 152,
      "name": "MARTIN Romain",
      "fed": "FRA",
      "yob": 1999,
      "points": 156,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d86b7b31-d7d1-4c7f-b770-11f0bf3b45a3&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d86b7b31-d7d1-4c7f-b770-11f0bf3b45a3&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 66,
-     "world_rank": 159,
+     "world_rank": 160,
      "name": "Donze Vincent",
      "fed": "SUI",
      "yob": 2000,
      "points": 142,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a6ed64e5-fcd1-4f92-a2f5-7d675ec74201&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a6ed64e5-fcd1-4f92-a2f5-7d675ec74201&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 67,
-     "world_rank": 160,
+     "world_rank": 161,
      "name": "Rotini Tommaso",
      "fed": "ITA",
      "yob": 1991,
      "points": 140,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=51d05777-919b-47f3-85ea-c060f30eb754&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=51d05777-919b-47f3-85ea-c060f30eb754&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 68,
-     "world_rank": 161,
+     "world_rank": 162,
      "name": "De Heer Patrick",
      "fed": "NED",
      "yob": 1968,
      "points": 140,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c7dc7cd-831d-4147-b37a-393e739583ff&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c7dc7cd-831d-4147-b37a-393e739583ff&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 69,
-     "world_rank": 163,
+     "world_rank": 164,
      "name": "Angenault Dorado Sergio",
      "fed": "ESP",
      "yob": 2001,
      "points": 138,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=24081025-9a61-4dbc-a504-6d9dff842db1&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=24081025-9a61-4dbc-a504-6d9dff842db1&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 70,
-     "world_rank": 170,
+     "world_rank": 171,
      "name": "Blundell Edd",
      "fed": "GBR",
      "yob": 1995,
      "points": 132,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4bff0f9d-94ba-4c75-a51c-08995a00847f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4bff0f9d-94ba-4c75-a51c-08995a00847f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 71,
-     "world_rank": 173,
+     "world_rank": 174,
      "name": "BERCHTOLD Vivien",
      "fed": "FRA",
      "yob": 2000,
      "points": 130,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=97ffa970-2a97-4dc7-95dc-e2c4ca416afb&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=97ffa970-2a97-4dc7-95dc-e2c4ca416afb&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 72,
-     "world_rank": 177,
+     "world_rank": 178,
      "name": "CHAUVET Esteban",
      "fed": "FRA",
      "yob": 2001,
      "points": 126,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5e503401-0f7c-413c-9c8f-769f9baec951&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5e503401-0f7c-413c-9c8f-769f9baec951&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 73,
-     "world_rank": 180,
+     "world_rank": 181,
      "name": "Lammens Arthur",
      "fed": "BEL",
      "yob": 1994,
      "points": 120,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b4c06bf1-ce87-4856-b103-f19fe52cb30c&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b4c06bf1-ce87-4856-b103-f19fe52cb30c&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 74,
-     "world_rank": 181,
+     "world_rank": 182,
      "name": "Brown Louie",
      "fed": "GBR",
      "yob": 2007,
      "points": 120,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7367677-2900-4c08-ad92-d8fd7d2381c6&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7367677-2900-4c08-ad92-d8fd7d2381c6&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 75,
-     "world_rank": 186,
+     "world_rank": 187,
      "name": "Digard Etienne",
      "fed": "GBR",
      "yob": 1978,
      "points": 118,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f80724a9-72e8-4295-9335-bd55b79f10e4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f80724a9-72e8-4295-9335-bd55b79f10e4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 76,
-     "world_rank": 189,
+     "world_rank": 190,
      "name": "JACOB Célestin",
      "fed": "FRA",
      "yob": 2004,
      "points": 114,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=67b7d77a-bdb1-4b8f-b5cc-6cd95eb9c818&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=67b7d77a-bdb1-4b8f-b5cc-6cd95eb9c818&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 77,
-     "world_rank": 193,
+     "world_rank": 194,
      "name": "CASTALAN Guillaume",
      "fed": "FRA",
      "yob": 1999,
      "points": 110,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4fbabe96-9f07-4d26-a8b7-6bca0a466d7b&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4fbabe96-9f07-4d26-a8b7-6bca0a466d7b&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 78,
-     "world_rank": 194,
+     "world_rank": 195,
      "name": "Barbieri Eric",
      "fed": "ITA",
      "yob": 1997,
      "points": 110,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a4776bf2-3aec-4b28-acfd-9aab0ecba3ee&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a4776bf2-3aec-4b28-acfd-9aab0ecba3ee&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 79,
-     "world_rank": 195,
+     "world_rank": 196,
      "name": "Nemeth Sascha",
      "fed": "SUI",
      "yob": 2002,
      "points": 110,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dbff848d-0766-4149-9755-f64a066de0af&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=dbff848d-0766-4149-9755-f64a066de0af&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 80,
-     "world_rank": 196,
+     "world_rank": 197,
      "name": "Reibenschuh Tim",
      "fed": "SUI",
      "yob": 2000,
      "points": 108,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4520acde-13dd-4fa4-80dd-eca847d70947&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4520acde-13dd-4fa4-80dd-eca847d70947&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 81,
-     "world_rank": 197,
+     "world_rank": 198,
      "name": "Hofer David",
      "fed": "AUT",
      "yob": 1994,
      "points": 108,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d83fd0cc-07b1-4015-bdf3-4ba200317195&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d83fd0cc-07b1-4015-bdf3-4ba200317195&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 82,
-     "world_rank": 202,
+     "world_rank": 203,
      "name": "Fox Ryan",
      "fed": "GBR",
      "yob": 2007,
      "points": 104,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a44520dc-6e83-4aed-91a0-e75cb191837f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a44520dc-6e83-4aed-91a0-e75cb191837f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 83,
-     "world_rank": 204,
+     "world_rank": 205,
      "name": "Brienza Samuele",
      "fed": "ITA",
      "yob": 1997,
      "points": 100,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0cacea69-b000-4bda-84eb-7bcae1a7baeb&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0cacea69-b000-4bda-84eb-7bcae1a7baeb&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 84,
-     "world_rank": 206,
+     "world_rank": 207,
      "name": "CEBALLOS PARADEDA ULISES",
      "fed": "ESP",
      "yob": 2001,
      "points": 97,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8bee3599-f5b6-4769-a74f-138b2de7bf7d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8bee3599-f5b6-4769-a74f-138b2de7bf7d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 85,
-     "world_rank": 207,
+     "world_rank": 208,
      "name": "Maddens Viktor",
      "fed": "BEL",
      "yob": 1997,
      "points": 96,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cb8590a4-5371-42ef-ae90-c16f14d695c6&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cb8590a4-5371-42ef-ae90-c16f14d695c6&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 86,
-     "world_rank": 218,
+     "world_rank": 219,
      "name": "Stone Westley",
      "fed": "GBR",
      "yob": 1976,
      "points": 80,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cc823903-61c2-42c3-b1fb-acc3e98e3133&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cc823903-61c2-42c3-b1fb-acc3e98e3133&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 87,
-     "world_rank": 222,
+     "world_rank": 223,
      "name": "Michalopoulos Konstantinos",
      "fed": "GRE",
      "yob": 2002,
      "points": 80,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bfc04c3-94cd-4aa4-a7d3-44c3f8955a73&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9bfc04c3-94cd-4aa4-a7d3-44c3f8955a73&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 88,
-     "world_rank": 223,
+     "world_rank": 224,
      "name": "Gauthier Leonet",
      "fed": "BEL",
      "yob": 1999,
      "points": 78,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=eef78022-b4ad-491c-ac18-18f7ac0b1d3a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=eef78022-b4ad-491c-ac18-18f7ac0b1d3a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 89,
-     "world_rank": 235,
+     "world_rank": 236,
      "name": "Paolucci Alex",
      "fed": "ITA",
      "yob": 2009,
      "points": 70,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ac7c812d-3153-4d9c-8a8a-3bb8d7ab0b37&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ac7c812d-3153-4d9c-8a8a-3bb8d7ab0b37&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 90,
-     "world_rank": 237,
+     "world_rank": 238,
      "name": "TORRES FERNANDEZ JAIME",
      "fed": "ESP",
      "yob": 1973,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e73a4b43-6942-4d84-8231-ee7ac974f0ff&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e73a4b43-6942-4d84-8231-ee7ac974f0ff&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 91,
-     "world_rank": 238,
+     "world_rank": 239,
      "name": "Aldehoff Dennis",
      "fed": "GER",
      "yob": 1992,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0ad2835e-7266-461f-9a3e-264b9cf41ee8&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0ad2835e-7266-461f-9a3e-264b9cf41ee8&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 92,
-     "world_rank": 239,
+     "world_rank": 240,
      "name": "Lammens Henri",
      "fed": "BEL",
      "yob": 2000,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ebbe3b1d-e073-43ca-a125-0f7f0bcc0f35&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ebbe3b1d-e073-43ca-a125-0f7f0bcc0f35&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 93,
@@ -843,7 +843,7 @@
      "fed": "GRE",
      "yob": 2002,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c8544e07-0bc2-4bf1-a749-62b3e90a990a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c8544e07-0bc2-4bf1-a749-62b3e90a990a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 94,
@@ -852,7 +852,7 @@
      "fed": "GBR",
      "yob": 1997,
      "points": 65,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9585d64d-8e48-465d-b171-4ea1f3e87544&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9585d64d-8e48-465d-b171-4ea1f3e87544&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 95,
@@ -861,7 +861,7 @@
      "fed": "BEL",
      "yob": 2007,
      "points": 64,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=294b1133-1d51-4a89-97a5-3327c9e72896&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=294b1133-1d51-4a89-97a5-3327c9e72896&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 96,
@@ -870,7 +870,7 @@
      "fed": "GBR",
      "yob": 2000,
      "points": 60,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7d3054f9-a9f3-4e7a-86b5-7533ab748563&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7d3054f9-a9f3-4e7a-86b5-7533ab748563&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 97,
@@ -879,7 +879,7 @@
      "fed": "POL",
      "yob": 2001,
      "points": 60,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e66c2b6e-935b-4e2a-bd53-73bffe0e4224&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e66c2b6e-935b-4e2a-bd53-73bffe0e4224&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 98,
@@ -888,7 +888,7 @@
      "fed": "SUI",
      "yob": 2006,
      "points": 60,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=21424504-e04f-48a0-8a90-ac0e9c0f4477&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=21424504-e04f-48a0-8a90-ac0e9c0f4477&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 99,
@@ -897,7 +897,7 @@
      "fed": "ITA",
      "yob": 2004,
      "points": 60,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d7a4357-c9d1-4790-96eb-14643b633c1e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1d7a4357-c9d1-4790-96eb-14643b633c1e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 100,
@@ -906,7 +906,7 @@
      "fed": "UKR",
      "yob": 1987,
      "points": 60,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a2575cf2-4eae-46a7-b4dd-81f2af932ea4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a2575cf2-4eae-46a7-b4dd-81f2af932ea4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 101,
@@ -915,7 +915,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 57,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=580db1d9-820f-47eb-ae6c-3da8d97c2f43&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=580db1d9-820f-47eb-ae6c-3da8d97c2f43&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 102,
@@ -924,7 +924,7 @@
      "fed": "GER",
      "yob": 2006,
      "points": 54,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=deac84c7-3580-418a-9f89-77fdf2a70be3&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=deac84c7-3580-418a-9f89-77fdf2a70be3&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 103,
@@ -933,7 +933,7 @@
      "fed": "SUI",
      "yob": 2006,
      "points": 54,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=14841640-647b-4095-ad51-87876ea2696f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=14841640-647b-4095-ad51-87876ea2696f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 104,
@@ -942,7 +942,7 @@
      "fed": "GER",
      "yob": 2007,
      "points": 52,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=abd3349f-45d4-4cc6-83ab-9415b99aa5bb&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=abd3349f-45d4-4cc6-83ab-9415b99aa5bb&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 105,
@@ -951,7 +951,7 @@
      "fed": "BEL",
      "yob": 2007,
      "points": 52,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e6d5865b-5032-4aec-9ba3-e37df8ba5311&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e6d5865b-5032-4aec-9ba3-e37df8ba5311&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 106,
@@ -960,7 +960,7 @@
      "fed": "ESP",
      "yob": 1986,
      "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28358133-4a22-4fcf-ad4c-2de0b794ab9e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28358133-4a22-4fcf-ad4c-2de0b794ab9e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 107,
@@ -969,7 +969,7 @@
      "fed": "AUT",
      "yob": 2006,
      "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b106b74a-5e94-4c76-a81c-502b11bc2023&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b106b74a-5e94-4c76-a81c-502b11bc2023&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 108,
@@ -978,7 +978,7 @@
      "fed": "UKR",
      "yob": 1984,
      "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d08b11e-de31-4d89-97a9-aa5951a3d8c6&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d08b11e-de31-4d89-97a9-aa5951a3d8c6&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 109,
@@ -987,7 +987,7 @@
      "fed": "FRA",
      "yob": 1984,
      "points": 42,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=53a86a6b-6af9-4753-b3b9-5ce695252d0d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=53a86a6b-6af9-4753-b3b9-5ce695252d0d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 110,
@@ -996,7 +996,7 @@
      "fed": "GBR",
      "yob": 1978,
      "points": 40,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c1a9cb9e-0f1d-4c98-a54f-f46fe8227e5d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c1a9cb9e-0f1d-4c98-a54f-f46fe8227e5d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 111,
@@ -1005,7 +1005,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 39,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6d2f3708-b35b-4f99-9961-81bb09492efd&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=6d2f3708-b35b-4f99-9961-81bb09492efd&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 112,
@@ -1014,7 +1014,7 @@
      "fed": "FRA",
      "yob": 1964,
      "points": 39,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f8cf5a56-f45f-4842-9e6f-854b676f4b27&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f8cf5a56-f45f-4842-9e6f-854b676f4b27&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 113,
@@ -1023,7 +1023,7 @@
      "fed": "UKR",
      "yob": 1991,
      "points": 39,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28472bf8-485b-4acf-93d4-33d41cfcb520&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=28472bf8-485b-4acf-93d4-33d41cfcb520&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 114,
@@ -1032,7 +1032,7 @@
      "fed": "FRA",
      "yob": 1999,
      "points": 36,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=54540fd2-891b-4ba6-8e93-0a486d8cc443&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=54540fd2-891b-4ba6-8e93-0a486d8cc443&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 115,
@@ -1041,7 +1041,7 @@
      "fed": "GBR",
      "yob": 1976,
      "points": 34,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad676882-0a7d-41c6-b972-259d8b9129f6&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ad676882-0a7d-41c6-b972-259d8b9129f6&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 116,
@@ -1050,7 +1050,7 @@
      "fed": "IRL",
      "yob": 2005,
      "points": 34,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68dffa51-778e-46a6-ad7b-e30d13539861&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=68dffa51-778e-46a6-ad7b-e30d13539861&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 117,
@@ -1059,7 +1059,7 @@
      "fed": "GBR",
      "yob": 1992,
      "points": 33,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80ef6e23-854b-4337-8122-e1b5ad394b18&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80ef6e23-854b-4337-8122-e1b5ad394b18&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 118,
@@ -1068,7 +1068,7 @@
      "fed": "IWF",
      "yob": 1987,
      "points": 33,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7dab856e-1f5f-4ef2-8a23-74ccea22a0a0&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7dab856e-1f5f-4ef2-8a23-74ccea22a0a0&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 119,
@@ -1077,7 +1077,7 @@
      "fed": "AUT",
      "yob": 1994,
      "points": 33,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b2c5999e-0f58-4fcc-9edd-5f78d49812fe&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b2c5999e-0f58-4fcc-9edd-5f78d49812fe&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 120,
@@ -1086,7 +1086,7 @@
      "fed": "FRA",
      "yob": 2004,
      "points": 33,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a3d7e3ee-0c45-4825-8c5b-64a34ea95f70&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a3d7e3ee-0c45-4825-8c5b-64a34ea95f70&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 121,
@@ -1095,7 +1095,7 @@
      "fed": "FRA",
      "yob": 1991,
      "points": 33,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a078e337-3032-4a54-96dc-02f55e63ee73&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a078e337-3032-4a54-96dc-02f55e63ee73&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 122,
@@ -1104,7 +1104,7 @@
      "fed": "FRA",
      "yob": 2001,
      "points": 30,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d3e1e1f-e26a-4269-913d-d209f495ed22&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0d3e1e1f-e26a-4269-913d-d209f495ed22&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 123,
@@ -1113,7 +1113,7 @@
      "fed": "SUI",
      "yob": 2003,
      "points": 30,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=828633a6-f959-469e-ac20-3cf46a1d3ee4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=828633a6-f959-469e-ac20-3cf46a1d3ee4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 124,
@@ -1122,7 +1122,7 @@
      "fed": "FRA",
      "yob": 2003,
      "points": 30,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c912e707-9563-4486-8040-cb72a16d368a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c912e707-9563-4486-8040-cb72a16d368a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 125,
@@ -1131,7 +1131,7 @@
      "fed": "GBR",
      "yob": 1979,
      "points": 28,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04a018c-d686-4378-b063-5ef1b1e800f8&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04a018c-d686-4378-b063-5ef1b1e800f8&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 126,
@@ -1140,7 +1140,7 @@
      "fed": "FIN",
      "yob": 2008,
      "points": 27,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=36288bf5-4237-4840-a9a3-5b5011a65595&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=36288bf5-4237-4840-a9a3-5b5011a65595&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 127,
@@ -1149,7 +1149,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 27,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=00b4d429-b8eb-4d08-9fc0-58acadc8c77d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=00b4d429-b8eb-4d08-9fc0-58acadc8c77d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 128,
@@ -1158,7 +1158,7 @@
      "fed": "FRA",
      "yob": 1997,
      "points": 27,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2775188-8cf8-4d0a-bbb8-5416527de981&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d2775188-8cf8-4d0a-bbb8-5416527de981&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 129,
@@ -1167,7 +1167,7 @@
      "fed": "GBR",
      "yob": 1973,
      "points": 26,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=69d365af-4041-4c40-ac39-11a084f054ba&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=69d365af-4041-4c40-ac39-11a084f054ba&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 130,
@@ -1176,7 +1176,7 @@
      "fed": "NED",
      "yob": 1999,
      "points": 24,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a8e95caf-08df-41ff-b820-bb2815eb1a83&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a8e95caf-08df-41ff-b820-bb2815eb1a83&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 131,
@@ -1185,7 +1185,7 @@
      "fed": "GBR",
      "yob": 1976,
      "points": 22,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7b243a8-658a-4a6a-9a00-7d98290733a9&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b7b243a8-658a-4a6a-9a00-7d98290733a9&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 132,
@@ -1194,7 +1194,7 @@
      "fed": "ITA",
      "yob": 1993,
      "points": 18,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f9410b87-7103-49fc-bc5c-76dd5aaa9c13&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=f9410b87-7103-49fc-bc5c-76dd5aaa9c13&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 133,
@@ -1203,7 +1203,7 @@
      "fed": "AUT",
      "yob": 1989,
      "points": 18,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=56185023-f424-42f3-bee8-3ff39f0a643e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=56185023-f424-42f3-bee8-3ff39f0a643e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 134,
@@ -1212,7 +1212,7 @@
      "fed": "GBR",
      "yob": 1987,
      "points": 18,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=07b1e7c1-a335-4b1f-b92d-329cc0c87ecf&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=07b1e7c1-a335-4b1f-b92d-329cc0c87ecf&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 135,
@@ -1221,34 +1221,34 @@
      "fed": "GRE",
      "yob": 1989,
      "points": 10,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3ff6cd43-0d16-42c4-9157-69fc048fd5f4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3ff6cd43-0d16-42c4-9157-69fc048fd5f4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 136,
-     "world_rank": 402,
-     "name": "Kontos Stavros",
-     "fed": "GRE",
-     "yob": 1981,
-     "points": 7,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1593057c-252f-4a30-9e44-dc19dbaf7c52&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
-    },
-    {
-     "eu_rank": 137,
-     "world_rank": 402,
-     "name": "Baltzoglou Loukas",
-     "fed": "GRE",
-     "yob": 1991,
-     "points": 7,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ae96646d-e250-4b6b-961d-760d2ae05cca&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
-    },
-    {
-     "eu_rank": 138,
      "world_rank": 402,
      "name": "Kagelaris Nikolaos",
      "fed": "GRE",
      "yob": 1984,
      "points": 7,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=94ec8826-01a2-4e50-8d7d-3a281a04fdbe&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=94ec8826-01a2-4e50-8d7d-3a281a04fdbe&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
+    },
+    {
+     "eu_rank": 137,
+     "world_rank": 402,
+     "name": "Kontos Stavros",
+     "fed": "GRE",
+     "yob": 1981,
+     "points": 7,
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1593057c-252f-4a30-9e44-dc19dbaf7c52&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
+    },
+    {
+     "eu_rank": 138,
+     "world_rank": 402,
+     "name": "Baltzoglou Loukas",
+     "fed": "GRE",
+     "yob": 1991,
+     "points": 7,
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ae96646d-e250-4b6b-961d-760d2ae05cca&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 139,
@@ -1257,7 +1257,7 @@
      "fed": "ITA",
      "yob": 1987,
      "points": 4,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=933af393-01af-4d79-b3d1-3e1950e7a3fd&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=933af393-01af-4d79-b3d1-3e1950e7a3fd&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 140,
@@ -1266,7 +1266,7 @@
      "fed": "GRE",
      "yob": 2001,
      "points": 1,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1602eed1-9580-4190-9e02-cc3490b7aec9&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1602eed1-9580-4190-9e02-cc3490b7aec9&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 141,
@@ -1275,7 +1275,7 @@
      "fed": "GRE",
      "yob": 1988,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=99613d94-1dd1-4c60-a8cd-8ba1a9d8f3c9&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=99613d94-1dd1-4c60-a8cd-8ba1a9d8f3c9&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 142,
@@ -1284,7 +1284,7 @@
      "fed": "GRE",
      "yob": 1975,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a52c2f4-128f-4b2c-b103-fbb3dc3e9970&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a52c2f4-128f-4b2c-b103-fbb3dc3e9970&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 143,
@@ -1293,16 +1293,16 @@
      "fed": "GRE",
      "yob": 1978,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a51fac3-1f30-40af-9b55-cb7f478c4fc5&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1a51fac3-1f30-40af-9b55-cb7f478c4fc5&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 144,
      "world_rank": 509,
-     "name": "Lakoutsis Vasileios",
+     "name": "Christodoulou Christos",
      "fed": "GRE",
-     "yob": 2013,
+     "yob": 2010,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16c9da34-2cc3-45e3-aff1-5a1a975b6414&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ce5781f3-22df-4d16-8b3c-e3c75635ae8a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 145,
@@ -1311,23 +1311,23 @@
      "fed": "GRE",
      "yob": 2007,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3abbad09-53d1-4599-a5bc-b2f74ddbf898&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=3abbad09-53d1-4599-a5bc-b2f74ddbf898&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 146,
      "world_rank": 509,
-     "name": "Christodoulou Christos",
+     "name": "Lakoutsis Vasileios",
      "fed": "GRE",
-     "yob": 2010,
+     "yob": 2013,
      "points": 0,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ce5781f3-22df-4d16-8b3c-e3c75635ae8a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=16c9da34-2cc3-45e3-aff1-5a1a975b6414&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     }
    ]
   },
   "open-ladies": {
    "label": "Open Ladies",
    "season": "2026",
-   "month": "November",
+   "month": "December",
    "athletes": [
     {
      "eu_rank": 1,
@@ -1336,7 +1336,7 @@
      "fed": "ITA",
      "yob": 2000,
      "points": 2370,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=556f6271-f4dd-4c41-9195-7999baaef2ff&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=556f6271-f4dd-4c41-9195-7999baaef2ff&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 2,
@@ -1345,7 +1345,7 @@
      "fed": "ITA",
      "yob": 2000,
      "points": 2052,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8a5ba941-d866-48a2-9f30-35926ff208f8&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8a5ba941-d866-48a2-9f30-35926ff208f8&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 3,
@@ -1354,7 +1354,7 @@
      "fed": "NED",
      "yob": 1997,
      "points": 1794,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=077b5bee-68b4-4400-92b6-67219b8a3162&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=077b5bee-68b4-4400-92b6-67219b8a3162&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 4,
@@ -1363,7 +1363,7 @@
      "fed": "SUI",
      "yob": 2001,
      "points": 1360,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=871662a4-10cb-4bb3-9830-4816706dbd80&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=871662a4-10cb-4bb3-9830-4816706dbd80&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 5,
@@ -1372,7 +1372,7 @@
      "fed": "GRE",
      "yob": 1998,
      "points": 1344,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa35b18-58cf-4629-91f4-02d508b2f32d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7aa35b18-58cf-4629-91f4-02d508b2f32d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 6,
@@ -1381,7 +1381,7 @@
      "fed": "ITA",
      "yob": 2003,
      "points": 1334,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c0327f3-20e2-4446-8b42-3fb1f62865f7&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=9c0327f3-20e2-4446-8b42-3fb1f62865f7&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 7,
@@ -1390,7 +1390,7 @@
      "fed": "GER",
      "yob": 2002,
      "points": 1176,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c1cdea1-255d-4f29-bb03-4eb8671d49be&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0c1cdea1-255d-4f29-bb03-4eb8671d49be&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 8,
@@ -1399,7 +1399,7 @@
      "fed": "ESP",
      "yob": 2007,
      "points": 1156,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a84d009c-972f-41a8-bbc1-064b8610c428&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a84d009c-972f-41a8-bbc1-064b8610c428&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 9,
@@ -1408,7 +1408,7 @@
      "fed": "ITA",
      "yob": 2007,
      "points": 1026,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=691116ff-4d00-491e-b305-d42bf7bfcb83&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=691116ff-4d00-491e-b305-d42bf7bfcb83&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 10,
@@ -1417,7 +1417,7 @@
      "fed": "AUT",
      "yob": 1996,
      "points": 840,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c11bf5e1-2350-4a26-9ad2-894aa7d1f157&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c11bf5e1-2350-4a26-9ad2-894aa7d1f157&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 11,
@@ -1426,7 +1426,7 @@
      "fed": "GBR",
      "yob": 2005,
      "points": 770,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=de9e4816-adb8-4dbd-b279-326d1315afdf&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=de9e4816-adb8-4dbd-b279-326d1315afdf&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 12,
@@ -1435,7 +1435,7 @@
      "fed": "GBR",
      "yob": 1995,
      "points": 768,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=479ce3ae-111e-4be1-84e9-8ece1fd95889&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=479ce3ae-111e-4be1-84e9-8ece1fd95889&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 13,
@@ -1444,7 +1444,7 @@
      "fed": "BEL",
      "yob": 2003,
      "points": 669,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4eea676a-2377-4479-a637-b2bd74b05be2&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4eea676a-2377-4479-a637-b2bd74b05be2&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 14,
@@ -1453,7 +1453,7 @@
      "fed": "FRA",
      "yob": 2005,
      "points": 540,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=680c67d3-5bb2-4f90-bf13-a8b998bc8171&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=680c67d3-5bb2-4f90-bf13-a8b998bc8171&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 15,
@@ -1462,7 +1462,7 @@
      "fed": "AUT",
      "yob": 2004,
      "points": 534,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddedc2ac-f9cd-4b05-9f13-a1cdd7989cde&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=ddedc2ac-f9cd-4b05-9f13-a1cdd7989cde&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 16,
@@ -1471,7 +1471,7 @@
      "fed": "SUI",
      "yob": 1994,
      "points": 474,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=02f46c5c-a9dc-45c8-b1be-72abba5a386d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=02f46c5c-a9dc-45c8-b1be-72abba5a386d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 17,
@@ -1480,7 +1480,7 @@
      "fed": "FRA",
      "yob": 1987,
      "points": 470,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=bd5a8215-c718-4f01-8bf3-b4fd8f5243cc&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=bd5a8215-c718-4f01-8bf3-b4fd8f5243cc&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 18,
@@ -1489,7 +1489,7 @@
      "fed": "ITA",
      "yob": 1991,
      "points": 460,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e94a8576-ee77-4b3d-ac77-fec69e5ae2a4&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e94a8576-ee77-4b3d-ac77-fec69e5ae2a4&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 19,
@@ -1498,7 +1498,7 @@
      "fed": "FRA",
      "yob": 2006,
      "points": 457,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b961ddd4-4629-4964-84af-d5d935db1e43&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b961ddd4-4629-4964-84af-d5d935db1e43&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 20,
@@ -1507,7 +1507,7 @@
      "fed": "FRA",
      "yob": 2005,
      "points": 438,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c49902cd-e5bd-481b-b8f1-1937e0904ed9&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=c49902cd-e5bd-481b-b8f1-1937e0904ed9&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 21,
@@ -1516,7 +1516,7 @@
      "fed": "ITA",
      "yob": 1985,
      "points": 380,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=93696728-72e3-4a37-b1aa-9e6aa5634672&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=93696728-72e3-4a37-b1aa-9e6aa5634672&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 22,
@@ -1525,7 +1525,7 @@
      "fed": "ITA",
      "yob": 1987,
      "points": 310,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cac589d9-9408-4b33-bdc4-2e9952d65453&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cac589d9-9408-4b33-bdc4-2e9952d65453&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 23,
@@ -1534,7 +1534,7 @@
      "fed": "ESP",
      "yob": 1986,
      "points": 288,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=df587c44-ddc5-460d-b837-1ab6ab04818f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=df587c44-ddc5-460d-b837-1ab6ab04818f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 24,
@@ -1543,7 +1543,7 @@
      "fed": "BEL",
      "yob": 2011,
      "points": 272,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2a5fa91-d6b5-4f83-a4bf-b1b6e6063a52&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2a5fa91-d6b5-4f83-a4bf-b1b6e6063a52&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 25,
@@ -1552,7 +1552,7 @@
      "fed": "GER",
      "yob": 2007,
      "points": 260,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0f450317-d954-4c01-a5a2-cd2def83f251&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=0f450317-d954-4c01-a5a2-cd2def83f251&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 26,
@@ -1561,7 +1561,7 @@
      "fed": "SUI",
      "yob": 2003,
      "points": 256,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=73153b27-9a90-45f8-897d-74410549f433&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=73153b27-9a90-45f8-897d-74410549f433&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 27,
@@ -1570,7 +1570,7 @@
      "fed": "GRE",
      "yob": 1990,
      "points": 247,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b10c88b7-e488-4c21-9188-76f2f9d4fb2d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b10c88b7-e488-4c21-9188-76f2f9d4fb2d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 28,
@@ -1579,7 +1579,7 @@
      "fed": "ESP",
      "yob": 2000,
      "points": 234,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04765b7-c703-4446-a050-4592cfe984eb&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=b04765b7-c703-4446-a050-4592cfe984eb&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 29,
@@ -1588,7 +1588,7 @@
      "fed": "GER",
      "yob": 2007,
      "points": 208,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cf027f85-50f2-44c7-8b32-50a7fa545893&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=cf027f85-50f2-44c7-8b32-50a7fa545893&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 30,
@@ -1597,7 +1597,7 @@
      "fed": "ESP",
      "yob": 1978,
      "points": 180,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d9179e3d-d011-4d88-b1d4-3ba45aad4df0&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d9179e3d-d011-4d88-b1d4-3ba45aad4df0&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 31,
@@ -1606,7 +1606,7 @@
      "fed": "FRA",
      "yob": 2003,
      "points": 174,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a64e9480-b8b6-4503-947b-13abc898d9ea&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a64e9480-b8b6-4503-947b-13abc898d9ea&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 32,
@@ -1615,7 +1615,7 @@
      "fed": "AUT",
      "yob": 1984,
      "points": 168,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8069ca77-6fc9-4783-a9cb-68ae466ddb1a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8069ca77-6fc9-4783-a9cb-68ae466ddb1a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 33,
@@ -1624,7 +1624,7 @@
      "fed": "GBR",
      "yob": 1998,
      "points": 132,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e7461abf-f72b-46e3-8bd2-69c47fa51e9e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e7461abf-f72b-46e3-8bd2-69c47fa51e9e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 34,
@@ -1633,7 +1633,7 @@
      "fed": "ESP",
      "yob": 2006,
      "points": 132,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d8bd9919-143a-488c-8311-e2e14fd5024b&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d8bd9919-143a-488c-8311-e2e14fd5024b&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 35,
@@ -1642,7 +1642,7 @@
      "fed": "UKR",
      "yob": 1994,
      "points": 132,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5c44c0eb-a928-475f-b7a2-91cffcea0be5&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5c44c0eb-a928-475f-b7a2-91cffcea0be5&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 36,
@@ -1651,7 +1651,7 @@
      "fed": "AUT",
      "yob": 1998,
      "points": 130,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=72661640-005d-4aca-aa9d-77a95a4a96d3&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=72661640-005d-4aca-aa9d-77a95a4a96d3&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 37,
@@ -1660,7 +1660,7 @@
      "fed": "FRA",
      "yob": 1980,
      "points": 130,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4ce3fff2-2f5f-4147-babd-d8ee369f57b3&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=4ce3fff2-2f5f-4147-babd-d8ee369f57b3&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 38,
@@ -1669,7 +1669,7 @@
      "fed": "AUT",
      "yob": 1991,
      "points": 130,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fff05068-6fe7-4c6b-802d-5970f6a16f84&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fff05068-6fe7-4c6b-802d-5970f6a16f84&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 39,
@@ -1678,7 +1678,7 @@
      "fed": "GBR",
      "yob": 2001,
      "points": 130,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=84eb7d8a-75de-4514-8e86-95b5f6d97686&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=84eb7d8a-75de-4514-8e86-95b5f6d97686&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 40,
@@ -1687,7 +1687,7 @@
      "fed": "GER",
      "yob": 1998,
      "points": 110,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=45e2951c-3982-4e66-b359-fa4917f77b5e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=45e2951c-3982-4e66-b359-fa4917f77b5e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 41,
@@ -1696,7 +1696,7 @@
      "fed": "ESP",
      "yob": 2003,
      "points": 108,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e4ea1e8-2715-4740-9630-1ff1237fc60d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e4ea1e8-2715-4740-9630-1ff1237fc60d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 42,
@@ -1705,7 +1705,7 @@
      "fed": "AUT",
      "yob": 2018,
      "points": 90,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fd1a2af5-ace2-4928-abb1-f3cd9db5b85e&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=fd1a2af5-ace2-4928-abb1-f3cd9db5b85e&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 43,
@@ -1714,7 +1714,7 @@
      "fed": "GER",
      "yob": 1980,
      "points": 84,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=85f14289-0fd5-41e4-99bc-2e9bae155438&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=85f14289-0fd5-41e4-99bc-2e9bae155438&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 44,
@@ -1723,7 +1723,7 @@
      "fed": "AUT",
      "yob": 1998,
      "points": 84,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5a376803-65c2-4d41-a86a-f6c5f7bb8610&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5a376803-65c2-4d41-a86a-f6c5f7bb8610&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 45,
@@ -1732,7 +1732,7 @@
      "fed": "AUT",
      "yob": 1984,
      "points": 78,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8efa942d-6d4c-401d-b1fe-2c0a73c861cb&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=8efa942d-6d4c-401d-b1fe-2c0a73c861cb&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 46,
@@ -1741,7 +1741,7 @@
      "fed": "BEL",
      "yob": 2008,
      "points": 78,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5edef672-4c22-40d3-8cea-6b94f982fce0&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5edef672-4c22-40d3-8cea-6b94f982fce0&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 47,
@@ -1750,7 +1750,7 @@
      "fed": "AUT",
      "yob": 1994,
      "points": 78,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a5ba1053-c796-4a1f-9b98-5de7976de9df&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a5ba1053-c796-4a1f-9b98-5de7976de9df&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 48,
@@ -1759,7 +1759,7 @@
      "fed": "IWF",
      "yob": 2004,
      "points": 72,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d409dd38-bf55-4c0c-9900-4ac4d08c7255&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d409dd38-bf55-4c0c-9900-4ac4d08c7255&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 49,
@@ -1768,7 +1768,7 @@
      "fed": "AUT",
      "yob": 1999,
      "points": 70,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e788fd10-4608-4c9c-adf5-d229fd19cd08&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e788fd10-4608-4c9c-adf5-d229fd19cd08&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 50,
@@ -1777,7 +1777,7 @@
      "fed": "BEL",
      "yob": 2012,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1cc9519e-5e7d-49a5-9753-d5b3cca9adae&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=1cc9519e-5e7d-49a5-9753-d5b3cca9adae&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 51,
@@ -1786,7 +1786,7 @@
      "fed": "GRE",
      "yob": 2010,
      "points": 66,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e1b1111-bb17-484f-99ce-a621bcdecd50&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=7e1b1111-bb17-484f-99ce-a621bcdecd50&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 52,
@@ -1795,25 +1795,25 @@
      "fed": "AUT",
      "yob": 2002,
      "points": 55,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=703d157d-58d3-48fe-bc63-3efb08001642&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=703d157d-58d3-48fe-bc63-3efb08001642&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 53,
-     "world_rank": 160,
-     "name": "Kruze Alise",
-     "fed": "LAT",
-     "yob": 2001,
-     "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a36cb427-9248-4c00-b70a-e75e27e3a87d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
-    },
-    {
-     "eu_rank": 54,
      "world_rank": 160,
      "name": "Deegan Aisling",
      "fed": "IRL",
      "yob": 1998,
      "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b70db86-8f56-4eeb-beea-ce31a8603d5c&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=5b70db86-8f56-4eeb-beea-ce31a8603d5c&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
+    },
+    {
+     "eu_rank": 54,
+     "world_rank": 160,
+     "name": "Kruze Alise",
+     "fed": "LAT",
+     "yob": 2001,
+     "points": 48,
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=a36cb427-9248-4c00-b70a-e75e27e3a87d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 55,
@@ -1822,7 +1822,7 @@
      "fed": "UKR",
      "yob": 2010,
      "points": 48,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d3465226-b713-4a94-a25f-1c493829935b&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d3465226-b713-4a94-a25f-1c493829935b&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 56,
@@ -1831,7 +1831,7 @@
      "fed": "POL",
      "yob": 1985,
      "points": 45,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2d725a8-14ba-4b15-902d-aecd9305961d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=e2d725a8-14ba-4b15-902d-aecd9305961d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 57,
@@ -1840,7 +1840,7 @@
      "fed": "GBR",
      "yob": 2007,
      "points": 44,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2c1da850-3634-4dc5-8b76-7f3e0f03749c&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=2c1da850-3634-4dc5-8b76-7f3e0f03749c&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 58,
@@ -1849,7 +1849,7 @@
      "fed": "GRE",
      "yob": 1979,
      "points": 34,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80a135e6-7d91-444e-b39e-e8fcc1ee356f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=80a135e6-7d91-444e-b39e-e8fcc1ee356f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 59,
@@ -1858,7 +1858,7 @@
      "fed": "UKR",
      "yob": 2007,
      "points": 26,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d7c4a751-d8cd-4380-adfd-f510fcb5ba7a&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=d7c4a751-d8cd-4380-adfd-f510fcb5ba7a&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 60,
@@ -1867,7 +1867,7 @@
      "fed": "GRE",
      "yob": 1986,
      "points": 14,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=148803c7-4fc9-47b6-bd2f-c842bac0922d&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=148803c7-4fc9-47b6-bd2f-c842bac0922d&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 61,
@@ -1876,7 +1876,7 @@
      "fed": "GRE",
      "yob": 2021,
      "points": 6,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=09c972ec-a252-4cc6-86b7-c8fb4c7d1ebe&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=09c972ec-a252-4cc6-86b7-c8fb4c7d1ebe&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     },
     {
      "eu_rank": 62,
@@ -1885,7 +1885,7 @@
      "fed": "GRE",
      "yob": 2010,
      "points": 5,
-     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=95f13acb-1b91-4159-86c7-85f984abfd8f&RLLogId=068cfbe9-af03-41b8-902d-427028bba1f7"
+     "ems_url": "https://ems.iwwf.sport/RankingList/ScoringDetails?Id=95f13acb-1b91-4159-86c7-85f984abfd8f&RLLogId=4bcd3503-863b-47cc-82a6-0634fe878d35"
     }
    ]
   }
