@@ -1,7 +1,7 @@
 {
  "source": "https://ems.iwwf.sport/RankingList/ComputeRankingList?disciplineId=8",
  "confederation": "Europe",
- "updated": "2026-12-21T12:28:09+00:00",
+ "updated": "2026-12-22T12:18:44+00:00",
  "categories": {
   "open-men": {
    "label": "Open Men",
@@ -208,7 +208,7 @@
     },
     {
      "eu_rank": 23,
-     "world_rank": 52,
+     "world_rank": 53,
      "name": "Karpf Moritz",
      "fed": "AUT",
      "yob": 2007,
@@ -217,7 +217,7 @@
     },
     {
      "eu_rank": 24,
-     "world_rank": 54,
+     "world_rank": 55,
      "name": "BENZIDANE Patrick",
      "fed": "FRA",
      "yob": 1998,
@@ -226,7 +226,7 @@
     },
     {
      "eu_rank": 25,
-     "world_rank": 55,
+     "world_rank": 56,
      "name": "CAÑIZARES CERCAS MARIO",
      "fed": "ESP",
      "yob": 1999,
@@ -235,7 +235,7 @@
     },
     {
      "eu_rank": 26,
-     "world_rank": 56,
+     "world_rank": 57,
      "name": "Williams Morgan",
      "fed": "GBR",
      "yob": 1999,
@@ -244,7 +244,7 @@
     },
     {
      "eu_rank": 27,
-     "world_rank": 57,
+     "world_rank": 58,
      "name": "Smith Callum",
      "fed": "GBR",
      "yob": 1998,
@@ -253,7 +253,7 @@
     },
     {
      "eu_rank": 28,
-     "world_rank": 58,
+     "world_rank": 59,
      "name": "Darby Nathan",
      "fed": "GBR",
      "yob": 2002,
@@ -262,7 +262,7 @@
     },
     {
      "eu_rank": 29,
-     "world_rank": 61,
+     "world_rank": 62,
      "name": "Martin Nieto Hugo",
      "fed": "ESP",
      "yob": 2007,
@@ -271,7 +271,7 @@
     },
     {
      "eu_rank": 30,
-     "world_rank": 62,
+     "world_rank": 63,
      "name": "Karpf Felix",
      "fed": "AUT",
      "yob": 2007,
@@ -280,7 +280,7 @@
     },
     {
      "eu_rank": 31,
-     "world_rank": 64,
+     "world_rank": 65,
      "name": "IMBACH Baptiste",
      "fed": "FRA",
      "yob": 2005,
@@ -289,7 +289,7 @@
     },
     {
      "eu_rank": 32,
-     "world_rank": 68,
+     "world_rank": 69,
      "name": "Cianci Benjamin",
      "fed": "SUI",
      "yob": 2007,
@@ -298,7 +298,7 @@
     },
     {
      "eu_rank": 33,
-     "world_rank": 69,
+     "world_rank": 70,
      "name": "Jan Noe",
      "fed": "SUI",
      "yob": 2002,
@@ -307,7 +307,7 @@
     },
     {
      "eu_rank": 34,
-     "world_rank": 70,
+     "world_rank": 71,
      "name": "Chatzisavvas Charalambos",
      "fed": "GRE",
      "yob": 2004,
@@ -316,7 +316,7 @@
     },
     {
      "eu_rank": 35,
-     "world_rank": 71,
+     "world_rank": 72,
      "name": "DUROCHAT Thibaut",
      "fed": "FRA",
      "yob": 2006,
@@ -325,7 +325,7 @@
     },
     {
      "eu_rank": 36,
-     "world_rank": 76,
+     "world_rank": 77,
      "name": "BERVAS Yan",
      "fed": "FRA",
      "yob": 2006,
@@ -352,7 +352,7 @@
     },
     {
      "eu_rank": 39,
-     "world_rank": 86,
+     "world_rank": 87,
      "name": "Haller Joaquim",
      "fed": "SUI",
      "yob": 1999,
@@ -361,7 +361,7 @@
     },
     {
      "eu_rank": 40,
-     "world_rank": 87,
+     "world_rank": 88,
      "name": "Ieshchenko-Petrov Mykola",
      "fed": "UKR",
      "yob": 2005,
@@ -370,7 +370,7 @@
     },
     {
      "eu_rank": 41,
-     "world_rank": 89,
+     "world_rank": 91,
      "name": "ROUX Maxime",
      "fed": "FRA",
      "yob": 2004,
@@ -379,7 +379,7 @@
     },
     {
      "eu_rank": 42,
-     "world_rank": 92,
+     "world_rank": 94,
      "name": "Beaton Travis",
      "fed": "GBR",
      "yob": 2001,
@@ -388,7 +388,7 @@
     },
     {
      "eu_rank": 43,
-     "world_rank": 95,
+     "world_rank": 97,
      "name": "Mayerhofer Hubertus",
      "fed": "AUT",
      "yob": 2002,
@@ -397,7 +397,7 @@
     },
     {
      "eu_rank": 44,
-     "world_rank": 97,
+     "world_rank": 99,
      "name": "Elliott Jody",
      "fed": "GBR",
      "yob": 2000,
@@ -406,7 +406,7 @@
     },
     {
      "eu_rank": 45,
-     "world_rank": 103,
+     "world_rank": 105,
      "name": "TSAFOS IOANNIS - ALEXANDROS",
      "fed": "GRE",
      "yob": 2006,
@@ -415,7 +415,7 @@
     },
     {
      "eu_rank": 46,
-     "world_rank": 104,
+     "world_rank": 106,
      "name": "ESTEBAN GALLEGO ADRIAN",
      "fed": "ESP",
      "yob": 2001,
@@ -424,7 +424,7 @@
     },
     {
      "eu_rank": 47,
-     "world_rank": 106,
+     "world_rank": 108,
      "name": "ARTILES BARBER AYTHAMY",
      "fed": "ESP",
      "yob": 2005,
@@ -433,7 +433,7 @@
     },
     {
      "eu_rank": 48,
-     "world_rank": 107,
+     "world_rank": 109,
      "name": "UZEL TANGUY",
      "fed": "ESP",
      "yob": 1998,
@@ -442,7 +442,7 @@
     },
     {
      "eu_rank": 49,
-     "world_rank": 109,
+     "world_rank": 110,
      "name": "BAUZA BARBERA MATEU",
      "fed": "ESP",
      "yob": 1990,
@@ -451,7 +451,7 @@
     },
     {
      "eu_rank": 50,
-     "world_rank": 113,
+     "world_rank": 114,
      "name": "FREESE MORITZ",
      "fed": "ESP",
      "yob": 2006,
@@ -460,7 +460,7 @@
     },
     {
      "eu_rank": 51,
-     "world_rank": 115,
+     "world_rank": 116,
      "name": "Fore Jerome",
      "fed": "SUI",
      "yob": 2003,
@@ -469,7 +469,7 @@
     },
     {
      "eu_rank": 52,
-     "world_rank": 116,
+     "world_rank": 117,
      "name": "Asendorf Lukas",
      "fed": "GER",
      "yob": 1997,
@@ -478,7 +478,7 @@
     },
     {
      "eu_rank": 53,
-     "world_rank": 118,
+     "world_rank": 119,
      "name": "Dürrschmidt Martin",
      "fed": "AUT",
      "yob": 2006,
@@ -487,7 +487,7 @@
     },
     {
      "eu_rank": 54,
-     "world_rank": 120,
+     "world_rank": 122,
      "name": "Nebiolo Vietti Pietro",
      "fed": "ITA",
      "yob": 1989,
@@ -496,7 +496,7 @@
     },
     {
      "eu_rank": 55,
-     "world_rank": 126,
+     "world_rank": 127,
      "name": "Wise Mitch",
      "fed": "GBR",
      "yob": 2000,
@@ -505,7 +505,7 @@
     },
     {
      "eu_rank": 56,
-     "world_rank": 127,
+     "world_rank": 128,
      "name": "LEVERT Hugo",
      "fed": "FRA",
      "yob": 1999,
@@ -514,7 +514,7 @@
     },
     {
      "eu_rank": 57,
-     "world_rank": 128,
+     "world_rank": 129,
      "name": "Pistiolas Christoforos",
      "fed": "GRE",
      "yob": 2007,
@@ -523,7 +523,7 @@
     },
     {
      "eu_rank": 58,
-     "world_rank": 129,
+     "world_rank": 130,
      "name": "PANTIGNY Lilyan",
      "fed": "FRA",
      "yob": 1995,
@@ -532,7 +532,7 @@
     },
     {
      "eu_rank": 59,
-     "world_rank": 135,
+     "world_rank": 136,
      "name": "Morreale Giovanni Marco",
      "fed": "ITA",
      "yob": 1992,
@@ -541,7 +541,7 @@
     },
     {
      "eu_rank": 60,
-     "world_rank": 141,
+     "world_rank": 142,
      "name": "Debontridder Mathys",
      "fed": "BEL",
      "yob": 2006,
@@ -550,7 +550,7 @@
     },
     {
      "eu_rank": 61,
-     "world_rank": 142,
+     "world_rank": 143,
      "name": "LEBEAU Vincent",
      "fed": "FRA",
      "yob": 2003,
@@ -559,7 +559,7 @@
     },
     {
      "eu_rank": 62,
-     "world_rank": 144,
+     "world_rank": 145,
      "name": "BRONNER Damien",
      "fed": "FRA",
      "yob": 2007,
@@ -631,7 +631,7 @@
     },
     {
      "eu_rank": 70,
-     "world_rank": 171,
+     "world_rank": 172,
      "name": "Blundell Edd",
      "fed": "GBR",
      "yob": 1995,
@@ -640,7 +640,7 @@
     },
     {
      "eu_rank": 71,
-     "world_rank": 174,
+     "world_rank": 175,
      "name": "BERCHTOLD Vivien",
      "fed": "FRA",
      "yob": 2000,
@@ -649,7 +649,7 @@
     },
     {
      "eu_rank": 72,
-     "world_rank": 178,
+     "world_rank": 179,
      "name": "CHAUVET Esteban",
      "fed": "FRA",
      "yob": 2001,
@@ -658,7 +658,7 @@
     },
     {
      "eu_rank": 73,
-     "world_rank": 181,
+     "world_rank": 182,
      "name": "Lammens Arthur",
      "fed": "BEL",
      "yob": 1994,
@@ -667,7 +667,7 @@
     },
     {
      "eu_rank": 74,
-     "world_rank": 182,
+     "world_rank": 183,
      "name": "Brown Louie",
      "fed": "GBR",
      "yob": 2007,
@@ -676,7 +676,7 @@
     },
     {
      "eu_rank": 75,
-     "world_rank": 187,
+     "world_rank": 188,
      "name": "Digard Etienne",
      "fed": "GBR",
      "yob": 1978,
@@ -685,7 +685,7 @@
     },
     {
      "eu_rank": 76,
-     "world_rank": 190,
+     "world_rank": 191,
      "name": "JACOB Célestin",
      "fed": "FRA",
      "yob": 2004,
@@ -694,7 +694,7 @@
     },
     {
      "eu_rank": 77,
-     "world_rank": 194,
+     "world_rank": 195,
      "name": "CASTALAN Guillaume",
      "fed": "FRA",
      "yob": 1999,
@@ -703,7 +703,7 @@
     },
     {
      "eu_rank": 78,
-     "world_rank": 195,
+     "world_rank": 196,
      "name": "Barbieri Eric",
      "fed": "ITA",
      "yob": 1997,
@@ -712,7 +712,7 @@
     },
     {
      "eu_rank": 79,
-     "world_rank": 196,
+     "world_rank": 197,
      "name": "Nemeth Sascha",
      "fed": "SUI",
      "yob": 2002,
@@ -721,7 +721,7 @@
     },
     {
      "eu_rank": 80,
-     "world_rank": 198,
+     "world_rank": 199,
      "name": "Reibenschuh Tim",
      "fed": "SUI",
      "yob": 2000,
@@ -730,7 +730,7 @@
     },
     {
      "eu_rank": 81,
-     "world_rank": 199,
+     "world_rank": 200,
      "name": "Hofer David",
      "fed": "AUT",
      "yob": 1994,
@@ -739,7 +739,7 @@
     },
     {
      "eu_rank": 82,
-     "world_rank": 204,
+     "world_rank": 205,
      "name": "Fox Ryan",
      "fed": "GBR",
      "yob": 2007,
@@ -748,7 +748,7 @@
     },
     {
      "eu_rank": 83,
-     "world_rank": 206,
+     "world_rank": 207,
      "name": "Brienza Samuele",
      "fed": "ITA",
      "yob": 1997,
@@ -757,7 +757,7 @@
     },
     {
      "eu_rank": 84,
-     "world_rank": 208,
+     "world_rank": 209,
      "name": "CEBALLOS PARADEDA ULISES",
      "fed": "ESP",
      "yob": 2001,
@@ -766,7 +766,7 @@
     },
     {
      "eu_rank": 85,
-     "world_rank": 209,
+     "world_rank": 210,
      "name": "Maddens Viktor",
      "fed": "BEL",
      "yob": 1997,
@@ -775,7 +775,7 @@
     },
     {
      "eu_rank": 86,
-     "world_rank": 219,
+     "world_rank": 221,
      "name": "Stone Westley",
      "fed": "GBR",
      "yob": 1976,
@@ -784,7 +784,7 @@
     },
     {
      "eu_rank": 87,
-     "world_rank": 223,
+     "world_rank": 225,
      "name": "Michalopoulos Konstantinos",
      "fed": "GRE",
      "yob": 2002,
@@ -793,7 +793,7 @@
     },
     {
      "eu_rank": 88,
-     "world_rank": 224,
+     "world_rank": 226,
      "name": "Gauthier Leonet",
      "fed": "BEL",
      "yob": 1999,
@@ -802,7 +802,7 @@
     },
     {
      "eu_rank": 89,
-     "world_rank": 236,
+     "world_rank": 237,
      "name": "Paolucci Alex",
      "fed": "ITA",
      "yob": 2009,
@@ -811,7 +811,7 @@
     },
     {
      "eu_rank": 90,
-     "world_rank": 238,
+     "world_rank": 239,
      "name": "TORRES FERNANDEZ JAIME",
      "fed": "ESP",
      "yob": 1973,
@@ -820,7 +820,7 @@
     },
     {
      "eu_rank": 91,
-     "world_rank": 239,
+     "world_rank": 240,
      "name": "Aldehoff Dennis",
      "fed": "GER",
      "yob": 1992,
@@ -829,7 +829,7 @@
     },
     {
      "eu_rank": 92,
-     "world_rank": 240,
+     "world_rank": 241,
      "name": "Lammens Henri",
      "fed": "BEL",
      "yob": 2000,
@@ -838,7 +838,7 @@
     },
     {
      "eu_rank": 93,
-     "world_rank": 244,
+     "world_rank": 245,
      "name": "Tsirozidis Dimitrios",
      "fed": "GRE",
      "yob": 2002,
@@ -847,7 +847,7 @@
     },
     {
      "eu_rank": 94,
-     "world_rank": 246,
+     "world_rank": 247,
      "name": "Lees Scott",
      "fed": "GBR",
      "yob": 1997,
@@ -856,7 +856,7 @@
     },
     {
      "eu_rank": 95,
-     "world_rank": 248,
+     "world_rank": 249,
      "name": "Lammens Jules",
      "fed": "BEL",
      "yob": 2007,
@@ -865,7 +865,7 @@
     },
     {
      "eu_rank": 96,
-     "world_rank": 249,
+     "world_rank": 250,
      "name": "Prior Frederick",
      "fed": "GBR",
      "yob": 2000,
@@ -874,7 +874,7 @@
     },
     {
      "eu_rank": 97,
-     "world_rank": 250,
+     "world_rank": 251,
      "name": "Kapusniak Filip",
      "fed": "POL",
      "yob": 2001,
@@ -883,7 +883,7 @@
     },
     {
      "eu_rank": 98,
-     "world_rank": 251,
+     "world_rank": 252,
      "name": "Bonvalet Arno",
      "fed": "SUI",
      "yob": 2006,
@@ -892,7 +892,7 @@
     },
     {
      "eu_rank": 99,
-     "world_rank": 252,
+     "world_rank": 253,
      "name": "Steiner Leonardo",
      "fed": "ITA",
      "yob": 2004,
@@ -901,7 +901,7 @@
     },
     {
      "eu_rank": 100,
-     "world_rank": 255,
+     "world_rank": 256,
      "name": "Kozhukhar Andriy",
      "fed": "UKR",
      "yob": 1987,
@@ -910,7 +910,7 @@
     },
     {
      "eu_rank": 101,
-     "world_rank": 262,
+     "world_rank": 263,
      "name": "MESLET Piero",
      "fed": "FRA",
      "yob": 2006,
@@ -919,7 +919,7 @@
     },
     {
      "eu_rank": 102,
-     "world_rank": 263,
+     "world_rank": 264,
      "name": "Mixsa Jonathan",
      "fed": "GER",
      "yob": 2006,
@@ -928,7 +928,7 @@
     },
     {
      "eu_rank": 103,
-     "world_rank": 266,
+     "world_rank": 267,
      "name": "Jirardet Alex",
      "fed": "SUI",
      "yob": 2006,
@@ -937,7 +937,7 @@
     },
     {
      "eu_rank": 104,
-     "world_rank": 269,
+     "world_rank": 270,
      "name": "Geiger Philipp",
      "fed": "GER",
      "yob": 2007,
@@ -946,7 +946,7 @@
     },
     {
      "eu_rank": 105,
-     "world_rank": 270,
+     "world_rank": 271,
      "name": "Lafontaine Achille",
      "fed": "BEL",
      "yob": 2007,
@@ -955,7 +955,7 @@
     },
     {
      "eu_rank": 106,
-     "world_rank": 274,
+     "world_rank": 276,
      "name": "Lainez Exposito Ruben",
      "fed": "ESP",
      "yob": 1986,
@@ -964,7 +964,7 @@
     },
     {
      "eu_rank": 107,
-     "world_rank": 276,
+     "world_rank": 278,
      "name": "Chadt Daniel",
      "fed": "AUT",
      "yob": 2006,
@@ -973,7 +973,7 @@
     },
     {
      "eu_rank": 108,
-     "world_rank": 279,
+     "world_rank": 281,
      "name": "Kucherenko Kostiantyn",
      "fed": "UKR",
      "yob": 1984,
@@ -982,7 +982,7 @@
     },
     {
      "eu_rank": 109,
-     "world_rank": 286,
+     "world_rank": 288,
      "name": "ROTH Stanislas",
      "fed": "FRA",
      "yob": 1984,
@@ -991,7 +991,7 @@
     },
     {
      "eu_rank": 110,
-     "world_rank": 291,
+     "world_rank": 293,
      "name": "Looseley Matt",
      "fed": "GBR",
      "yob": 1978,
@@ -1000,7 +1000,7 @@
     },
     {
      "eu_rank": 111,
-     "world_rank": 294,
+     "world_rank": 297,
      "name": "PAGET Axel",
      "fed": "FRA",
      "yob": 2006,
@@ -1009,7 +1009,7 @@
     },
     {
      "eu_rank": 112,
-     "world_rank": 299,
+     "world_rank": 302,
      "name": "SALLE Marc-Antoine",
      "fed": "FRA",
      "yob": 1964,
@@ -1018,7 +1018,7 @@
     },
     {
      "eu_rank": 113,
-     "world_rank": 301,
+     "world_rank": 304,
      "name": "Moskalevskyi Mykola",
      "fed": "UKR",
      "yob": 1991,
@@ -1027,7 +1027,7 @@
     },
     {
      "eu_rank": 114,
-     "world_rank": 305,
+     "world_rank": 308,
      "name": "SOKPOLI Joel",
      "fed": "FRA",
      "yob": 1999,
@@ -1036,7 +1036,7 @@
     },
     {
      "eu_rank": 115,
-     "world_rank": 307,
+     "world_rank": 310,
      "name": "Sewell Neil",
      "fed": "GBR",
      "yob": 1976,
@@ -1045,7 +1045,7 @@
     },
     {
      "eu_rank": 116,
-     "world_rank": 308,
+     "world_rank": 311,
      "name": "Stewart Brodie",
      "fed": "IRL",
      "yob": 2005,
@@ -1054,7 +1054,7 @@
     },
     {
      "eu_rank": 117,
-     "world_rank": 309,
+     "world_rank": 312,
      "name": "Smith Miles",
      "fed": "GBR",
      "yob": 1992,
@@ -1063,7 +1063,7 @@
     },
     {
      "eu_rank": 118,
-     "world_rank": 310,
+     "world_rank": 313,
      "name": "Kuzmin Ivan",
      "fed": "IWF",
      "yob": 1987,
@@ -1072,7 +1072,7 @@
     },
     {
      "eu_rank": 119,
-     "world_rank": 313,
+     "world_rank": 316,
      "name": "Negrin Max",
      "fed": "AUT",
      "yob": 1994,
@@ -1081,7 +1081,7 @@
     },
     {
      "eu_rank": 120,
-     "world_rank": 317,
+     "world_rank": 320,
      "name": "NICOLAS Mathis",
      "fed": "FRA",
      "yob": 2004,
@@ -1090,7 +1090,7 @@
     },
     {
      "eu_rank": 121,
-     "world_rank": 318,
+     "world_rank": 321,
      "name": "CHARPENTIER Pierrick",
      "fed": "FRA",
      "yob": 1991,
@@ -1099,7 +1099,7 @@
     },
     {
      "eu_rank": 122,
-     "world_rank": 324,
+     "world_rank": 327,
      "name": "BOGEAT Tom",
      "fed": "FRA",
      "yob": 2001,
@@ -1108,7 +1108,7 @@
     },
     {
      "eu_rank": 123,
-     "world_rank": 325,
+     "world_rank": 328,
      "name": "Frei Marco",
      "fed": "SUI",
      "yob": 2003,
@@ -1117,7 +1117,7 @@
     },
     {
      "eu_rank": 124,
-     "world_rank": 326,
+     "world_rank": 329,
      "name": "COUCHET Clément",
      "fed": "FRA",
      "yob": 2003,
@@ -1126,7 +1126,7 @@
     },
     {
      "eu_rank": 125,
-     "world_rank": 330,
+     "world_rank": 333,
      "name": "Cameron Ross",
      "fed": "GBR",
      "yob": 1979,
@@ -1135,7 +1135,7 @@
     },
     {
      "eu_rank": 126,
-     "world_rank": 333,
+     "world_rank": 336,
      "name": "Saares Sebastian",
      "fed": "FIN",
      "yob": 2008,
@@ -1144,7 +1144,7 @@
     },
     {
      "eu_rank": 127,
-     "world_rank": 336,
+     "world_rank": 339,
      "name": "BORDAS Hugo",
      "fed": "FRA",
      "yob": 2006,
@@ -1153,7 +1153,7 @@
     },
     {
      "eu_rank": 128,
-     "world_rank": 339,
+     "world_rank": 342,
      "name": "CORNE Ewen",
      "fed": "FRA",
      "yob": 1997,
@@ -1162,7 +1162,7 @@
     },
     {
      "eu_rank": 129,
-     "world_rank": 341,
+     "world_rank": 344,
      "name": "Reakes Martyn",
      "fed": "GBR",
      "yob": 1973,
@@ -1171,7 +1171,7 @@
     },
     {
      "eu_rank": 130,
-     "world_rank": 348,
+     "world_rank": 351,
      "name": "Bouwhuis Mark",
      "fed": "NED",
      "yob": 1999,
@@ -1180,7 +1180,7 @@
     },
     {
      "eu_rank": 131,
-     "world_rank": 354,
+     "world_rank": 357,
      "name": "Fellows David",
      "fed": "GBR",
      "yob": 1976,
@@ -1189,7 +1189,7 @@
     },
     {
      "eu_rank": 132,
-     "world_rank": 366,
+     "world_rank": 369,
      "name": "Trinchi Andrea",
      "fed": "ITA",
      "yob": 1993,
@@ -1198,7 +1198,7 @@
     },
     {
      "eu_rank": 133,
-     "world_rank": 368,
+     "world_rank": 371,
      "name": "Kitzmüller Ingo",
      "fed": "AUT",
      "yob": 1989,
@@ -1207,7 +1207,7 @@
     },
     {
      "eu_rank": 134,
-     "world_rank": 369,
+     "world_rank": 372,
      "name": "McCarthy Dylan",
      "fed": "GBR",
      "yob": 1987,
@@ -1216,7 +1216,7 @@
     },
     {
      "eu_rank": 135,
-     "world_rank": 387,
+     "world_rank": 390,
      "name": "Christou Ioannis",
      "fed": "GRE",
      "yob": 1989,
@@ -1225,7 +1225,7 @@
     },
     {
      "eu_rank": 136,
-     "world_rank": 401,
+     "world_rank": 404,
      "name": "Kagelaris Nikolaos",
      "fed": "GRE",
      "yob": 1984,
@@ -1234,7 +1234,7 @@
     },
     {
      "eu_rank": 137,
-     "world_rank": 401,
+     "world_rank": 404,
      "name": "Kontos Stavros",
      "fed": "GRE",
      "yob": 1981,
@@ -1243,7 +1243,7 @@
     },
     {
      "eu_rank": 138,
-     "world_rank": 401,
+     "world_rank": 404,
      "name": "Baltzoglou Loukas",
      "fed": "GRE",
      "yob": 1991,
@@ -1252,7 +1252,7 @@
     },
     {
      "eu_rank": 139,
-     "world_rank": 421,
+     "world_rank": 424,
      "name": "Omarzabal Andrea",
      "fed": "ITA",
      "yob": 1987,
@@ -1261,7 +1261,7 @@
     },
     {
      "eu_rank": 140,
-     "world_rank": 486,
+     "world_rank": 489,
      "name": "Pistiolas Rafail",
      "fed": "GRE",
      "yob": 2001,
@@ -1270,7 +1270,7 @@
     },
     {
      "eu_rank": 141,
-     "world_rank": 505,
+     "world_rank": 508,
      "name": "PIERRAKOS Panagiotis",
      "fed": "GRE",
      "yob": 1988,
@@ -1279,7 +1279,7 @@
     },
     {
      "eu_rank": 142,
-     "world_rank": 506,
+     "world_rank": 509,
      "name": "LAKOUTSIS Nikolaos",
      "fed": "GRE",
      "yob": 1975,
@@ -1288,7 +1288,7 @@
     },
     {
      "eu_rank": 143,
-     "world_rank": 507,
+     "world_rank": 510,
      "name": "Kannas Konstantinos",
      "fed": "GRE",
      "yob": 1978,
@@ -1297,7 +1297,7 @@
     },
     {
      "eu_rank": 144,
-     "world_rank": 508,
+     "world_rank": 511,
      "name": "Christodoulou Christos",
      "fed": "GRE",
      "yob": 2010,
@@ -1306,7 +1306,7 @@
     },
     {
      "eu_rank": 145,
-     "world_rank": 508,
+     "world_rank": 511,
      "name": "Kouroumpalis Marinos",
      "fed": "GRE",
      "yob": 2007,
@@ -1315,7 +1315,7 @@
     },
     {
      "eu_rank": 146,
-     "world_rank": 508,
+     "world_rank": 511,
      "name": "Lakoutsis Vasileios",
      "fed": "GRE",
      "yob": 2013,
@@ -1529,7 +1529,7 @@
     },
     {
      "eu_rank": 23,
-     "world_rank": 53,
+     "world_rank": 54,
      "name": "Rey Blazquez Lidia",
      "fed": "ESP",
      "yob": 1986,
@@ -1538,7 +1538,7 @@
     },
     {
      "eu_rank": 24,
-     "world_rank": 57,
+     "world_rank": 58,
      "name": "Teirlinck Jenny",
      "fed": "BEL",
      "yob": 2011,
@@ -1547,7 +1547,7 @@
     },
     {
      "eu_rank": 25,
-     "world_rank": 59,
+     "world_rank": 60,
      "name": "Schmidt Dela",
      "fed": "GER",
      "yob": 2007,
@@ -1556,7 +1556,7 @@
     },
     {
      "eu_rank": 26,
-     "world_rank": 61,
+     "world_rank": 62,
      "name": "Lutolf Deborah",
      "fed": "SUI",
      "yob": 2003,
@@ -1565,7 +1565,7 @@
     },
     {
      "eu_rank": 27,
-     "world_rank": 62,
+     "world_rank": 63,
      "name": "Vintzilaiou Sofia Varvara",
      "fed": "GRE",
      "yob": 1990,
@@ -1574,7 +1574,7 @@
     },
     {
      "eu_rank": 28,
-     "world_rank": 64,
+     "world_rank": 65,
      "name": "PRIEDE VIMBELA ICIAR",
      "fed": "ESP",
      "yob": 2000,
@@ -1583,7 +1583,7 @@
     },
     {
      "eu_rank": 29,
-     "world_rank": 72,
+     "world_rank": 73,
      "name": "Gauss Hannah",
      "fed": "GER",
      "yob": 2007,
@@ -1592,7 +1592,7 @@
     },
     {
      "eu_rank": 30,
-     "world_rank": 82,
+     "world_rank": 83,
      "name": "Ryan Ellen",
      "fed": "ESP",
      "yob": 1978,
@@ -1601,7 +1601,7 @@
     },
     {
      "eu_rank": 31,
-     "world_rank": 86,
+     "world_rank": 87,
      "name": "SCHILLINGER Margaux",
      "fed": "FRA",
      "yob": 2003,
@@ -1610,7 +1610,7 @@
     },
     {
      "eu_rank": 32,
-     "world_rank": 87,
+     "world_rank": 88,
      "name": "Krippl Pavla",
      "fed": "AUT",
      "yob": 1984,
@@ -1619,7 +1619,7 @@
     },
     {
      "eu_rank": 33,
-     "world_rank": 103,
+     "world_rank": 104,
      "name": "Kennard-Kettle Francesca",
      "fed": "GBR",
      "yob": 1998,
@@ -1628,7 +1628,7 @@
     },
     {
      "eu_rank": 34,
-     "world_rank": 104,
+     "world_rank": 105,
      "name": "DUGO FEIXAS SOFIA",
      "fed": "ESP",
      "yob": 2006,
@@ -1637,7 +1637,7 @@
     },
     {
      "eu_rank": 35,
-     "world_rank": 106,
+     "world_rank": 107,
      "name": "Dolinina Varvara",
      "fed": "UKR",
      "yob": 1994,
@@ -1646,7 +1646,7 @@
     },
     {
      "eu_rank": 36,
-     "world_rank": 107,
+     "world_rank": 108,
      "name": "Buschenreithner Nina",
      "fed": "AUT",
      "yob": 1998,
@@ -1655,7 +1655,7 @@
     },
     {
      "eu_rank": 37,
-     "world_rank": 109,
+     "world_rank": 110,
      "name": "JEGOU Sun Mee",
      "fed": "FRA",
      "yob": 1980,
@@ -1664,7 +1664,7 @@
     },
     {
      "eu_rank": 38,
-     "world_rank": 110,
+     "world_rank": 111,
      "name": "Wachter Julia",
      "fed": "AUT",
      "yob": 1991,
@@ -1673,7 +1673,7 @@
     },
     {
      "eu_rank": 39,
-     "world_rank": 111,
+     "world_rank": 112,
      "name": "Lock Melissa",
      "fed": "GBR",
      "yob": 2001,
@@ -1682,7 +1682,7 @@
     },
     {
      "eu_rank": 40,
-     "world_rank": 117,
+     "world_rank": 118,
      "name": "Kloppmann Alexandra",
      "fed": "GER",
      "yob": 1998,
@@ -1691,7 +1691,7 @@
     },
     {
      "eu_rank": 41,
-     "world_rank": 119,
+     "world_rank": 120,
      "name": "Peñafiel De Blas Lucia",
      "fed": "ESP",
      "yob": 2003,
@@ -1700,7 +1700,7 @@
     },
     {
      "eu_rank": 42,
-     "world_rank": 131,
+     "world_rank": 132,
      "name": "Wagner-Nagl Marlene",
      "fed": "AUT",
      "yob": 2018,
@@ -1709,7 +1709,7 @@
     },
     {
      "eu_rank": 43,
-     "world_rank": 134,
+     "world_rank": 135,
      "name": "Lukic Jelena",
      "fed": "GER",
      "yob": 1980,
@@ -1718,7 +1718,7 @@
     },
     {
      "eu_rank": 44,
-     "world_rank": 135,
+     "world_rank": 136,
      "name": "Heindl Katharina",
      "fed": "AUT",
      "yob": 1998,
@@ -1727,7 +1727,7 @@
     },
     {
      "eu_rank": 45,
-     "world_rank": 139,
+     "world_rank": 140,
      "name": "Klammer Julia",
      "fed": "AUT",
      "yob": 1984,
@@ -1736,7 +1736,7 @@
     },
     {
      "eu_rank": 46,
-     "world_rank": 140,
+     "world_rank": 141,
      "name": "Joris Julia",
      "fed": "BEL",
      "yob": 2008,
@@ -1745,7 +1745,7 @@
     },
     {
      "eu_rank": 47,
-     "world_rank": 141,
+     "world_rank": 142,
      "name": "Breu Sandra",
      "fed": "AUT",
      "yob": 1994,
@@ -1754,7 +1754,7 @@
     },
     {
      "eu_rank": 48,
-     "world_rank": 145,
+     "world_rank": 146,
      "name": "Kushkovskaya Anna-Maria",
      "fed": "IWF",
      "yob": 2004,
@@ -1763,7 +1763,7 @@
     },
     {
      "eu_rank": 49,
-     "world_rank": 147,
+     "world_rank": 148,
      "name": "Buschenreithner Hanna",
      "fed": "AUT",
      "yob": 1999,
@@ -1772,7 +1772,7 @@
     },
     {
      "eu_rank": 50,
-     "world_rank": 149,
+     "world_rank": 150,
      "name": "Maene Lentel",
      "fed": "BEL",
      "yob": 2012,
@@ -1781,7 +1781,7 @@
     },
     {
      "eu_rank": 51,
-     "world_rank": 151,
+     "world_rank": 152,
      "name": "Kokkoni Elisavet",
      "fed": "GRE",
      "yob": 2010,
@@ -1790,7 +1790,7 @@
     },
     {
      "eu_rank": 52,
-     "world_rank": 155,
+     "world_rank": 156,
      "name": "Bock Celina",
      "fed": "AUT",
      "yob": 2002,
@@ -1799,7 +1799,7 @@
     },
     {
      "eu_rank": 53,
-     "world_rank": 160,
+     "world_rank": 161,
      "name": "Deegan Aisling",
      "fed": "IRL",
      "yob": 1998,
@@ -1808,7 +1808,7 @@
     },
     {
      "eu_rank": 54,
-     "world_rank": 160,
+     "world_rank": 161,
      "name": "Kruze Alise",
      "fed": "LAT",
      "yob": 2001,
@@ -1817,7 +1817,7 @@
     },
     {
      "eu_rank": 55,
-     "world_rank": 163,
+     "world_rank": 164,
      "name": "Pyvovarenko Zlata",
      "fed": "UKR",
      "yob": 2010,
@@ -1826,7 +1826,7 @@
     },
     {
      "eu_rank": 56,
-     "world_rank": 168,
+     "world_rank": 169,
      "name": "Gratkowska Barbara",
      "fed": "POL",
      "yob": 1985,
@@ -1835,7 +1835,7 @@
     },
     {
      "eu_rank": 57,
-     "world_rank": 169,
+     "world_rank": 170,
      "name": "Williams Isabella",
      "fed": "GBR",
      "yob": 2007,
@@ -1844,7 +1844,7 @@
     },
     {
      "eu_rank": 58,
-     "world_rank": 184,
+     "world_rank": 185,
      "name": "Ziakou Sophia",
      "fed": "GRE",
      "yob": 1979,
@@ -1853,7 +1853,7 @@
     },
     {
      "eu_rank": 59,
-     "world_rank": 195,
+     "world_rank": 196,
      "name": "Bulgakova Varvara",
      "fed": "UKR",
      "yob": 2007,
@@ -1862,7 +1862,7 @@
     },
     {
      "eu_rank": 60,
-     "world_rank": 206,
+     "world_rank": 207,
      "name": "Konstantidaki Georgia",
      "fed": "GRE",
      "yob": 1986,
@@ -1871,7 +1871,7 @@
     },
     {
      "eu_rank": 61,
-     "world_rank": 214,
+     "world_rank": 215,
      "name": "Kampouroglou Vasiliki",
      "fed": "GRE",
      "yob": 2021,
@@ -1880,7 +1880,7 @@
     },
     {
      "eu_rank": 62,
-     "world_rank": 215,
+     "world_rank": 216,
      "name": "Drakopoulou Flora",
      "fed": "GRE",
      "yob": 2010,
